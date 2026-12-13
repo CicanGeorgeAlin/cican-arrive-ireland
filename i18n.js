@@ -301,7 +301,7 @@
   "Keep your booking confirmation, receipt, full address, check-in details and cancellation terms. If the accommodation is not as described or a booking is cancelled, check the CCPC guidance on your consumer rights.": "Păstrează confirmarea rezervării, chitanța, adresa completă, detaliile de check-in și condițiile de anulare. Dacă unitatea de cazare nu corespunde descrierii sau rezervarea este anulată, consultă îndrumările CCPC privind drepturile consumatorilor.",
   "TEMPORARY ACCOMMODATION RIGHTS": "DREPTURILE PENTRU CAZAREA TEMPORARĂ",
   "I'll be your host — I'll ask the questions, keep the paperwork jokes coming, and make sure we don't miss a step. Our two newcomers will jump into the conversation with their own questions and experiences. ☘️": "Eu voi fi gazda — pun întrebările, fac glume despre acte și mă asigur că nu ratăm niciun pas. Cei doi nou-veniți vor interveni cu propriile întrebări și experiențe. ☘️",
-,
+
   "A job is exciting — but I had questions about PPS Numbers and starting work! 💼": "Un loc de muncă este o veste grozavă — dar aveam întrebări despre numărul PPS și începerea activității! 💼",
   "I came to study too. I want to know what to sort out before classes begin. 📚": "Am venit și eu la studii. Vreau să știu ce trebuie să rezolv înainte de începerea cursurilor. 📚",
   "Family journeys can be complicated. I'm glad we're checking the right route. ❤️": "Reîntregirea familiei poate fi complicată. Mă bucur că verificăm traseul potrivit. ❤️",
