@@ -99,3 +99,8 @@ When a visitor chooses an answer, keyboard focus now moves to the next available
 ## V1.6 — More reliable typed answers and voice fallback
 
 Typed answers are now matched against complete option labels rather than isolated words, reducing accidental selections from partial matches. Matching is case-insensitive, ignores accents and punctuation, and accepts the selected interface-language label. Microphone errors now explain whether speech recognition is unsupported, permission is blocked, no microphone is detected or no speech was heard; visitors can always continue by typing or tapping. Voice status messages are translated into Romanian. Service-worker cache version 17.
+
+
+## V1.7 — More Romanian conversation support
+
+Added Romanian translations for the main arrival questions, family and stay-duration prompts, conversation guidance, restart and safety signposting. Spoken replies now use the translated message when Romanian is selected. The interface itself remains English and Romanian; the additional speech-recognition languages do not imply full interface translations. Service-worker cache version 18.
