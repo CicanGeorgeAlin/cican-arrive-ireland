@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10172a">
+  <meta name="description" content="A friendly, practical starting point for arriving, settling and living in Ireland. EU and non-EU journeys, clear next steps and official links.">
+  <title>CICAN ARRIVE — Land. Settle. Live.</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="CICAN ARRIVE home">
+        <span class="brand-mark">C</span>
+        <span><strong>CICAN</strong><small>ARRIVE · IRELAND</small></span>
+      </a>
+      <div class="top-actions">
+        <label class="sr-only" for="voice-language">Voice language</label>
+        <select id="voice-language" class="language-select" aria-label="Choose voice recognition language">
+          <option value="en-IE">🎙️ English</option>
+          <option value="ro-RO">🇷🇴 Română</option>
+          <option value="pl-PL">🇵🇱 Polski</option>
+          <option value="pt-PT">🇵🇹 Português</option>
+          <option value="es-ES">🇪🇸 Español</option>
+          <option value="fr-FR">🇫🇷 Français</option>
+          <option value="uk-UA">🇺🇦 Українська</option>
+          <option value="ar-SA">🇸🇦 العربية</option>
+        </select>
+        <button id="sound-toggle" class="icon-button" type="button" aria-label="Toggle spoken replies" title="Toggle spoken replies">🔊</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="sparkle">✦</span> YOUR NEW CHAPTER STARTS HERE</div>
+          <h1>New country?<br><span>New beginning.</span></h1>
+          <p class="hero-intro">Let's get you sorted in Ireland — without the paperwork headache or the 47 open browser tabs. ☘️</p>
+          <div class="hero-pills"><span>💚 Friendly help</span><span>🧭 Clear next steps</span><span>🔗 Official links</span></div>
+        </div>
+        <div class="mascot-wrap" aria-label="Illustrated friendly Irish welcome character">
+          <div class="mascot-sun"></div>
+          <div class="mascot">👋</div>
+          <div class="mascot-caption">Your friendly<br>arrival buddy</div>
+          <span class="float-emoji e1">☘️</span><span class="float-emoji e2">✨</span><span class="float-emoji e3">☕</span>
+        </div>
+      </section>
+
+      <section class="chat-card" aria-labelledby="chat-title">
+        <div class="chat-heading">
+          <div class="chat-avatar">C</div>
+          <div><h2 id="chat-title">Let's get you started</h2><p><span class="online-dot"></span> Your Ireland arrival buddy</p></div>
+          <span class="chat-tag">NO ACCOUNT NEEDED</span>
+        </div>
+        <div id="progress-wrap" class="progress-wrap" hidden>
+          <div class="progress-meta"><span id="progress-label">Your journey</span><span id="progress-count">1 / 5</span></div>
+          <div class="progress-track"><div id="progress-bar"></div></div>
+        </div>
+        <div id="conversation" class="conversation" aria-live="polite">
+          <div class="message-row">
+            <div class="bot-avatar">C</div>
+            <div class="message bot-message">
+              <p>Hey, you made it! 🎉 Welcome to Ireland. I'm your CICAN arrival buddy.</p>
+              <p>Quick question before we start: which journey are we taking?</p>
+            </div>
+          </div>
+          <div class="choice-grid" id="entry-choices">
+            <button class="choice-card eu-choice" data-path="eu" type="button"><span class="choice-emoji">🇪🇺</span><strong>EU / EEA / Swiss citizen</strong><small>My journey starts in Europe</small><span class="choice-arrow">Let's go →</span></button>
+            <button class="choice-card non-eu-choice" data-path="non-eu" type="button"><span class="choice-emoji">🌍</span><strong>Non-EU citizen</strong><small>My journey starts elsewhere</small><span class="choice-arrow">Let's go →</span></button>
+          </div>
+        </div>
+        <form id="chat-input-form" class="chat-input-row" autocomplete="off">
+          <button id="mic-button" class="mic-button" type="button" aria-label="Speak your answer" title="Speak your answer">🎙️</button>
+          <label class="sr-only" for="chat-input">Type your answer</label>
+          <input id="chat-input" type="text" placeholder="You can type an answer here…" disabled>
+          <button id="send-button" class="send-button" type="submit" disabled>Send ↗</button>
+        </form>
+        <p id="voice-status" class="voice-status" role="status">You can use the buttons, type, or try the microphone.</p>
+      </section>
+
+      <section class="trust-strip">
+        <div><span>🧾</span><strong>Plain English</strong><small>No government-speak.</small></div>
+        <div><span>⚖️</span><strong>Two equal journeys</strong><small>EU and non-EU both matter.</small></div>
+        <div><span>🔒</span><strong>Private by design</strong><small>Your answers stay in this browser.</small></div>
+      </section>
+
+      <footer class="footer">
+        <p><strong>CICAN ARRIVE</strong> · A CICAN project by CICAN GEORGE ALIN</p>
+        <p>Independent information guide. Not a government website and not a substitute for official decisions or legal advice.</p>
+        <p>We link to official Irish services so you can check the latest rules before acting.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
