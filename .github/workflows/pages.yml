@@ -24,6 +24,7 @@ jobs:
         run: |
           node --check app.js
           node --check i18n.js
+          node --test tests/*.test.js
       - name: Validate app manifest
         run: python -m json.tool manifest.webmanifest > /dev/null
       - name: Configure Pages
