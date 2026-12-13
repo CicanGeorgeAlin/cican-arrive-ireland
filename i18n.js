@@ -248,7 +248,24 @@
   "Voice recognition language set. Spoken replies use your browser's available voice.": "Limba recunoașterii vocale a fost setată. Răspunsurile rostite folosesc vocea disponibilă în browser.",
   "One moment — the microphone is already listening.": "Un moment — microfonul ascultă deja.",
   "Spoken replies are on (using your browser's voice).": "Răspunsurile rostite sunt activate (folosind vocea browserului).",
-  "Spoken replies are off.": "Răspunsurile rostite sunt dezactivate."
+  "Spoken replies are off.": "Răspunsurile rostite sunt dezactivate.",
+  "What's bringing you to Ireland? ☘️": "Ce te aduce în Irlanda? ☘️",
+  "No wrong answers. Well, unless it's to steal all the teabags. 🫖": "Nu există răspunsuri greșite. Ei bine, poate doar dacă vrei să furi toate pliculețele de ceai. 🫖",
+  "Have you landed already, or are you planning your big Irish entrance? ✈️": "Ai ajuns deja sau îți pregătești marea sosire în Irlanda? ✈️",
+  "And where will you be resting your head? 🏠": "Unde vei locui? 🏠",
+  "What's the work situation? 💼": "Care este situația ta profesională? 💼",
+  "Are you planning to stay in Ireland for more than 90 days? 📅": "Plănuiești să rămâi în Irlanda mai mult de 90 de zile? 📅",
+  "Have you already been granted permission to remain in Ireland? 🛂": "Ai primit deja permisiunea de a rămâne în Irlanda? 🛂",
+  "How long do you expect to stay in Ireland? 📅": "Cât timp te aștepți să rămâi în Irlanda? 📅",
+  "What's your family situation? ❤️": "Care este situația familiei tale? ❤️",
+  "Are any children moving with you or joining you? 🧒": "Se mută vreun copil împreună cu tine sau vi se va alătura ulterior? 🧒",
+  "I'll guide you through this one step at a time. Our two newcomers will pop in with their questions too. ☘️": "Te voi ghida pas cu pas. Cei doi nou-veniți vor interveni și ei cu întrebările lor. ☘️",
+  "Fresh start! ☘️ Which journey are we taking?": "O luăm de la capăt! ☘️ Ce traseu alegem?",
+  "Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪": "Spune doar UE / SEE / Elveția sau din afara UE. Două uși, o mare aventură irlandeză! 🚪",
+  "I don't want to guess and send you down the wrong road. 😊 Please tap the closest button above, or try a shorter answer.": "Nu vreau să ghicesc și să te îndrum greșit. 😊 Apasă butonul cel mai apropiat de situația ta sau încearcă un răspuns mai scurt.",
+  "Welcome back! Your saved plan has been restored on this device. ☘️": "Bine ai revenit! Planul salvat a fost restaurat pe acest dispozitiv. ☘️",
+  "Brilliant. I've got the basics! 🎉 Here's your starter map. These are your next signposts, not a one-size-fits-all legal decision.": "Excelent. Am informațiile de bază! 🎉 Iată harta ta de început. Aceștia sunt pașii următori, nu o decizie juridică universal valabilă.",
+  "One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.": "Un mesaj important despre siguranță: dacă cineva este în pericol imediat sau are loc o infracțiune, sună la 999 sau 112. Pentru sesizări care nu sunt urgente, contactează secția Garda locală. Folosește datele oficiale de contact de mai jos."
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
