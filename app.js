@@ -11,7 +11,7 @@
   const voiceLanguage = $("voice-language");
   const soundToggle = $("sound-toggle");
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, step: 0 };
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, step: 0 };
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -72,10 +72,26 @@
     conversation.scrollTop = conversation.scrollHeight;
   }
 
+  function journeySteps() {
+    const shared = [...steps];
+    if (state.pathway === "non-eu") {
+      shared.push(
+        { key: "duration", prompt: "Are you planning to stay in Ireland for more than 90 days? 📅", options: [["🗓️","Yes, more than 90 days"],["🧳","90 days or less"],["🤔","I'm not sure"]] },
+        { key: "permission", prompt: "Have you already been granted permission to remain in Ireland? 🛂", options: [["✅","Yes, I have permission"],["⏳","Not yet / still checking"],["🤔","I'm not sure"]] }
+      );
+    } else {
+      shared.push(
+        { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
+      );
+    }
+    return shared;
+  }
+
   function updateProgress() {
+    const total = journeySteps().length;
     progressWrap.hidden = false;
-    progressCount.textContent = Math.min(state.step + 1, 5) + " / 5";
-    progressBar.style.width = (state.step / 5 * 100) + "%";
+    progressCount.textContent = Math.min(state.step + 1, total) + " / " + total;
+    progressBar.style.width = (state.step / total * 100) + "%";
   }
 
   function startPathway(path) {
@@ -93,8 +109,9 @@
   function askStep(index) {
     state.step = index;
     updateProgress();
-    if (index >= steps.length) return showRoadmap();
-    const step = steps[index];
+    const currentSteps = journeySteps();
+    if (index >= currentSteps.length) return showRoadmap();
+    const step = currentSteps[index];
     addMessage(step.prompt + (step.sub ? " " + step.sub : ""));
     addOptions(step.options, (answer) => {
       state[step.key] = answer;
@@ -107,21 +124,38 @@
   }
 
   function showRoadmap() {
-    state.step = 4;
+    state.step = journeySteps().length;
     progressCount.textContent = "Your plan";
     progressBar.style.width = "100%";
     addMessage("Brilliant. I've got the basics! 🎉 Here's your starter map. These are your next signposts, not a one-size-fits-all legal decision.");
     const tasks = [];
     if (state.pathway === "non-eu") {
-      tasks.push(task("🛂","Check your Irish immigration route","Check whether your nationality requires a visa, what permission applies to your stay, and whether that permission allows you to work.","https://www.irishimmigration.ie/","CHECK IMMIGRATION"));
-      tasks.push(task("🪪","Check registration requirements","If you are staying more than 90 days, check whether you must register your permission and obtain an Irish Residence Permit (IRP). Rules and exemptions depend on your permission.","https://www.irishimmigration.ie/registering-your-immigration-permission/","CHECK REGISTRATION"));
+      tasks.push(task("🛂","Check your immigration permission","Your entry visa and permission to remain are not the same thing. Check the conditions attached to the permission granted for your purpose and whether it allows work or study.","https://www.irishimmigration.ie/","CHECK IMMIGRATION"));
+      if (state.duration === "Yes, more than 90 days") {
+        if (state.permission === "Yes, I have permission") {
+          tasks.push(task("🪪","Check your first registration","If you are from outside the EU, UK or Switzerland and have permission to stay for more than 90 days, ISD says you must register within 90 days of arrival. Check the current booking and document instructions.","https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-your-immigration-permission-for-the-first-time/","FIRST REGISTRATION"));
+        } else {
+          tasks.push(task("🧭","Confirm your permission and registration route","You selected that permission is not yet granted or you're unsure. Do not assume you can remain or work. Check your individual position directly with Immigration Service Delivery or a qualified immigration adviser before acting.","https://www.irishimmigration.ie/","CHECK YOUR POSITION"));
+        }
+      } else if (state.duration === "I'm not sure") {
+        tasks.push(task("📅","Confirm your intended length of stay","The 90-day registration rules depend on your circumstances and intended stay. Check the official guidance before making travel or residence plans.","https://www.irishimmigration.ie/registering-your-immigration-permission/","CHECK STAY RULES"));
+      }
     } else {
-      tasks.push(task("🇪🇺","Know your EU residence rights","EU/EEA/Swiss citizens generally do not need an Irish visa, employment permit or ordinary immigration registration. For residence beyond three months, check the conditions that apply to your situation.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/","UNDERSTAND YOUR RIGHTS"));
+      tasks.push(task("🇪🇺","Know your EU / EEA / Swiss residence rights","You generally do not need an Irish visa or immigration registration. If staying longer than three months, residence conditions can depend on work, self-employment, study, resources and health insurance.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","UNDERSTAND YOUR RIGHTS"));
     }
-    tasks.push(task("🧾","Find out if you need a PPS Number","A PPS Number is used to access many public services. You need a valid reason to apply; check the documents and evidence required before starting.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
-    tasks.push(task("💶","Get your tax setup right","If you're working, check how to register your job with Revenue and avoid emergency tax. If self-employed, check the relevant registration steps.","https://www.revenue.ie/","VISIT REVENUE"));
-    tasks.push(task("🏡","Get your accommodation bearings","If renting, learn about deposits, written terms and tenant protections. If you're still looking, use trusted housing information and be alert to rental scams.","https://www.rtb.ie/","TENANCY INFORMATION"));
-    tasks.push(task("🩺","Find your healthcare starting point","Learn how to access a GP and check eligibility for a Medical Card or GP Visit Card. Entitlements depend on your circumstances.","https://www2.hse.ie/","VISIT THE HSE"));
+    tasks.push(task("🧾","Check whether you need a PPS Number","You need a valid reason to apply, plus evidence of identity and address. The Department lists examples such as taking up employment or accessing a specified public service. Never share your PPS Number in this app.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
+    if (state.work === "I have a job") {
+      tasks.push(task("💶","Get your employment tax setup right","If you are starting a job, check how to register the employment with Revenue and review your tax record. Your employer should give you the details needed to register the job.","https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx","STARTING A JOB"));
+    }
+    if (state.purpose === "Study") {
+      tasks.push(task("📚","Check your study arrangements","Confirm your course, enrolment and any immigration conditions that apply to your situation. Non-EU students should check the current student permission rules before relying on work-hour assumptions.","https://www.irishimmigration.ie/coming-to-study-in-ireland/","STUDY IN IRELAND"));
+    }
+    if (state.accommodation === "Still looking") {
+      tasks.push(task("🏡","Search safely for accommodation","Be careful with requests for deposits before viewing or verifying a property. Use trusted tenancy information and understand your rights before paying.","https://www.rtb.ie/","TENANCY INFORMATION"));
+    } else {
+      tasks.push(task("🏡","Understand your accommodation rights","If you rent, check the rules on deposits, tenancy registration, rent reviews and dispute resolution. Your rights depend on the type of arrangement.","https://www.rtb.ie/","TENANCY INFORMATION"));
+    }
+    tasks.push(task("🩺","Find your healthcare starting point","Learn how to access a GP and check eligibility for a Medical Card or GP Visit Card. Entitlements depend on your circumstances and residence status.","https://www2.hse.ie/","VISIT THE HSE"));
 
     const card = document.createElement("section");
     card.className = "result-card";
@@ -129,7 +163,7 @@
     heading.textContent = "Your Ireland starter map 🗺️";
     card.appendChild(heading);
     const intro = document.createElement("p");
-    intro.textContent = (state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + state.purpose + " · " + state.accommodation;
+    intro.textContent = (state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + state.purpose + " · " + state.arrived + " · " + state.accommodation;
     card.appendChild(intro);
     tasks.forEach((item) => {
       const row = document.createElement("div");
@@ -153,7 +187,7 @@
     });
     const disclaimer = document.createElement("p");
     disclaimer.className = "disclaimer";
-    disclaimer.textContent = "Important: This is an introductory checklist, not a final eligibility assessment. Check the official service for your nationality, permission and circumstances. CICAN ARRIVE is independent and does not make government decisions.";
+    disclaimer.textContent = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
     card.appendChild(disclaimer);
     conversation.appendChild(card);
     const restart = document.createElement("button");
