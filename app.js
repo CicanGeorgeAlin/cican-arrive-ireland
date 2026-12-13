@@ -1,5 +1,6 @@
 (() => {
   const $ = (id) => document.getElementById(id);
+  const t = (value) => window.CICAN_I18N ? window.CICAN_I18N.t(value) : value;
   const conversation = $("conversation");
   const input = $("chat-input");
   const send = $("send-button");
@@ -31,7 +32,7 @@
     const bubble = document.createElement("div");
     bubble.className = "message " + (who === "user" ? "user-message" : "bot-message");
     const p = document.createElement("p");
-    p.textContent = text;
+    p.textContent = t(text);
     bubble.appendChild(p);
     const avatar = document.createElement("div");
     avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
@@ -64,7 +65,7 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "option-button";
-      button.textContent = emoji + " " + label;
+      button.textContent = emoji + " " + t(label);
       button.addEventListener("click", () => chooseOption(label));
       wrap.appendChild(button);
     });
@@ -137,7 +138,7 @@
   }
 
   function task(icon, title, description, url, linkText) {
-    return { icon, title, description, url, linkText };
+    return { icon, title: t(title), description: t(description), url, linkText: t(linkText) };
   }
 
   function showRoadmap() {
@@ -181,7 +182,7 @@
     heading.textContent = "Your Ireland starter map 🗺️";
     card.appendChild(heading);
     const intro = document.createElement("p");
-    intro.textContent = (state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + state.purpose + " · " + state.arrived + " · " + state.accommodation;
+    intro.textContent = t(state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + t(state.purpose) + " · " + t(state.arrived) + " · " + t(state.accommodation);
     card.appendChild(intro);
     tasks.forEach((item) => {
       const row = document.createElement("div");
@@ -205,19 +206,19 @@
     });
     const disclaimer = document.createElement("p");
     disclaimer.className = "disclaimer";
-    disclaimer.textContent = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
+    disclaimer.textContent = t("Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.");
     card.appendChild(disclaimer);
     conversation.appendChild(card);
     addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
     const restart = document.createElement("button");
     restart.className = "restart-button";
     restart.type = "button";
-    restart.textContent = "↻ Start again";
+    restart.textContent = "↻ " + t("Start again");
     restart.addEventListener("click", reset);
     conversation.appendChild(restart);
     input.disabled = true;
     send.disabled = true;
-    input.placeholder = "Your starter map is ready!";
+    input.placeholder = t("Your starter map is ready!");
     conversation.scrollTop = conversation.scrollHeight;
   }
 
@@ -227,7 +228,7 @@
     conversation.innerHTML = "";
     input.disabled = false;
     send.disabled = true;
-    input.placeholder = "Type EU or non-EU to begin…";
+    input.placeholder = t("Type EU or non-EU to begin…");
     progressWrap.hidden = true;
     addMessage("Fresh start! ☘️ Which journey are we taking?");
     const choices = document.createElement("div");
@@ -284,7 +285,7 @@
 
   $("voice-language").addEventListener("change", () => {
     if (recognition) recognition.lang = voiceLanguage.value;
-    voiceStatus.textContent = "Voice recognition language set. Spoken replies use your browser's available voice.";
+    voiceStatus.textContent = t("Voice recognition language set. Spoken replies use your browser's available voice.");
   });
   mic.addEventListener("click", () => {
     if (!recognition) return;
