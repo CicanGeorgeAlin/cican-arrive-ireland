@@ -55,6 +55,10 @@
     activeOptionCallback = null;
     activeOptionsWrap = null;
     if (callback) callback(label);
+    const nextFocus = activeOptionsWrap
+      ? activeOptionsWrap.querySelector("button")
+      : conversation.querySelector(".restart-button");
+    if (nextFocus) nextFocus.focus();
   }
 
   function addOptions(options, callback) {
