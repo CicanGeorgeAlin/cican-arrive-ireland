@@ -122,3 +122,8 @@ The deployment workflow now runs a Node-based static smoke-test suite alongside 
 ## V1.10 — Airport entry and 90-day settlement guidance
 
 The three arrival pathways now include pathway-specific border-entry signposting: non-EU visitors can check visa-required nationality rules and prepare border documents; EU / EEA / Swiss visitors are directed to the official passport or national-ID entry guidance; Irish and UK citizens receive Common Travel Area arrival-document guidance. The shared settlement timeline now includes a first-90-days section, with a clear reminder that immigration registration applies only to the relevant permission pathways. The service-worker cache is version 23. New explanatory content is included in the existing Romanian, Polish, French, Spanish and Portuguese translation dictionaries where available.
+
+
+## V1.11 — Privacy notice and evidence directory
+
+Added dedicated Privacy Notice and Sources & Methodology pages, linked from the main footer and included in the offline app cache. The privacy notice explains browser-local questionnaire handling, optional saved progress, browser speech services, Google Maps and offline caching. The source directory groups the principal official Irish government, public-service, consumer, health, education and transport sources used by the guide. The service-worker cache is version 24.
