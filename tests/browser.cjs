@@ -63,6 +63,16 @@ async function main() {
     await page.goto(base, { waitUntil: "domcontentloaded" });
     assert.match(await page.title(), /CICAN ARRIVAL DUBLIN/);
 
+    // Keyboard users receive a strong visible focus indicator.
+    await page.keyboard.press("Tab");
+    const focusStyle = await page.evaluate(() => {
+      const element = document.activeElement;
+      const style = getComputedStyle(element);
+      return { outlineStyle: style.outlineStyle, outlineWidth: style.outlineWidth };
+    });
+    assert.notEqual(focusStyle.outlineStyle, "none", "keyboard focus must be visible");
+    assert.notEqual(focusStyle.outlineWidth, "0px", "keyboard focus must have a visible outline");
+
     // Common Travel Area route
     await page.locator('[data-path="cta"]').click();
     await answer("Work");
