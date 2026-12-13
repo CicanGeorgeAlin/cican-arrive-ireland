@@ -268,6 +268,8 @@
   "One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.": "Un mesaj important despre siguranță: dacă cineva este în pericol imediat sau are loc o infracțiune, sună la 999 sau 112. Pentru sesizări care nu sunt urgente, contactează secția Garda locală. Folosește datele oficiale de contact de mai jos.",
 
   "Irish or UK citizen": "Cetățean irlandez sau britanic",
+  "Irish or UK citizen 🇮🇪": "Cetățean irlandez sau britanic 🇮🇪",
+  "Type Irish / UK, EU or non-EU to begin…": "Scrie irlandez / britanic, UE sau din afara UE pentru a începe…",
   "My rights come from the Common Travel Area": "Drepturile mele provin din Zona Comună de Călătorie",
   "Irish / UK Common Travel Area route": "Traseul Zonei Comune de Călătorie pentru cetățeni irlandezi / britanici",
   "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route.": "Bine ai venit! 🇮🇪 Cetățenii irlandezi și britanici au drepturi în baza Zonei Comune de Călătorie. Îți vom prezenta pașii practici și vom explica faptul că membrii familiei care nu sunt cetățeni irlandezi sau britanici pot avea nevoie de o procedură separată.",
@@ -391,6 +393,8 @@
   "Spoken replies are off.": {"pl":"Odpowiedzi głosowe są wyłączone.","fr":"Les réponses vocales sont désactivées.","es":"Las respuestas habladas están desactivadas.","pt":"As respostas faladas estão desativadas."},
 
   "Irish or UK citizen": {"pl":"Obywatel Irlandii lub Wielkiej Brytanii","fr":"Citoyen irlandais ou britannique","es":"Ciudadano irlandés o británico","pt":"Cidadão irlandês ou britânico"},
+  "Irish or UK citizen 🇮🇪": {"pl":"Obywatel Irlandii lub Wielkiej Brytanii 🇮🇪","fr":"Citoyen irlandais ou britannique 🇮🇪","es":"Ciudadano irlandés o británico 🇮🇪","pt":"Cidadão irlandês ou britânico 🇮🇪"},
+  "Type Irish / UK, EU or non-EU to begin…": {"pl":"Wpisz irlandzki / brytyjski, UE lub spoza UE, aby rozpocząć…","fr":"Saisissez irlandais / britannique, UE ou hors UE pour commencer…","es":"Escribe irlandés / británico, UE o fuera de la UE para empezar…","pt":"Escreva irlandês / britânico, UE ou fora da UE para começar…"},
   "My rights come from the Common Travel Area": {"pl":"Moje prawa wynikają ze Wspólnej Strefy Podróżowania","fr":"Mes droits découlent de la zone commune de voyage","es":"Mis derechos se derivan de la Zona de Viaje Común","pt":"Os meus direitos decorrem da Zona Comum de Viagem"},
   "Irish / UK Common Travel Area route": {"pl":"Ścieżka Wspólnej Strefy Podróżowania dla obywateli Irlandii / Wielkiej Brytanii","fr":"Parcours de la zone commune de voyage pour les citoyens irlandais / britanniques","es":"Vía de la Zona de Viaje Común para ciudadanos irlandeses / británicos","pt":"Percurso da Zona Comum de Viagem para cidadãos irlandeses / britânicos"},
   "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route.": {"pl":"Witamy! 🇮🇪 Obywatele Irlandii i Wielkiej Brytanii mają prawa wynikające ze Wspólnej Strefy Podróżowania. Pokażemy praktyczne kroki i wyjaśnimy, że członkowie rodziny niebędący obywatelami tych krajów mogą potrzebować osobnej ścieżki.","fr":"Bienvenue ! 🇮🇪 Les citoyens irlandais et britanniques bénéficient de droits au titre de la zone commune de voyage. Nous présenterons les démarches pratiques et expliquerons que les membres de la famille qui ne sont citoyens d'aucun de ces pays peuvent devoir suivre une procédure distincte.","es":"¡Bienvenido! 🇮🇪 Los ciudadanos irlandeses y británicos tienen derechos en virtud de la Zona de Viaje Común. Te mostraremos los pasos prácticos y explicaremos que los familiares que no sean ciudadanos de Irlanda o del Reino Unido pueden necesitar una vía independiente.","pt":"Bem-vindo! 🇮🇪 Os cidadãos irlandeses e britânicos têm direitos ao abrigo da Zona Comum de Viagem. Vamos apresentar os passos práticos e explicar que familiares que não sejam cidadãos irlandeses ou britânicos podem precisar de um procedimento separado."},
@@ -416,7 +420,7 @@
       }
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-      el.placeholder = translate("Type EU or non-EU to begin…");
+      el.placeholder = translate("Type Irish / UK, EU or non-EU to begin…");
     });
     document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
       const key = el.getAttribute("data-i18n-aria-label");
