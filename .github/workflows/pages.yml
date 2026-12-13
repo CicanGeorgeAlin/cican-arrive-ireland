@@ -21,7 +21,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Check JavaScript syntax
-        run: node --check app.js
+        run: |
+          node --check app.js
+          node --check i18n.js
       - name: Validate app manifest
         run: python -m json.tool manifest.webmanifest > /dev/null
       - name: Configure Pages
