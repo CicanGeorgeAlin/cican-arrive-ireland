@@ -45,7 +45,7 @@ The application includes browser-based speech features where supported. Micropho
 
 ## Status
 
-Early interactive build. The guided journey now asks pathway-specific stay-duration and permission questions, and makes selected roadmap items conditional on the visitor's answers (including non-EU first-registration signposting, study information and employment tax setup). It remains an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
+Early interactive build. The guided journey now asks pathway-specific stay-duration and permission questions, makes roadmap items conditional on the visitor's answers, and uses the four characters as conversation speakers. The fictional Garda guide appears in a clearly labelled public-safety signpost based on official Garda contact guidance (999/112 for emergencies; local Garda Station for non-emergency enquiries). It remains an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
 
 ## Independence
 
