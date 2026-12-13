@@ -89,3 +89,8 @@ Each personalised roadmap link now displays the destination website's domain und
 ## V1.4 — Clearer saved-progress status
 
 Saved plans now record the local save time and display it in the visitor's selected interface language. The status updates when a visitor saves manually or checks off items on an already-saved plan. Saved-plan data is validated before it is restored, so incomplete or malformed browser-storage entries are ignored. Saving remains opt-in and device-local; no journey data is sent to CICAN. Service-worker cache version 15.
+
+
+## V1.5 — Smoother keyboard and screen-reader navigation
+
+When a visitor chooses an answer, keyboard focus now moves to the next available answer option. When the guided conversation finishes and the personalised roadmap appears, focus moves to the restart control rather than remaining on a removed answer button. This makes the step-by-step flow easier to complete without a mouse or touchscreen. Service-worker cache version 16.
