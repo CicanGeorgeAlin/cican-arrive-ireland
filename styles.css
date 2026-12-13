@@ -5,3 +5,26 @@
 }
 @media(max-width:700px){.app-shell{padding:0 15px}.topbar{height:68px}.hero{grid-template-columns:1fr;padding:32px 3% 20px;gap:0}.hero-copy{position:relative;z-index:1}h1{font-size:48px}.hero-intro{font-size:14px;max-width:390px}.mascot-wrap{min-height:175px;margin-top:-3px}.mascot-sun{width:145px;height:145px}.mascot{font-size:77px}.mascot-caption{right:13%;bottom:0}.float-emoji{font-size:21px}.chat-card{border-radius:20px}.chat-heading{padding:16px}.chat-tag{font-size:8px}.conversation{padding:17px;min-height:240px}.choice-grid{margin-left:0;gap:8px}.choice-card{padding:13px}.choice-card strong{font-size:11px}.choice-card small{font-size:10px}.message-row{max-width:100%}.option-list,.result-card,.restart-button{margin-left:0}.trust-strip{gap:7px}.trust-strip div{grid-template-columns:1fr;text-align:center;justify-items:center;padding:10px 5px}.trust-strip span{grid-row:auto}.trust-strip strong{font-size:9px}.trust-strip small{font-size:8px}.language-select{max-width:137px;font-size:10px}.hero-pills span{font-size:9px;padding:8px 9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* CICAN ARRIVE character sprite: four consistent illustrated portraits */
+.character-avatar{display:block;flex:0 0 auto;background-image:url("./assets/characters.svg");background-repeat:no-repeat;background-size:400% 100%;background-color:#f7f9fc;background-position:0 50%;overflow:hidden}
+.character-avatar.cican{background-position:0% 50%}
+.character-avatar.tourist-green{background-position:33.333% 50%}
+.character-avatar.tourist-yellow{background-position:66.667% 50%}
+.character-avatar.garda{background-position:100% 50%}
+.mascot.character-avatar{width:190px;height:190px;border-radius:50%;box-shadow:0 16px 35px #17203320;border:5px solid #fff;animation:hello 3s ease-in-out infinite}
+.chat-avatar.character-avatar{width:42px;height:42px;border-radius:15px;background-size:400% 100%}
+.bot-avatar.character-avatar{width:32px;height:32px;flex-basis:32px;border-radius:11px;background-size:400% 100%}
+.user-row{flex-direction:row-reverse}
+.user-row .character-avatar{width:32px;height:32px;border-radius:11px;background-size:400% 100%}
+.cast-strip{max-width:790px;margin:0 auto 22px;padding:18px 20px 14px;background:#ffffffc9;border:1px solid #e8ebf2;border-radius:22px}
+.cast-heading{display:flex;flex-direction:column;gap:4px;margin-bottom:13px}
+.cast-heading span{color:#36865d;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.cast-heading strong{font:700 16px 'Space Grotesk',sans-serif}
+.cast-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cast-card{display:flex;min-width:0;flex-direction:column;align-items:center;gap:5px;padding:10px 5px;background:#f8f9fc;border:1px solid #edf0f5;border-radius:15px;text-align:center}
+.cast-card .character-avatar{width:66px;height:66px;border-radius:50%;border:2px solid #fff;box-shadow:0 4px 12px #17203312;background-size:400% 100%}
+.cast-card strong{font-size:10px}
+.cast-card small{color:var(--muted);font-size:9px;line-height:1.3}
+.cast-note{margin:11px 2px 0;color:#7a8496;font-size:9px;line-height:1.4}
+@media(max-width:700px){.mascot.character-avatar{width:145px;height:145px}.cast-strip{padding:14px 11px}.cast-grid{gap:6px}.cast-card{padding:8px 3px}.cast-card .character-avatar{width:54px;height:54px}.cast-card strong{font-size:9px}.cast-card small{font-size:8px}}
