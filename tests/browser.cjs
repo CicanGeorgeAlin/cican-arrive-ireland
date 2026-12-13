@@ -133,11 +133,29 @@ async function main() {
 
     // Check mobile layout for horizontal overflow
     await page.setViewportSize({ width: 390, height: 844 });
-    const dimensions = await page.evaluate(() => ({
-      width: document.documentElement.clientWidth,
-      scrollWidth: document.documentElement.scrollWidth
-    }));
-    assert.ok(dimensions.scrollWidth <= dimensions.width + 1, "mobile page should not overflow horizontally");
+    const dimensions = await page.evaluate(() => {
+      const width = document.documentElement.clientWidth;
+      const scrollWidth = document.documentElement.scrollWidth;
+      const offenders = [...document.querySelectorAll("body *")].map((element) => {
+        const rect = element.getBoundingClientRect();
+        const style = getComputedStyle(element);
+        return {
+          tag: element.tagName.toLowerCase(),
+          className: typeof element.className === "string" ? element.className : "",
+          id: element.id,
+          left: Math.round(rect.left),
+          right: Math.round(rect.right),
+          width: Math.round(rect.width),
+          scrollWidth: element.scrollWidth,
+          overflowWrap: style.overflowWrap,
+          whiteSpace: style.whiteSpace
+        };
+      }).filter((item) => item.right > width + 1 || item.left < -1 || item.scrollWidth > item.width + 2)
+        .sort((a, b) => b.right - a.right).slice(0, 12);
+      return { width, scrollWidth, offenders };
+    });
+    assert.ok(dimensions.scrollWidth <= dimensions.width + 1,
+      "mobile page should not overflow horizontally: " + JSON.stringify(dimensions));
 
     // Legal pages load and are available from the offline cache
     await page.goto(base + "privacy.html", { waitUntil: "domcontentloaded" });
