@@ -6,7 +6,7 @@ A friendly, mobile-first guide to the first practical steps of arriving, settlin
 
 ## The idea
 
-CICAN ARRIVE helps people answer one question: **“I've just arrived in Ireland. What should I do next?”**
+CICAN Arrival Dublin helps people answer one question: **“I've just arrived in Ireland. What should I do next?”**
 
 It provides three clearly separated arrival journeys:
 - Irish and UK citizens under the Common Travel Area (CTA)
@@ -18,7 +18,7 @@ The experience is a short, friendly guided conversation that produces practical 
 ## Principles
 
 - Friendly, playful and easy to understand.
-- EU and non-EU journeys receive equal care.
+- CTA, EU / EEA / Swiss, and non-EU journeys receive equal care.
 - Clear distinction between legal requirements, recommendations and conditional entitlements.
 - Official sources for immigration, tax, healthcare, housing and public services.
 - No compulsory account and no collection of passport numbers, PPS numbers or banking details.
@@ -52,7 +52,7 @@ Early interactive build. The guided journey now asks pathway-specific stay-durat
 
 ## Independence
 
-CICAN ARRIVE is an independent CICAN project. It is not affiliated with, endorsed by or operated by the Irish Government.
+CICAN Arrival Dublin is an independent CICAN project. It is not affiliated with, endorsed by or operated by the Irish Government.
 
 Founder: **CICAN GEORGE ALIN**
 
