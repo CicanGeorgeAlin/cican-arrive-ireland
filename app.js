@@ -113,7 +113,7 @@
     state.pathway = path;
     state.tourist = path === "eu" ? "tourist-green" : "tourist-yellow";
     $("entry-choices").remove();
-    addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : "Non-EU citizen 🌍", "user", state.tourist);
+    addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : path === "cta" ? "Irish or UK citizen 🇮🇪" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
       : path === "cta" ? "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route."
@@ -550,7 +550,7 @@
     conversation.innerHTML = "";
     input.disabled = false;
     send.disabled = true;
-    input.placeholder = t("Type EU or non-EU to begin…");
+    input.placeholder = t("Type Irish / UK, EU or non-EU to begin…");
     progressWrap.hidden = true;
     addMessage("Fresh start! ☘️ Which journey are we taking?");
     const choices = document.createElement("div");
