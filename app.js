@@ -188,6 +188,11 @@
         tasks.push(task("👨‍👩‍👧","Check Child Benefit eligibility","Child Benefit is not automatic for every newcomer. Eligibility includes the Habitual Residence Condition and rules about the child's age and residence. Check the current Department of Social Protection guidance before applying.","https://www.citizensinformation.ie/en/social-welfare/families-and-children/child-benefit/","CHILD BENEFIT RULES"));
       }
     }
+    if (state.arrived === "Arriving soon" || state.arrived === "I've arrived") {
+      tasks.push(task("🚌","Get from Dublin Airport to your destination","Dublin Airport is served by public bus routes and commercial coaches. Check the current routes, terminal bus zones, fares and timetables before travelling; services and pickup points can change. Use the airport's official transport guide to choose a service for your destination.","https://www.dublinairport.com/to-from-the-airport/by-bus","AIRPORT BUS AND COACH GUIDE"));
+      tasks.push(task("🗺️","Plan your first journeys around Dublin","Use the official TFI Journey Planner or TFI Live for door-to-door routes, timetables and live departures across Dublin Bus, Go-Ahead Ireland, Luas, DART and rail. Check live information before setting off.","https://www.transportforireland.ie/plan-a-journey/","PLAN A JOURNEY"));
+      tasks.push(task("💳","Understand the TFI Leap Card","A TFI Leap Card is a reusable prepaid travel card accepted on many Dublin public transport services. Check current fares, card types, where to buy and whether a Visitor Card suits your stay. Airport coach operators may have separate ticket rules.","https://www.transportforireland.ie/fares/leap-card/","LEAP CARD INFORMATION"));
+    }
     tasks.push(task("🧾","Check whether you need a PPS Number","You need a valid reason to apply, plus evidence of identity and address. The Department lists examples such as taking up employment or accessing a specified public service. Never share your PPS Number in this app.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
     if (state.work === "I have a job") {
       tasks.push(task("💶","Get your employment tax setup right","If you are starting a job, check how to register the employment with Revenue and review your tax record. Your employer should give you the details needed to register the job.","https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx","STARTING A JOB"));
@@ -200,7 +205,8 @@
     } else {
       tasks.push(task("🏡","Understand your accommodation rights","If you rent, check the rules on deposits, tenancy registration, rent reviews and dispute resolution. Your rights depend on the type of arrangement.","https://www.rtb.ie/","TENANCY INFORMATION"));
     }
-    tasks.push(task("🩺","Find your healthcare starting point","Learn how to access a GP and check eligibility for a Medical Card or GP Visit Card. Entitlements depend on your circumstances and residence status.","https://www2.hse.ie/","VISIT THE HSE"));
+    tasks.push(task("🩺","Find a GP near where you live","Use the HSE Find a GP directory to search by place or address. Contact practices directly to ask whether they are accepting new patients and what fees or card arrangements apply.","https://www.hse.ie/services/find-a-gp/","FIND A GP"));
+    tasks.push(task("💚","Check GP Visit Card and Medical Card information","A GP Visit Card covers GP visits, while medicines and other services may still have charges. Eligibility and application routes vary, so check the current HSE guidance rather than assuming you qualify.","https://www.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-cards/","CHECK CARD ELIGIBILITY"));
     tasks.push(task("🚨","Know how to get urgent help","If there is immediate danger, a serious risk to life or a crime in progress, call 999 or 112. For non-emergency crime reports or general enquiries, contact your local Garda Station. This is official contact information, not advice from our fictional character.","https://www.garda.ie/en/contact-us/useful-contact-numbers/","GARDA CONTACT INFORMATION"));
 
     const card = document.createElement("section");
