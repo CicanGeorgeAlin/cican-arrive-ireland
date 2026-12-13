@@ -187,7 +187,25 @@
   "FIND AN EIRCODE": "GĂSEȘTE UN EIRCODE",
   "Search safely and avoid rental scams": "Caută în siguranță și evită fraudele cu chirii",
   "View the property in person, verify who is offering it, get written terms and a receipt, and do not pay a deposit before you have checked the property and agreement. Be wary of pressure, unusually cheap listings and requests to pay before a viewing.": "Vizitează personal locuința, verifică identitatea persoanei care o oferă, obține condițiile în scris și o chitanță și nu plăti un depozit înainte să verifici proprietatea și acordul. Ferește-te de presiuni, anunțuri neobișnuit de ieftine și cereri de plată înainte de vizionare.",
-  "AVOID RENTAL SCAMS": "EVITĂ FRAUDELE CU CHIRII"
+  "AVOID RENTAL SCAMS": "EVITĂ FRAUDELE CU CHIRII",
+  "Your first month — a gentle timeline": "Prima ta lună — un calendar simplu",
+  "These are suggested priorities, not legal deadlines. Your own order may differ depending on your circumstances.": "Acestea sunt priorități sugerate, nu termene legale. Ordinea poate fi diferită în funcție de situația ta.",
+  "FIRST 24 HOURS": "PRIMELE 24 DE ORE",
+  "Save 999 and 112 for emergencies and keep your accommodation address accessible.": "Salvează numerele 999 și 112 pentru urgențe și păstrează la îndemână adresa locuinței.",
+  "Keep your passport and important documents secure; do not share PPSN or bank details in this app.": "Păstrează pașaportul și documentele importante în siguranță; nu distribui PPSN sau date bancare în această aplicație.",
+  "FIRST WEEK": "PRIMA SĂPTĂMÂNĂ",
+  "Make a short list of essential appointments and services you need to arrange.": "Fă o listă scurtă cu programările și serviciile esențiale pe care trebuie să le organizezi.",
+  "Check your address, transport options and how to contact your landlord or accommodation provider.": "Verifică adresa, opțiunile de transport și modalitatea de a contacta proprietarul sau furnizorul de cazare.",
+  "FIRST MONTH": "PRIMA LUNĂ",
+  "Review your work, study or family arrangements against the official guidance for your situation.": "Verifică situația profesională, studiile sau aranjamentele familiale folosind informațiile oficiale potrivite cazului tău.",
+  "Keep copies of important letters, agreements, payslips and application confirmations in a secure place.": "Păstrează într-un loc sigur copii ale scrisorilor importante, acordurilor, fluturașilor de salariu și confirmărilor de aplicare.",
+  "Ask a Citizens Information Centre if you need help understanding public services or your rights.": "Cere ajutorul unui centru Citizens Information dacă ai nevoie să înțelegi serviciile publice sau drepturile tale.",
+  "Find your local Citizens Information Centre": "Găsește centrul Citizens Information local",
+  "Citizens Information offers information, advice and advocacy on public services and rights. Search for a local centre and check opening hours before visiting; phone and email support may also be available.": "Citizens Information oferă informații, consiliere și sprijin privind serviciile publice și drepturile. Caută un centru local și verifică programul înainte de vizită; poate exista și sprijin telefonic sau prin e-mail.",
+  "FIND LOCAL INFORMATION SUPPORT": "GĂSEȘTE SPRIJIN ȘI INFORMAȚII",
+  "Check your written employment terms and payslips": "Verifică termenii scriși ai angajării și fluturașii de salariu",
+  "Employees should receive core written terms within five days and the remaining written terms within one month. You should also receive a payslip each time you are paid. Check the current Workplace Relations Commission guidance if anything is missing.": "Angajații ar trebui să primească termenii principali în scris în cinci zile și restul termenilor în scris în termen de o lună. De asemenea, ar trebui să primești un fluturaș de salariu la fiecare plată. Verifică informațiile actuale ale Workplace Relations Commission dacă lipsește ceva.",
+  "CHECK EMPLOYMENT TERMS": "VERIFICĂ TERMENII ANGAJĂRII"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
