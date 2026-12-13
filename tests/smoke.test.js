@@ -31,6 +31,8 @@ test("the three arrival pathways are present", () => {
   }
   assert.match(app, /Common Travel Area rights/);
   assert.match(app, /family members need a separate residence route/);
+  assert.match(app, /Check that you have permission to work before starting a job/);
+  assert.match(app, /enterprise\\.gov\\.ie\\/en\\/what-we-do\\/workplace-and-skills\\/employment-permits/);
 });
 
 test("reset recreates language-aware pathway controls", () => {
@@ -54,7 +56,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v30/);
+  assert.match(sw, /cican-arrive-v31/);
 });
 
 test("manifest is valid JSON and names the project", () => {
