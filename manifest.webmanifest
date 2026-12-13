@@ -1,0 +1,13 @@
+{
+  "name": "CICAN ARRIVE — Ireland",
+  "short_name": "CICAN ARRIVE",
+  "description": "A friendly, practical starting point for arriving, settling and living in Ireland.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#10172a",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
