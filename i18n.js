@@ -235,8 +235,7 @@
   "Essentials": "Informații esențiale",
   "topics shown": "subiecte afișate",
   "Source:": "Sursă:",
-  "Last saved on this device:": "Ultima salvare pe acest dispozitiv:",
-  "Saved on this device only. You can clear it at any time.": "Salvat doar pe acest dispozitiv. Îl poți șterge oricând."
+  "Last saved on this device:": "Ultima salvare pe acest dispozitiv:"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
