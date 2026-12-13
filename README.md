@@ -84,3 +84,8 @@ The personalised roadmap includes optional Google Maps searches for nearby GPs a
 ## V1.3 — Clearer source destinations
 
 Each personalised roadmap link now displays the destination website's domain underneath its action label, so visitors can see which external service they are opening before they tap. The source label is translated into Romanian. Nearby map shortcuts remain clearly separate from the official service links. Service-worker cache version 14.
+
+
+## V1.4 — Clearer saved-progress status
+
+Saved plans now record the local save time and display it in the visitor's selected interface language. The status updates when a visitor saves manually or checks off items on an already-saved plan. Saved-plan data is validated before it is restored, so incomplete or malformed browser-storage entries are ignored. Saving remains opt-in and device-local; no journey data is sent to CICAN. Service-worker cache version 15.
