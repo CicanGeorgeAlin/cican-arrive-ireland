@@ -89,3 +89,12 @@ test("non-EU permission follow-up is conditional on a longer or uncertain stay",
   const app = read("app.js");
   assert.match(app, /state\.duration === "Yes, more than 90 days" \|\| state\.duration === "I'm not sure"/);
 });
+
+
+test("accommodation guidance distinguishes temporary stays from renting", () => {
+  const app = read("app.js");
+  assert.match(app, /state\.accommodation === "I have a place"/);
+  assert.match(app, /state\.accommodation === "Still looking"/);
+  assert.match(app, /Protect your temporary accommodation booking/);
+  assert.match(app, /consumer-advice\/travel\/accommodation/);
+});
