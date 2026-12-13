@@ -1,4 +1,4 @@
-# CICAN ARRIVE — Ireland
+# CICAN ARRIVAL DUBLIN — Ireland
 
 **LAND. SETTLE. LIVE.**
 
@@ -8,11 +8,12 @@ A friendly, mobile-first guide to the first practical steps of arriving, settlin
 
 CICAN ARRIVE helps people answer one question: **“I've just arrived in Ireland. What should I do next?”**
 
-It provides two equally important journeys:
-- EU / EEA / Swiss citizens
-- Non-EU citizens
+It provides three clearly separated arrival journeys:
+- Irish and UK citizens under the Common Travel Area (CTA)
+- EU / EEA / Swiss citizens under free-movement rules
+- Non-EU citizens under Irish immigration and residence-permission rules
 
-The experience is a short, friendly guided conversation that produces practical next steps and links to official Irish services.
+The experience is a short, friendly guided conversation that produces practical next steps and links to official Irish services. The CTA route is separate from EU free movement: Irish and UK citizens have CTA rights, while non-Irish/non-UK family members may need a separate immigration route.
 
 ## Principles
 
@@ -109,3 +110,10 @@ Added Romanian translations for the main arrival questions, family and stay-dura
 ## V1.8 — International language foundation
 
 Added beta interface options for Polish, French, Spanish and Portuguese alongside English and Romanian. The shared translation layer now supports separate language dictionaries and correct document language metadata. This is an initial high-priority translation pass, not yet a complete translation of every detailed checklist item; untranslated detailed content remains in English until reviewed translations are added. Additional planned languages include Ukrainian, Arabic, Mandarin Chinese, Hindi, German and Lithuanian. Voice recognition language remains a separate browser capability.
+
+
+## V1.9 — Common Travel Area pathway and quality checks
+
+The arrival start now separates Irish / UK citizens, EU / EEA / Swiss citizens, and non-EU citizens instead of grouping UK citizens into the non-EU route. The Common Travel Area pathway explains that Irish and UK citizens have distinct CTA rights and that those rights do not automatically extend to relatives who are neither Irish nor UK citizens. It links to Immigration Service Delivery and Citizens Information. The CTA route skips EU free-movement duration questions and non-EU immigration-registration prompts. The reset flow recreates all three choices with language-aware labels. The service-worker cache is version 21.
+
+The deployment workflow now runs a Node-based static smoke-test suite alongside JavaScript syntax and manifest checks. These automated checks validate local assets, unique HTML IDs, pathway wiring, the personal avatar asset and service-worker precache references. They are static checks, not a substitute for real-device browser testing or checking every external government link.
