@@ -1,1 +1,50 @@
-# cican-arrive-ireland
+# CICAN ARRIVE — Ireland
+
+**LAND. SETTLE. LIVE.**
+
+A friendly, mobile-first guide to the first practical steps of arriving, settling and living in the Republic of Ireland.
+
+## The idea
+
+CICAN ARRIVE helps people answer one question: **“I've just arrived in Ireland. What should I do next?”**
+
+It provides two equally important journeys:
+- EU / EEA / Swiss citizens
+- Non-EU citizens
+
+The experience is a short, friendly guided conversation that produces practical next steps and links to official Irish services.
+
+## Principles
+
+- Friendly, playful and easy to understand.
+- EU and non-EU journeys receive equal care.
+- Clear distinction between legal requirements, recommendations and conditional entitlements.
+- Official sources for immigration, tax, healthcare, housing and public services.
+- No compulsory account and no collection of passport numbers, PPS numbers or banking details.
+- Never invent legal rules or promise eligibility.
+- Mobile-first and designed as an installable Progressive Web App (PWA).
+
+## Technology
+
+Plain HTML, CSS and JavaScript. No paid AI API, no framework requirement and no backend for the initial version.
+
+The application includes browser-based speech features where supported. Microphone recognition and spoken output depend on the browser, device, language pack and microphone permissions. A language selector is not a claim that every page has been translated; verified translations will be added progressively.
+
+## Official starting points
+
+- [Citizens Information](https://www.citizensinformation.ie/)
+- [Irish Immigration Service](https://www.irishimmigration.ie/)
+- [Department of Social Protection — PPS Number](https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/)
+- [Revenue](https://www.revenue.ie/)
+- [HSE](https://www2.hse.ie/)
+- [Residential Tenancies Board](https://www.rtb.ie/)
+
+## Status
+
+Early foundation build. The current roadmap is an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
+
+## Independence
+
+CICAN ARRIVE is an independent CICAN project. It is not affiliated with, endorsed by or operated by the Irish Government.
+
+Founder: **CICAN GEORGE ALIN**
