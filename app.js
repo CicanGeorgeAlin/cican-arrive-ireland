@@ -141,7 +141,7 @@
   }
 
   function task(icon, title, description, url, linkText) {
-    return { icon, title: t(title), description: t(description), url, linkText: t(linkText) };
+    return { icon, title, description, url, linkText };
   }
 
   function showRoadmap() {
@@ -196,17 +196,17 @@
       const body = document.createElement("div");
       const title = document.createElement("strong");
       title.dataset.i18n = item.title;
-      title.textContent = item.title;
+      title.textContent = t(item.title);
       const desc = document.createElement("small");
       desc.dataset.i18n = item.description;
-      desc.textContent = item.description;
+      desc.textContent = t(item.description);
       const link = document.createElement("a");
       link.href = item.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.dataset.i18n = item.linkText;
       link.dataset.i18nSuffix = " ↗";
-      link.textContent = item.linkText + " ↗";
+      link.textContent = t(item.linkText) + " ↗";
       body.append(title, desc, link);
       row.append(emoji, body);
       card.appendChild(row);
