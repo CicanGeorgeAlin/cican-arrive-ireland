@@ -54,3 +54,8 @@ Early interactive build. The guided journey now asks pathway-specific stay-durat
 CICAN ARRIVE is an independent CICAN project. It is not affiliated with, endorsed by or operated by the Irish Government.
 
 Founder: **CICAN GEORGE ALIN**
+
+
+## V0.8 — First-weeks essentials
+
+The arrival roadmap now includes practical first-weeks signposting: preparing to open a bank account (CCPC guidance on identity and address checks), comparing mobile plans with ComReg, finding an existing address Eircode, and avoiding rental scams using CCPC safety guidance. These are links to independent official or public consumer resources; requirements, availability and prices can vary by provider and circumstance. New roadmap content is translated into Romanian. The offline service-worker cache is version 9.
