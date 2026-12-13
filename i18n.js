@@ -296,7 +296,7 @@
   "FIRST 90 DAYS": "PRIMELE 90 DE ZILE",
   "If your immigration permission needs registration, follow the deadline and appointment instructions given by Immigration Service Delivery; this does not apply to every arrival pathway.": "Dacă permisiunea ta de imigrare trebuie înregistrată, respectă termenul și instrucțiunile de programare ale Immigration Service Delivery; această regulă nu se aplică tuturor traseelor de sosire.",
   "Review your housing, work, study and healthcare arrangements and keep official correspondence in a secure place.": "Revizuiește situația locuinței, muncii, studiilor și îngrijirii medicale și păstrează corespondența oficială într-un loc sigur.",
-  "Check any expiry dates or conditions attached to your visa, permission, course or employment.": "Verifică datele de expirare și condițiile vizei, permisiunii, cursului sau contractului de muncă.",,
+  "Check any expiry dates or conditions attached to your visa, permission, course or employment.": "Verifică datele de expirare și condițiile vizei, permisiunii, cursului sau contractului de muncă.",
   "Protect your temporary accommodation booking": "Protejează rezervarea cazării temporare",
   "Keep your booking confirmation, receipt, full address, check-in details and cancellation terms. If the accommodation is not as described or a booking is cancelled, check the CCPC guidance on your consumer rights.": "Păstrează confirmarea rezervării, chitanța, adresa completă, detaliile de check-in și condițiile de anulare. Dacă unitatea de cazare nu corespunde descrierii sau rezervarea este anulată, consultă îndrumările CCPC privind drepturile consumatorilor.",
   "TEMPORARY ACCOMMODATION RIGHTS": "DREPTURILE PENTRU CAZAREA TEMPORARĂ",
