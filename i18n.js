@@ -160,7 +160,22 @@
   "CHILD VACCINATION GUIDANCE": "INFORMAȚII DESPRE VACCINAREA COPIILOR",
   "Check Child Benefit eligibility": "Verifică eligibilitatea pentru Child Benefit",
   "Child Benefit is not automatic for every newcomer. Eligibility includes the Habitual Residence Condition and rules about the child's age and residence. Check the current Department of Social Protection guidance before applying.": "Child Benefit nu se acordă automat tuturor nou-veniților. Eligibilitatea include condiția de rezidență obișnuită (Habitual Residence Condition) și reguli privind vârsta și rezidența copilului. Verifică informațiile actuale ale Department of Social Protection înainte de a aplica.",
-  "CHILD BENEFIT RULES": "REGULI CHILD BENEFIT"
+  "CHILD BENEFIT RULES": "REGULI CHILD BENEFIT",
+  "Get from Dublin Airport to your destination": "Ajungi de la Aeroportul Dublin la destinație",
+  "Dublin Airport is served by public bus routes and commercial coaches. Check the current routes, terminal bus zones, fares and timetables before travelling; services and pickup points can change. Use the airport's official transport guide to choose a service for your destination.": "Aeroportul Dublin este deservit de autobuze publice și autocare comerciale. Verifică traseele actuale, zonele de îmbarcare din terminale, tarifele și orarele înainte de călătorie; serviciile și punctele de preluare se pot schimba. Folosește ghidul oficial al aeroportului pentru a alege serviciul potrivit destinației tale.",
+  "AIRPORT BUS AND COACH GUIDE": "GHID AUTOBUZE ȘI AUTOCARE AEROPORT",
+  "Plan your first journeys around Dublin": "Planifică primele călătorii prin Dublin",
+  "Use the official TFI Journey Planner or TFI Live for door-to-door routes, timetables and live departures across Dublin Bus, Go-Ahead Ireland, Luas, DART and rail. Check live information before setting off.": "Folosește TFI Journey Planner sau TFI Live pentru trasee de la adresă la adresă, orare și plecări în timp real pentru Dublin Bus, Go-Ahead Ireland, Luas, DART și trenuri. Verifică informațiile live înainte de plecare.",
+  "PLAN A JOURNEY": "PLANIFICĂ O CĂLĂTORIE",
+  "Understand the TFI Leap Card": "Înțelege cum funcționează TFI Leap Card",
+  "A TFI Leap Card is a reusable prepaid travel card accepted on many Dublin public transport services. Check current fares, card types, where to buy and whether a Visitor Card suits your stay. Airport coach operators may have separate ticket rules.": "TFI Leap Card este un card de călătorie preplătit și reutilizabil, acceptat pe multe servicii de transport public din Dublin. Verifică tarifele actuale, tipurile de card, locurile de unde îl poți cumpăra și dacă un Visitor Card se potrivește duratei șederii tale. Operatorii de autocare de la aeroport pot avea reguli separate pentru bilete.",
+  "LEAP CARD INFORMATION": "INFORMAȚII LEAP CARD",
+  "Find a GP near where you live": "Găsește un medic de familie aproape de locuința ta",
+  "Use the HSE Find a GP directory to search by place or address. Contact practices directly to ask whether they are accepting new patients and what fees or card arrangements apply.": "Folosește directorul HSE Find a GP pentru a căuta după localitate sau adresă. Contactează direct cabinetele pentru a întreba dacă primesc pacienți noi și ce tarife sau condiții pentru carduri se aplică.",
+  "FIND A GP": "GĂSEȘTE UN MEDIC DE FAMILIE",
+  "Check GP Visit Card and Medical Card information": "Verifică informațiile despre GP Visit Card și Medical Card",
+  "A GP Visit Card covers GP visits, while medicines and other services may still have charges. Eligibility and application routes vary, so check the current HSE guidance rather than assuming you qualify.": "GP Visit Card acoperă consultațiile la medicul de familie, însă medicamentele și alte servicii pot costa în continuare. Eligibilitatea și procedurile de aplicare diferă; verifică informațiile HSE actuale și nu presupune că te califici.",
+  "CHECK CARD ELIGIBILITY": "VERIFICĂ ELIGIBILITATEA CARDULUI"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
