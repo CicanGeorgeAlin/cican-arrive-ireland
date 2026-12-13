@@ -62,6 +62,8 @@ async function main() {
   try {
     await page.goto(base, { waitUntil: "domcontentloaded" });
     assert.match(await page.title(), /CICAN ARRIVAL DUBLIN/);
+    assert.equal(await page.locator('link[rel="canonical"]').getAttribute("href"), "https://cicangeorgealin.github.io/cican-arrive-ireland/");
+    assert.equal(await page.locator('meta[property="og:type"]').getAttribute("content"), "website");
 
     // Keyboard users receive a strong visible focus indicator.
     await page.keyboard.press("Tab");
