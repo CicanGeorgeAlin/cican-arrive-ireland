@@ -137,6 +137,11 @@
       const key = el.getAttribute("data-i18n");
       el.textContent = translate(key);
     });
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      if (el.dataset.i18nPrefix || el.dataset.i18nSuffix) {
+        el.textContent = (el.dataset.i18nPrefix || "") + translate(el.dataset.i18n) + (el.dataset.i18nSuffix || "");
+      }
+    });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
       el.placeholder = language === "ro" ? translate("Type EU or non-EU to begin…") : "Type EU or non-EU to begin…";
     });
