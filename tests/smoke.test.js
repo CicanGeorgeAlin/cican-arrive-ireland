@@ -10,7 +10,7 @@ test("all required application assets exist", () => {
   for (const file of [
     "index.html", "styles.css", "app.js", "i18n.js",
     "manifest.webmanifest", "icon.svg", "sw.js",
-    "assets/cican.jpg", "assets/characters-hd.png"
+    "assets/cican.jpg", "assets/characters-hd.png", "privacy.html", "sources.html"
   ]) {
     assert.ok(fs.existsSync(path.join(root, file)), file + " should exist");
   }
@@ -54,7 +54,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v23/);
+  assert.match(sw, /cican-arrive-v24/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -67,4 +67,18 @@ test("application external destinations use HTTPS", () => {
   const urls = [...app.matchAll(/https?:\/\/[^"'\s)]+/g)].map((match) => match[0]);
   assert.ok(urls.length > 10, "expected the official information links to be present");
   assert.ok(urls.every((url) => url.startsWith("https://")), "all external links should use HTTPS");
+});
+
+
+test("privacy and sources pages are linked from the main site", () => {
+  const html = read("index.html");
+  assert.match(html, /href="\.\/privacy\.html"/);
+  assert.match(html, /href="\.\/sources\.html"/);
+  const privacy = read("privacy.html");
+  const sources = read("sources.html");
+  assert.match(privacy, /local storage/);
+  assert.match(privacy, /speech recognition/);
+  assert.match(privacy, /Google Maps/);
+  assert.match(sources, /Immigration Service Delivery/);
+  assert.match(sources, /Common Travel Area/);
 });
