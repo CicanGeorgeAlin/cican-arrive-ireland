@@ -142,3 +142,8 @@ The privacy notice now also explains that the online stylesheet requests web-fon
 ## V1.14 — Accommodation pathway accuracy
 
 The guide now distinguishes people who have a settled place, people still searching for a rental, and people in temporary accommodation. It no longer shows Eircode and tenancy-specific prompts to every temporary-accommodation user. Temporary stays receive booking-proof and consumer-rights signposting instead. The source directory includes the CCPC's accommodation-rights guidance. The service-worker cache is version 28.
+
+
+## V1.15 — Real-browser functional testing
+
+The deployment workflow now installs Chromium through Playwright and runs browser-level tests against a local HTTP copy of the site before deployment. Coverage includes all three arrival pathways, conditional non-EU permission questions, temporary accommodation logic, Romanian reset labels, saved-plan restoration and clearing, mobile horizontal overflow, legal pages, and offline service-worker navigation. Static checks remain in place as a separate layer.
