@@ -104,3 +104,8 @@ Typed answers are now matched against complete option labels rather than isolate
 ## V1.7 — More Romanian conversation support
 
 Added Romanian translations for the main arrival questions, family and stay-duration prompts, conversation guidance, restart and safety signposting. Spoken replies now use the translated message when Romanian is selected. The interface itself remains English and Romanian; the additional speech-recognition languages do not imply full interface translations. Service-worker cache version 18.
+
+
+## V1.8 — International language foundation
+
+Added beta interface options for Polish, French, Spanish and Portuguese alongside English and Romanian. The shared translation layer now supports separate language dictionaries and correct document language metadata. This is an initial high-priority translation pass, not yet a complete translation of every detailed checklist item; untranslated detailed content remains in English until reviewed translations are added. Additional planned languages include Ukrainian, Arabic, Mandarin Chinese, Hindi, German and Lithuanian. Voice recognition language remains a separate browser capability.
