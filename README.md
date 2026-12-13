@@ -79,3 +79,8 @@ The personalised roadmap now includes topic filters: All topics, Immigration, Wo
 ## V1.2 — Nearby service shortcuts
 
 The personalised roadmap includes optional Google Maps searches for nearby GPs and clinics, pharmacies, Garda stations, supermarkets, public transport and Citizens Information Centres. These are external map searches, not verified live directories or endorsements. CICAN does not request or receive the visitor's device location for these shortcuts; Google Maps may use its own location permissions and settings. The shortcuts and privacy explanation are available in English and Romanian. Service-worker cache version 13.
+
+
+## V1.3 — Clearer source destinations
+
+Each personalised roadmap link now displays the destination website's domain underneath its action label, so visitors can see which external service they are opening before they tap. The source label is translated into Romanian. Nearby map shortcuts remain clearly separate from the official service links. Service-worker cache version 14.
