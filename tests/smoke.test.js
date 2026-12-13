@@ -58,12 +58,14 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v32/);
+  assert.match(sw, /cican-arrive-v33/);
 });
 
 test("manifest is valid JSON and names the project", () => {
   const manifest = JSON.parse(read("manifest.webmanifest"));
   assert.match(manifest.name, /CICAN ARRIVAL DUBLIN/);
+  assert.match(read("robots.txt"), /Sitemap: https:\/\/cicangeorgealin\.github\.io\/cican-arrive-ireland\/sitemap\.xml/);
+  assert.match(read("sitemap.xml"), /<loc>https:\/\/cicangeorgealin\.github\.io\/cican-arrive-ireland\//);
 });
 
 test("application external destinations use HTTPS", () => {
