@@ -1,5 +1,13 @@
 (() => {
   const translations = {
+  "Find services near you": "Găsește servicii în apropiere",
+  "Open a nearby search in Google Maps. CICAN does not receive your location; Google Maps may use its own location settings.": "Deschide o căutare în apropiere în Google Maps. CICAN nu primește locația ta; Google Maps poate folosi propriile setări de localizare.",
+  "GPs and clinics": "Medici de familie și clinici",
+  "Pharmacies": "Farmacii",
+  "Garda stations": "Secții Garda",
+  "Supermarkets": "Supermarketuri",
+  "Public transport": "Transport public",
+  "Citizens Information": "Citizens Information",
   "YOUR NEW CHAPTER STARTS HERE": "NOUA TA POVESTE ÎNCEPE AICI",
   "New country?": "Țară nouă?",
   "New beginning.": "Un nou început.",
