@@ -308,14 +308,15 @@
   function handleTypedAnswer(value) {
     const text = value.toLowerCase();
     if (!state.pathway) {
-      if (/\b(eu|european|eea|swiss|europe)\b/.test(text)) return startPathway("eu");
-      if (/\b(non.?eu|outside europe|not eu|other country|non european)\b/.test(text)) return startPathway("non-eu");
+      if (/\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\b/.test(text)) return startPathway("eu");
+      if (/\b(non.?eu|outside europe|not eu|other country|non european|din afara ue|din afara uniunii europene)\b/.test(text)) return startPathway("non-eu");
       addMessage("Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪");
       return;
     }
     const match = activeOptions.find(([, label]) => {
       const key = label.toLowerCase();
-      return text === key || text.includes(key) || key.split(/[ /]+/).some(word => word.length > 3 && text.includes(word));
+      const translated = t(label).toLowerCase();
+      return text === key || text.includes(key) || text === translated || text.includes(translated) || key.split(/[ /]+/).some(word => word.length > 3 && text.includes(word));
     });
     if (match) {
       chooseOption(match[1]);
