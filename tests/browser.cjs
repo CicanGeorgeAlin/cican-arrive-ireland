@@ -1,0 +1,172 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const http = require("node:http");
+const path = require("node:path");
+const { chromium } = require("playwright");
+
+const root = path.resolve(__dirname, "..");
+const mime = {
+  ".html": "text/html; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".webmanifest": "application/manifest+json",
+  ".svg": "image/svg+xml",
+  ".jpg": "image/jpeg",
+  ".png": "image/png"
+};
+
+async function main() {
+  const server = http.createServer((req, res) => {
+    const pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    const relative = pathname === "/" ? "index.html" : pathname.replace(/^\/+/, "");
+    const file = path.resolve(root, relative);
+    if (!file.startsWith(root + path.sep) && file !== path.join(root, "index.html")) {
+      res.writeHead(403).end("Forbidden");
+      return;
+    }
+    fs.readFile(file, (error, data) => {
+      if (error) {
+        res.writeHead(404).end("Not found");
+        return;
+      }
+      res.writeHead(200, {
+        "Content-Type": mime[path.extname(file)] || "application/octet-stream",
+        "Cache-Control": "no-store"
+      });
+      res.end(data);
+    });
+  });
+
+  await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const address = server.address();
+  const base = "http://127.0.0.1:" + address.port + "/";
+  const browser = await chromium.launch({ headless: true });
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const page = await context.newPage();
+  const pageErrors = [];
+  page.on("pageerror", (error) => pageErrors.push(error.message));
+
+  async function answer(label) {
+    const button = page.locator(".option-button").filter({ hasText: label }).first();
+    await button.waitFor({ state: "visible" });
+    await button.click();
+  }
+
+  async function restart(pathway) {
+    await page.locator(".restart-button").click();
+    const card = page.locator('[data-path="' + pathway + '"]');
+    await card.waitFor({ state: "visible" });
+    await card.click();
+  }
+
+  try {
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    assert.match(await page.title(), /CICAN ARRIVAL DUBLIN/);
+
+    // Common Travel Area route
+    await page.locator('[data-path="cta"]').click();
+    await answer("Work");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("I have a job");
+    let result = await page.locator(".result-card").innerText();
+    assert.match(result, /Understand your Common Travel Area rights/);
+    assert.doesNotMatch(result, /Check your first registration/);
+
+    // EU / EEA / Swiss route
+    await restart("eu");
+    await answer("Work");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("I have a job");
+    await answer("More than 3 months");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Prepare your EU \/ EEA \/ Swiss arrival document/);
+    assert.match(result, /Know your EU \/ EEA \/ Swiss residence rights/);
+
+    // Non-EU short stay and temporary accommodation
+    await restart("non-eu");
+    await answer("Something else");
+    await answer("Arriving soon");
+    await answer("Temporary accommodation");
+    await answer("Not working / studying");
+    await answer("90 days or less");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check whether your nationality needs an Irish visa/);
+    assert.match(result, /Protect your temporary accommodation booking/);
+    assert.doesNotMatch(result, /TENANCY INFORMATION/);
+    assert.doesNotMatch(result, /FIND AN EIRCODE/);
+    assert.doesNotMatch(await page.locator("#conversation").innerText(), /Have you already been granted permission to remain in Ireland/);
+
+    // Non-EU long stay asks the additional permission question
+    await restart("non-eu");
+    await answer("Work");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("I have a job");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Confirm your permission and registration route/);
+
+    // Reset controls must follow the selected UI language
+    await page.selectOption("#ui-language", "ro");
+    await page.locator(".restart-button").click();
+    const ctaChoice = page.locator('[data-path="cta"]');
+    await ctaChoice.waitFor({ state: "visible" });
+    assert.match(await ctaChoice.innerText(), /Cetățean irlandez sau britanic/);
+    await page.selectOption("#ui-language", "en");
+
+    // Saving and restoring a checklist must survive a page reload
+    await ctaChoice.click();
+    await answer("Work");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("I have a job");
+    await page.locator(".save-plan-button").click();
+    assert.match(await page.locator(".progress-dashboard-status").innerText(), /Last saved on this device/);
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await page.locator(".result-card").waitFor({ state: "visible" });
+    assert.match(await page.locator("#conversation").innerText(), /Your saved plan has been restored/);
+    await page.locator(".clear-plan-button").click();
+    assert.match(await page.locator(".progress-dashboard-status").innerText(), /Saved plan cleared/);
+
+    // Check mobile layout for horizontal overflow
+    await page.setViewportSize({ width: 390, height: 844 });
+    const dimensions = await page.evaluate(() => ({
+      width: document.documentElement.clientWidth,
+      scrollWidth: document.documentElement.scrollWidth
+    }));
+    assert.ok(dimensions.scrollWidth <= dimensions.width + 1, "mobile page should not overflow horizontally");
+
+    // Legal pages load and are available from the offline cache
+    await page.goto(base + "privacy.html", { waitUntil: "domcontentloaded" });
+    assert.match(await page.locator("h1").innerText(), /Privacy notice/);
+    await page.goto(base + "sources.html", { waitUntil: "domcontentloaded" });
+    assert.match(await page.locator("h1").innerText(), /Sources & methodology/);
+
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    await page.waitForFunction(async () => (await navigator.serviceWorker.getRegistrations()).some((registration) => !!registration.active));
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller);
+    await context.setOffline(true);
+    await page.goto(base + "privacy.html", { waitUntil: "domcontentloaded" });
+    assert.match(await page.locator("h1").innerText(), /Privacy notice/);
+    await page.goto(base + "sources.html", { waitUntil: "domcontentloaded" });
+    assert.match(await page.locator("h1").innerText(), /Sources & methodology/);
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    assert.match(await page.title(), /CICAN ARRIVAL DUBLIN/);
+    await context.setOffline(false);
+
+    assert.deepEqual(pageErrors, [], "browser should not report uncaught JavaScript errors");
+    process.stdout.write("Browser smoke tests passed: CTA, EU, non-EU, conditional permissions, accommodation, language reset, save/restore, mobile layout, legal pages and offline cache.\n");
+  } finally {
+    await browser.close();
+    await new Promise((resolve) => server.close(resolve));
+  }
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
