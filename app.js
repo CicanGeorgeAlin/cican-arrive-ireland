@@ -11,6 +11,7 @@
   const progressCount = $("progress-count");
   const voiceLanguage = $("voice-language");
   const soundToggle = $("sound-toggle");
+  const SAVED_PLAN_KEY = "cican-arrive-plan-v1";
 
   const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, children: null, step: 0 };
   let recognition = null;
@@ -152,6 +153,44 @@
     return { icon, title, description, url, linkText };
   }
 
+  function readSavedPlan() {
+    try {
+      const raw = localStorage.getItem(SAVED_PLAN_KEY);
+      if (!raw) return null;
+      const saved = JSON.parse(raw);
+      if (!saved || saved.version !== 1 || !saved.state || !["eu", "non-eu"].includes(saved.state.pathway) || !Array.isArray(saved.completed)) return null;
+      return saved;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function savePlanProgress(statusElement) {
+    const completed = [...conversation.querySelectorAll("input[data-plan-check]:checked")].map(box => box.dataset.planCheck);
+    try {
+      localStorage.setItem(SAVED_PLAN_KEY, JSON.stringify({ version: 1, state: { ...state }, completed }));
+      if (statusElement) statusElement.textContent = t("Saved on this device only. You can clear it at any time.");
+      return true;
+    } catch (_) {
+      if (statusElement) statusElement.textContent = t("Could not save here. Check your browser storage settings.");
+      return false;
+    }
+  }
+
+  function clearSavedPlan() {
+    try { localStorage.removeItem(SAVED_PLAN_KEY); } catch (_) {}
+  }
+
+  function restoreSavedPlan() {
+    const saved = readSavedPlan();
+    if (!saved || !saved.state.purpose || !saved.state.arrived || !saved.state.accommodation) return false;
+    Object.assign(state, saved.state);
+    addMessage("Welcome back! Your saved plan has been restored on this device. ☘️");
+    showRoadmap();
+    return true;
+  }
+
+
   function showRoadmap() {
     state.step = journeySteps().length;
     progressCount.textContent = "Your plan";
@@ -227,6 +266,30 @@
     const intro = document.createElement("p");
     intro.textContent = t(state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + t(state.purpose) + " · " + t(state.arrived) + " · " + t(state.accommodation);
     card.appendChild(intro);
+    const dashboard = document.createElement("section");
+    dashboard.className = "progress-dashboard";
+    const dashboardTitle = document.createElement("h4");
+    dashboardTitle.dataset.i18n = "Your progress";
+    dashboardTitle.textContent = t("Your progress");
+    const dashboardCount = document.createElement("strong");
+    dashboardCount.className = "progress-dashboard-count";
+    const dashboardTrack = document.createElement("div");
+    dashboardTrack.className = "progress-dashboard-track";
+    const dashboardFill = document.createElement("div");
+    dashboardFill.className = "progress-dashboard-fill";
+    dashboardTrack.appendChild(dashboardFill);
+    const dashboardStatus = document.createElement("p");
+    dashboardStatus.className = "progress-dashboard-status";
+    dashboardStatus.dataset.i18n = "Not saved yet. Choose Save my progress if you want to return later.";
+    dashboardStatus.textContent = t(dashboardStatus.dataset.i18n);
+    const updateDashboard = () => {
+      const checks = [...card.querySelectorAll("input[data-plan-check]")];
+      const done = checks.filter(box => box.checked).length;
+      dashboardCount.textContent = done + " / " + checks.length + " " + t("steps complete");
+      dashboardFill.style.width = (checks.length ? done / checks.length * 100 : 0) + "%";
+    };
+    dashboard.append(dashboardTitle, dashboardCount, dashboardTrack, dashboardStatus);
+    card.appendChild(dashboard);
     const timelineHeading = document.createElement("h4");
     timelineHeading.className = "first-month-heading";
     timelineHeading.dataset.i18n = "Your first month — a gentle timeline";
@@ -261,6 +324,13 @@
         completion.className = "task-completion";
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
+        checkbox.dataset.planCheck = "timeline:" + label;
+        const saved = readSavedPlan();
+        checkbox.checked = !!(saved && saved.completed.includes(checkbox.dataset.planCheck));
+        checkbox.addEventListener("change", () => {
+          updateDashboard();
+          if (readSavedPlan()) savePlanProgress(dashboardStatus);
+        });
         checkbox.setAttribute("aria-label", t("Mark this step as complete"));
         const completionText = document.createElement("span");
         completionText.dataset.i18n = "Mark as done";
@@ -283,6 +353,13 @@
       completion.className = "task-completion";
       const checkbox = document.createElement("input");
       checkbox.type = "checkbox";
+      checkbox.dataset.planCheck = "task:" + item.title;
+      const saved = readSavedPlan();
+      checkbox.checked = !!(saved && saved.completed.includes(checkbox.dataset.planCheck));
+      checkbox.addEventListener("change", () => {
+        updateDashboard();
+        if (readSavedPlan()) savePlanProgress(dashboardStatus);
+      });
       checkbox.setAttribute("aria-label", t("Mark this step as complete"));
       const completionText = document.createElement("span");
       completionText.dataset.i18n = "Mark as done";
@@ -318,7 +395,26 @@
     printButton.dataset.i18n = "Print or save as PDF";
     printButton.textContent = t("Print or save as PDF") + " 🖨️";
     printButton.addEventListener("click", () => window.print());
-    planActions.appendChild(printButton);
+    const saveButton = document.createElement("button");
+    saveButton.type = "button";
+    saveButton.className = "save-plan-button";
+    saveButton.dataset.i18n = "Save my progress";
+    saveButton.textContent = t("Save my progress") + " 💾";
+    saveButton.addEventListener("click", () => {
+      if (savePlanProgress(dashboardStatus)) saveButton.textContent = t("Progress saved") + " ✓";
+    });
+    const clearButton = document.createElement("button");
+    clearButton.type = "button";
+    clearButton.className = "clear-plan-button";
+    clearButton.dataset.i18n = "Clear saved plan";
+    clearButton.textContent = t("Clear saved plan");
+    clearButton.addEventListener("click", () => {
+      clearSavedPlan();
+      dashboardStatus.textContent = t("Saved plan cleared from this device.");
+      saveButton.textContent = t("Save my progress") + " 💾";
+    });
+    planActions.append(saveButton, printButton, clearButton);
+    updateDashboard();
     card.appendChild(planActions);
     conversation.appendChild(card);
     addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
@@ -335,6 +431,7 @@
   }
 
   function reset() {
+    clearSavedPlan();
     Object.keys(state).forEach(k => state[k] = null);
     state.step = 0;
     conversation.innerHTML = "";
@@ -438,7 +535,7 @@
     handleTypedAnswer(value);
   });
   input.addEventListener("input", () => { send.disabled = !input.value.trim(); });
-  bindEntryChoices();
+  if (!restoreSavedPlan()) bindEntryChoices();
   initSpeechRecognition();
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
