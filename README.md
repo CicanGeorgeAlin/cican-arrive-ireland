@@ -94,3 +94,8 @@ Saved plans now record the local save time and display it in the visitor's selec
 ## V1.5 — Smoother keyboard and screen-reader navigation
 
 When a visitor chooses an answer, keyboard focus now moves to the next available answer option. When the guided conversation finishes and the personalised roadmap appears, focus moves to the restart control rather than remaining on a removed answer button. This makes the step-by-step flow easier to complete without a mouse or touchscreen. Service-worker cache version 16.
+
+
+## V1.6 — More reliable typed answers and voice fallback
+
+Typed answers are now matched against complete option labels rather than isolated words, reducing accidental selections from partial matches. Matching is case-insensitive, ignores accents and punctuation, and accepts the selected interface-language label. Microphone errors now explain whether speech recognition is unsupported, permission is blocked, no microphone is detected or no speech was heard; visitors can always continue by typing or tapping. Voice status messages are translated into Romanian. Service-worker cache version 17.
