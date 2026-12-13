@@ -82,3 +82,9 @@ test("privacy and sources pages are linked from the main site", () => {
   assert.match(sources, /Immigration Service Delivery/);
   assert.match(sources, /Common Travel Area/);
 });
+
+
+test("non-EU permission follow-up is conditional on a longer or uncertain stay", () => {
+  const app = read("app.js");
+  assert.match(app, /state\.duration === "Yes, more than 90 days" \|\| state\.duration === "I'm not sure"/);
+});
