@@ -141,6 +141,15 @@ async function main() {
     await page.locator(".clear-plan-button").click();
     assert.match(await page.locator(".progress-dashboard-status").innerText(), /Saved plan cleared/);
 
+    // Spanish UI must translate the newcomer interjection, not just the controls.
+    await page.selectOption("#ui-language", "es");
+    await restart("cta");
+    await page.locator('.option-button[data-i18n="Work"]').click();
+    const spanishConversation = await page.locator("#conversation").innerText();
+    assert.match(spanishConversation, /¡Un trabajo es emocionante!/);
+    assert.doesNotMatch(spanishConversation, /A job is exciting — but I had questions/);
+    await page.selectOption("#ui-language", "en");
+
     // Check mobile layout for horizontal overflow
     await page.setViewportSize({ width: 390, height: 844 });
     const dimensions = await page.evaluate(() => {
