@@ -12,7 +12,7 @@
   const voiceLanguage = $("voice-language");
   const soundToggle = $("sound-toggle");
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, step: 0 };
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, children: null, step: 0 };
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -86,6 +86,12 @@
     } else {
       shared.push(
         { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
+      );
+    }
+    if (state.purpose === "Join family") {
+      shared.push(
+        { key: "familyPlan", prompt: "What's your family situation? ❤️", options: [["🤝","I'm joining family already in Ireland"],["👨‍👩‍👧","We're arriving together"],["✈️","My family will join me later"],["🤔","I'm not sure yet"]] },
+        { key: "children", prompt: "Are any children moving with you or joining you? 🧒", options: [["👧","Yes, children are involved"],["👤","No children"],["🤔","I'd rather not say"]] }
       );
     }
     return shared;
@@ -163,6 +169,22 @@
       }
     } else {
       tasks.push(task("🇪🇺","Know your EU / EEA / Swiss residence rights","You generally do not need an Irish visa or immigration registration. If staying longer than three months, residence conditions can depend on work, self-employment, study, resources and health insurance.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","UNDERSTAND YOUR RIGHTS"));
+    }
+    if (state.purpose === "Join family") {
+      if (state.pathway === "eu") {
+        tasks.push(task("❤️","Check the family residence route","Family rights depend on your relationship to the EU/EEA/Swiss citizen and that person's residence basis in Ireland. Non-EU family members may need a visa before travel and a residence application after arrival. Check the official categories before making plans.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","EU FAMILY RIGHTS"));
+      } else {
+        tasks.push(task("❤️","Check the family reunification route","Family reunification is not automatic. Eligibility can depend on the sponsor's immigration category, relationship, waiting period, finances and other evidence. The Irish policy changed in June 2026; use the current policy and FAQ for applications made now. Do not book travel based on assumptions.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","CURRENT FAMILY REUNIFICATION RULES"));
+        tasks.push(task("📋","Check the current family reunification policy","Immigration Service Delivery publishes the policy version and explains which version applies based on the application date. Check the latest policy and the relevant route for your family member.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/policy-document-archive/","POLICY VERSION ARCHIVE"));
+      }
+      if (state.familyPlan === "I'm joining family already in Ireland") {
+        tasks.push(task("🧭","Confirm the sponsor's status and your own route","Before applying, identify the family member's Irish citizenship or immigration permission and check which family category applies. Different routes apply to Irish, EU/EEA/Swiss, UK and non-EEA sponsors.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-of-family-members/","COMPARE FAMILY ROUTES"));
+      }
+      if (state.children === "Yes, children are involved") {
+        tasks.push(task("🏫","Find schools and contact them about enrolment","Use the Department of Education's Find a School map to identify nearby primary and post-primary schools. Contact schools directly about admissions policies, available places and documents; the map is not an enrolment application.","https://www.gov.ie/en/department-of-education/services/find-a-school/","FIND A SCHOOL"));
+        tasks.push(task("💉","Check your child's vaccination record","Bring any available vaccination records and ask a GP, public health nurse or local immunisation team about the Irish schedule and catch-up vaccines. The HSE says most missed childhood vaccines can be caught up.","https://www2.hse.ie/babies-children/vaccines-your-child/","CHILD VACCINATION GUIDANCE"));
+        tasks.push(task("👨‍👩‍👧","Check Child Benefit eligibility","Child Benefit is not automatic for every newcomer. Eligibility includes the Habitual Residence Condition and rules about the child's age and residence. Check the current Department of Social Protection guidance before applying.","https://www.citizensinformation.ie/en/social-welfare/families-and-children/child-benefit/","CHILD BENEFIT RULES"));
+      }
     }
     tasks.push(task("🧾","Check whether you need a PPS Number","You need a valid reason to apply, plus evidence of identity and address. The Department lists examples such as taking up employment or accessing a specified public service. Never share your PPS Number in this app.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
     if (state.work === "I have a job") {
