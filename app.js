@@ -39,7 +39,7 @@
     const avatar = document.createElement("div");
     avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
     avatar.setAttribute("role", "img");
-    avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival in green hoodie", "tourist-yellow": "New arrival in yellow hoodie", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVE character");
+    avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival in green hoodie", "tourist-yellow": "New arrival in yellow hoodie", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVAL DUBLIN character");
     if (who === "user") row.append(bubble, avatar);
     else row.append(avatar, bubble);
     conversation.appendChild(row);
@@ -502,7 +502,7 @@
     updateCategoryView();
     const disclaimer = document.createElement("p");
     disclaimer.className = "disclaimer";
-    disclaimer.dataset.i18n = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
+    disclaimer.dataset.i18n = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVAL DUBLIN is independent and does not make government decisions.";
     disclaimer.textContent = t(disclaimer.dataset.i18n);
     card.appendChild(disclaimer);
     const planActions = document.createElement("div");
