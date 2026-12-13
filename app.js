@@ -469,7 +469,10 @@
       link.dataset.i18n = item.linkText;
       link.dataset.i18nSuffix = " ↗";
       link.textContent = t(item.linkText) + " ↗";
-      body.append(title, desc, link, completion);
+      const sourceHost = document.createElement("small");
+      sourceHost.className = "task-source";
+      sourceHost.textContent = t("Source:") + " " + new URL(item.url).hostname.replace(/^www\\./, "");
+      body.append(title, desc, link, sourceHost, completion);
       row.append(emoji, body);
       card.appendChild(row);
     });
