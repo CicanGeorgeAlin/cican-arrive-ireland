@@ -18,11 +18,11 @@ test("all required application assets exist", () => {
 
 test("HTML IDs are unique", () => {
   const html = read("index.html");
-  const ids = [...html.matchAll(/\\bid="([^"]+)"/g)].map((match) => match[1]);
+  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]);
   assert.equal(ids.length, new Set(ids).size, "duplicate id found");
 });
 
-test("the three legal arrival pathways are present", () => {
+test("the three arrival pathways are present", () => {
   const html = read("index.html");
   const app = read("app.js");
   for (const pathway of ["cta", "eu", "non-eu"]) {
@@ -35,23 +35,23 @@ test("the three legal arrival pathways are present", () => {
 
 test("reset recreates language-aware pathway controls", () => {
   const app = read("app.js");
-  assert.match(app, /window\\.CICAN_I18N\\.apply\\(\\)/);
+  assert.match(app, /window\.CICAN_I18N\.apply\(\)/);
   assert.match(app, /data-i18n="Irish or UK citizen"/);
   assert.match(app, /data-path="cta"/);
 });
 
 test("the real founder portrait is used for the CICAN avatar", () => {
   const css = read("styles.css");
-  assert.match(css, /\\.character-avatar\\.cican[\\s\\S]*?assets\\/cican\\.jpg/);
+  assert.match(css, /\.character-avatar\.cican[\s\S]*?assets\/cican\.jpg/);
 });
 
 test("service-worker precache entries all exist", () => {
   const sw = read("sw.js");
-  const match = sw.match(/const APP_FILES = \\[(.*?)\\];/s);
+  const match = sw.match(/const APP_FILES = \[(.*?)\];/s);
   assert.ok(match, "APP_FILES declaration should exist");
   const files = [...match[1].matchAll(/"([^"]+)"/g)].map((item) => item[1]);
   for (const file of files) {
-    const localPath = file.replace(/^\\.\\//, "");
+    const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
   assert.match(sw, /cican-arrive-v21/);
@@ -64,7 +64,7 @@ test("manifest is valid JSON and names the project", () => {
 
 test("application external destinations use HTTPS", () => {
   const app = read("app.js");
-  const urls = [...app.matchAll(/https?:\\/\\/[^"'\\s)]+/g)].map((match) => match[0]);
+  const urls = [...app.matchAll(/https?:\/\/[^"'\s)]+/g)].map((match) => match[0]);
   assert.ok(urls.length > 10, "expected the official information links to be present");
   assert.ok(urls.every((url) => url.startsWith("https://")), "all external links should use HTTPS");
 });
