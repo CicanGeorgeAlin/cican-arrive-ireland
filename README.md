@@ -127,3 +127,8 @@ The three arrival pathways now include pathway-specific border-entry signposting
 ## V1.11 — Privacy notice and evidence directory
 
 Added dedicated Privacy Notice and Sources & Methodology pages, linked from the main footer and included in the offline app cache. The privacy notice explains browser-local questionnaire handling, optional saved progress, browser speech services, Google Maps and offline caching. The source directory groups the principal official Irish government, public-service, consumer, health, education and transport sources used by the guide. The service-worker cache is version 25.
+
+
+## V1.12 — More relevant non-EU follow-up questions
+
+The non-EU guided journey now asks about immigration permission only when the visitor plans to stay more than 90 days or is unsure about the duration. Visitors who select 90 days or less no longer receive an unnecessary residence-permission follow-up. This keeps the questionnaire shorter while preserving the official visa and border-entry checks. The service-worker cache is version 26.
