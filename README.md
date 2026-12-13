@@ -69,3 +69,8 @@ The personalised roadmap now includes a suggested first 24 hours / first week / 
 ## V1.0 — Personal progress dashboard
 
 The roadmap includes a progress summary and an explicit **Save my progress** action. Saving is opt-in. When chosen, the browser stores the selected journey answers and completed checklist keys in local browser storage on that device only; the app does not send this data to a server. A returning visitor on the same browser can reopen the saved roadmap. The user can clear the saved plan from the dashboard or choose Start again. If browser storage is unavailable or cleared, the app continues to work but cannot restore the plan. The dashboard and saved-plan controls are translated into Romanian. Service-worker cache version 11.
+
+
+## V1.1 — Topic navigation
+
+The personalised roadmap now includes topic filters: All topics, Immigration, Work & money, Housing & family, Health & care, Transport & phone, Support & safety, and Essentials. Selecting a topic filters the roadmap task cards in place and shows how many cards are visible. The progress dashboard still counts all tasks, including those temporarily filtered out. Navigation labels are translated into Romanian. Service-worker cache version 12.
