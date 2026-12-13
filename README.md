@@ -137,3 +137,8 @@ The non-EU guided journey now asks about immigration permission only when the vi
 ## V1.13 — Complete external-resource privacy disclosure
 
 The privacy notice now also explains that the online stylesheet requests web-font files from Google Fonts and that the font provider may receive technical request information. A system-font fallback remains available when the external fonts cannot load. The service-worker cache is version 27.
+
+
+## V1.14 — Accommodation pathway accuracy
+
+The guide now distinguishes people who have a settled place, people still searching for a rental, and people in temporary accommodation. It no longer shows Eircode and tenancy-specific prompts to every temporary-accommodation user. Temporary stays receive booking-proof and consumer-rights signposting instead. The source directory includes the CCPC's accommodation-rights guidance. The service-worker cache is version 28.
