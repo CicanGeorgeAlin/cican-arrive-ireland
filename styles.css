@@ -52,3 +52,25 @@
 .cast-card .character-avatar{
   background-size:auto 180%;
 }
+
+
+/* V0.5: personal checklist and printer-friendly arrival plan */
+.task-completion{display:flex;align-items:center;gap:8px;margin-top:10px;color:#526174;font-size:12px;font-weight:650;cursor:pointer}
+.task-completion input{width:18px;height:18px;accent-color:#21865a}
+.task:has(.task-completion input:checked){background:#f0faf4;border-color:#b8e3c8}
+.task:has(.task-completion input:checked) strong{text-decoration:line-through;color:#537b64}
+.plan-actions{display:flex;justify-content:flex-end;margin-top:18px}
+.print-plan-button{border:0;border-radius:12px;padding:12px 17px;background:#123d2e;color:#fff;font:700 13px inherit;cursor:pointer}
+.print-plan-button:focus-visible,.task-completion input:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}
+@media print{
+  @page{size:A4;margin:15mm}
+  body{background:#fff!important;color:#111!important}
+  .app-shell{max-width:none!important;padding:0!important}
+  .topbar,.hero,.cast-strip,.trust-strip,.footer,.chat-heading,.progress-wrap,.chat-input-row,.voice-status,.option-list,.choice-grid,.restart-button,.plan-actions,.message-row{display:none!important}
+  main,.chat-card,.conversation,.result-card{display:block!important;max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:#fff!important;color:#111!important}
+  .result-card h3{font-size:22pt!important;color:#111!important}
+  .result-card>p,.task strong,.task small,.task a,.disclaimer,.task-completion{color:#111!important}
+  .task{break-inside:avoid;background:#fff!important;border:1px solid #bbb!important;box-shadow:none!important}
+  .task a:after{content:" (" attr(href) ")";display:block;font-size:8pt;overflow-wrap:anywhere}
+  .task-completion input{print-color-adjust:exact}
+}
