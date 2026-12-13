@@ -96,3 +96,13 @@
   .task a:after{content:" (" attr(href) ")";display:block;font-size:8pt;overflow-wrap:anywhere}
   .task-completion input{print-color-adjust:exact}
 }
+
+
+/* V1.2: quick nearby searches; location is handled by the map provider, not CICAN. */
+.nearby-services{margin:18px 0;padding:15px;border:1px solid #dce9df;border-radius:16px;background:#f8fcf9}
+.nearby-services h4{margin:0 0 6px;color:#153f2f;font-size:15px}
+.nearby-services>p{margin:0 0 12px;color:#647467;font-size:11px;line-height:1.5}
+.nearby-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.nearby-service-link{display:block;padding:11px 12px;border:1px solid #d4e2d8;border-radius:12px;background:#fff;color:#315342;font-size:11px;font-weight:750;text-decoration:none}
+.nearby-service-link:hover,.nearby-service-link:focus-visible{border-color:#246b47;background:#effaf3;outline:3px solid #f3b61f;outline-offset:2px}
+@media(max-width:520px){.nearby-services{padding:12px}.nearby-service-grid{grid-template-columns:1fr}}
