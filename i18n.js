@@ -233,7 +233,8 @@
   "Transport & phone": "Transport și telefon",
   "Support & safety": "Sprijin și siguranță",
   "Essentials": "Informații esențiale",
-  "topics shown": "subiecte afișate"
+  "topics shown": "subiecte afișate",
+  "Source:": "Sursă:"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
