@@ -175,7 +175,19 @@
   "FIND A GP": "GĂSEȘTE UN MEDIC DE FAMILIE",
   "Check GP Visit Card and Medical Card information": "Verifică informațiile despre GP Visit Card și Medical Card",
   "A GP Visit Card covers GP visits, while medicines and other services may still have charges. Eligibility and application routes vary, so check the current HSE guidance rather than assuming you qualify.": "GP Visit Card acoperă consultațiile la medicul de familie, însă medicamentele și alte servicii pot costa în continuare. Eligibilitatea și procedurile de aplicare diferă; verifică informațiile HSE actuale și nu presupune că te califici.",
-  "CHECK CARD ELIGIBILITY": "VERIFICĂ ELIGIBILITATEA CARDULUI"
+  "CHECK CARD ELIGIBILITY": "VERIFICĂ ELIGIBILITATEA CARDULUI",
+  "Prepare to open a bank account": "Pregătește deschiderea unui cont bancar",
+  "Banks set their own account-opening checks. The CCPC explains that providers commonly ask for valid photo ID and recent proof of address, but accepted documents and application methods vary. Contact your chosen provider before applying; never send bank details through this guide.": "Băncile își stabilesc propriile verificări la deschiderea contului. CCPC explică faptul că furnizorii solicită de obicei un act de identitate valabil cu fotografie și o dovadă recentă a adresei, însă documentele acceptate și metodele de aplicare diferă. Contactează banca aleasă înainte de a aplica; nu trimite niciodată date bancare prin acest ghid.",
+  "BANK ACCOUNT CHECKLIST": "LISTĂ CONT BANCAR",
+  "Choose a mobile phone plan": "Alege un abonament sau o cartelă pentru telefon",
+  "Compare prepaid and bill-pay options, coverage, data allowances, contract length and total cost before choosing. ComReg provides a free comparison tool; availability and prices change, so check providers directly.": "Compară opțiunile preplătite și abonamentele, acoperirea, datele mobile incluse, durata contractului și costul total înainte de a alege. ComReg oferă un instrument gratuit de comparație; disponibilitatea și prețurile se schimbă, așa că verifică direct la furnizori.",
+  "COMPARE MOBILE PLANS": "COMPARĂ PLANURILE MOBILE",
+  "Find the Eircode for your address": "Găsește Eircode-ul adresei tale",
+  "An Eircode is the unique postcode for an address. Use the official Eircode Finder to look up an existing property; you do not need to apply for an Eircode yourself. Some new or unusual addresses may not appear immediately.": "Eircode este codul poștal unic al unei adrese. Folosește instrumentul oficial Eircode Finder pentru a căuta o proprietate existentă; nu trebuie să soliciți personal un Eircode. Unele adrese noi sau neobișnuite pot să nu apară imediat.",
+  "FIND AN EIRCODE": "GĂSEȘTE UN EIRCODE",
+  "Search safely and avoid rental scams": "Caută în siguranță și evită fraudele cu chirii",
+  "View the property in person, verify who is offering it, get written terms and a receipt, and do not pay a deposit before you have checked the property and agreement. Be wary of pressure, unusually cheap listings and requests to pay before a viewing.": "Vizitează personal locuința, verifică identitatea persoanei care o oferă, obține condițiile în scris și o chitanță și nu plăti un depozit înainte să verifici proprietatea și acordul. Ferește-te de presiuni, anunțuri neobișnuit de ieftine și cereri de plată înainte de vizionare.",
+  "AVOID RENTAL SCAMS": "EVITĂ FRAUDELE CU CHIRII"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
