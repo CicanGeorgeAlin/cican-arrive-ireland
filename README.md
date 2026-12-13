@@ -132,3 +132,8 @@ Added dedicated Privacy Notice and Sources & Methodology pages, linked from the 
 ## V1.12 — More relevant non-EU follow-up questions
 
 The non-EU guided journey now asks about immigration permission only when the visitor plans to stay more than 90 days or is unsure about the duration. Visitors who select 90 days or less no longer receive an unnecessary residence-permission follow-up. This keeps the questionnaire shorter while preserving the official visa and border-entry checks. The service-worker cache is version 26.
+
+
+## V1.13 — Complete external-resource privacy disclosure
+
+The privacy notice now also explains that the online stylesheet requests web-font files from Google Fonts and that the font provider may receive technical request information. A system-font fallback remains available when the external fonts cannot load. The service-worker cache is version 27.
