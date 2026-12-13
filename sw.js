@@ -1,4 +1,4 @@
-const CACHE_NAME = "cican-arrive-v7";
+const CACHE_NAME = "cican-arrive-v8";
 const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js", "./i18n.js", "./manifest.webmanifest", "./icon.svg", "./assets/characters-hd.png"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
