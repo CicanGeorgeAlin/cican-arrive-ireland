@@ -26,7 +26,7 @@ The experience is a short, friendly guided conversation that produces practical 
 
 ## Character cast
 
-The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The character artwork is stored in `assets/characters.svg` as a compact four-portrait sprite. The Garda character is fictional and does not represent or speak for An Garda Síochána.
+The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The high-definition four-character artwork is stored in `assets/characters-hd.png` and used across the welcome area, character cards and conversation avatars. The older SVG sprite is retained as a fallback asset but is not the active avatar artwork. The Garda character is fictional and does not represent or speak for An Garda Síochána.
 
 ## Technology
 
@@ -45,7 +45,7 @@ The application includes browser-based speech features where supported. Micropho
 
 ## Status
 
-Early foundation build. The current roadmap is an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
+Early interactive build. The guided journey now asks pathway-specific stay-duration and permission questions, and makes selected roadmap items conditional on the visitor's answers (including non-EU first-registration signposting, study information and employment tax setup). It remains an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
 
 ## Independence
 
