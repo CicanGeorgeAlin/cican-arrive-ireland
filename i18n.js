@@ -235,7 +235,20 @@
   "Essentials": "Informații esențiale",
   "topics shown": "subiecte afișate",
   "Source:": "Sursă:",
-  "Last saved on this device:": "Ultima salvare pe acest dispozitiv:"
+  "Last saved on this device:": "Ultima salvare pe acest dispozitiv:",
+  "Voice input isn't available in this browser. You can still type or tap the answer buttons.": "Introducerea vocală nu este disponibilă în acest browser. Poți scrie sau poți apăsa butoanele de răspuns.",
+  "Voice input is not supported by this browser": "Acest browser nu acceptă introducerea vocală",
+  "Listening… go ahead, I'm all ears. 👂": "Ascult… te ascult cu atenție. 👂",
+  "No speech was recognised. Try again, type, or tap an answer.": "Nu am recunoscut vorbirea. Încearcă din nou, scrie sau apasă un răspuns.",
+  "Got it! Check the words, then tap Send.": "Am înțeles! Verifică textul, apoi apasă Trimite.",
+  "Microphone permission was blocked. You can enable it in your browser settings.": "Permisiunea pentru microfon a fost blocată. O poți activa în setările browserului.",
+  "Microphone access is not allowed by this browser or device. You can still type or tap an answer.": "Accesul la microfon nu este permis de browser sau dispozitiv. Poți scrie sau poți apăsa un răspuns.",
+  "No microphone was found. You can still type or tap an answer.": "Nu a fost găsit niciun microfon. Poți scrie sau poți apăsa un răspuns.",
+  "Couldn't hear that clearly. Try again, type, or tap an answer.": "Nu am auzit clar. Încearcă din nou, scrie sau apasă un răspuns.",
+  "Voice recognition language set. Spoken replies use your browser's available voice.": "Limba recunoașterii vocale a fost setată. Răspunsurile rostite folosesc vocea disponibilă în browser.",
+  "One moment — the microphone is already listening.": "Un moment — microfonul ascultă deja.",
+  "Spoken replies are on (using your browser's voice).": "Răspunsurile rostite sunt activate (folosind vocea browserului).",
+  "Spoken replies are off.": "Răspunsurile rostite sunt dezactivate."
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
