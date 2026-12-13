@@ -75,6 +75,15 @@
 .save-plan-button:focus-visible,.clear-plan-button:focus-visible,.print-plan-button:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}
 @media(max-width:520px){.plan-actions{justify-content:stretch}.plan-actions button{flex:1 1 100%}.progress-dashboard{padding:13px}}
 
+
+.roadmap-category-nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px;padding:13px;border:1px solid #dce9df;border-radius:16px;background:#f8fcf9}
+.roadmap-category-button{border:1px solid #d4e2d8;border-radius:999px;padding:9px 13px;background:#fff;color:#315342;font:700 12px inherit;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.roadmap-category-button.active{border-color:#246b47;background:#246b47;color:#fff}
+.roadmap-category-button:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}
+.roadmap-category-count{flex-basis:100%;margin:2px 0 0;color:#647467;font-size:11px}
+.task[hidden]{display:none!important}
+@media(max-width:520px){.roadmap-category-nav{gap:7px;padding:10px}.roadmap-category-button{padding:9px 11px;font-size:11px}}
+
 @media print{
   @page{size:A4;margin:15mm}
   body{background:#fff!important;color:#111!important}
