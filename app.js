@@ -25,7 +25,7 @@
     { key: "work", prompt: "What's the work situation? 💼", options: [["✅","I have a job"],["🔍","Looking for work"],["🎓","Not working / studying"],["🤔","Not sure yet"]] }
   ];
 
-  function addMessage(text, who = "bot") {
+  function addMessage(text, who = "bot", character = "cican") {
     const row = document.createElement("div");
     row.className = who === "user" ? "message-row user-row" : "message-row";
     const bubble = document.createElement("div");
@@ -33,13 +33,12 @@
     const p = document.createElement("p");
     p.textContent = text;
     bubble.appendChild(p);
-    if (who === "bot") {
-      const avatar = document.createElement("div");
-      avatar.className = "bot-avatar";
-      avatar.textContent = "C";
-      row.appendChild(avatar);
-    }
-    row.appendChild(bubble);
+    const avatar = document.createElement("div");
+    avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
+    avatar.setAttribute("role", "img");
+    avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival in green hoodie", "tourist-yellow": "New arrival in yellow hoodie", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVE character");
+    if (who === "user") row.append(bubble, avatar);
+    else row.append(avatar, bubble);
     conversation.appendChild(row);
     conversation.scrollTop = conversation.scrollHeight;
     if (who === "bot" && speakReplies) speak(text);
@@ -47,7 +46,7 @@
 
   function chooseOption(label) {
     if (activeOptionsWrap) activeOptionsWrap.remove();
-    addMessage(label, "user");
+    addMessage(label, "user", state.tourist || "tourist-green");
     const callback = activeOptionCallback;
     activeOptions = [];
     activeOptionCallback = null;
@@ -81,11 +80,13 @@
 
   function startPathway(path) {
     state.pathway = path;
+    state.tourist = path === "eu" ? "tourist-green" : "tourist-yellow";
     $("entry-choices").remove();
-    addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : "Non-EU citizen 🌍", "user");
+    addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
       : "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.");
+    addMessage("Our Garda guide points you towards official public-safety information when relevant. This is a fictional learning character, not an official Garda voice.", "bot", "garda");
     askStep(0);
   }
 
