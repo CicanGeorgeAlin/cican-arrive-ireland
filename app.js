@@ -556,8 +556,9 @@
     const choices = document.createElement("div");
     choices.className = "choice-grid";
     choices.id = "entry-choices";
-    choices.innerHTML = '<button class="choice-card eu-choice" data-path="eu" type="button"><span class="choice-emoji">🇪🇺</span><strong>EU / EEA / Swiss citizen</strong><small>My journey starts in Europe</small><span class="choice-arrow">Let’s go →</span></button><button class="choice-card non-eu-choice" data-path="non-eu" type="button"><span class="choice-emoji">🌍</span><strong>Non-EU citizen</strong><small>My journey starts elsewhere</small><span class="choice-arrow">Let’s go →</span></button>';
+    choices.innerHTML = '<button class="choice-card cta-choice" data-path="cta" type="button"><span class="choice-emoji">🇮🇪</span><strong><span data-i18n="Irish or UK citizen">Irish or UK citizen</span></strong><small><span data-i18n="My rights come from the Common Travel Area">My rights come from the Common Travel Area</span></small><span class="choice-arrow" data-i18n="Let\'s go →">Let\'s go →</span></button><button class="choice-card eu-choice" data-path="eu" type="button"><span class="choice-emoji">🇪🇺</span><strong><span data-i18n="EU / EEA / Swiss citizen">EU / EEA / Swiss citizen</span></strong><small><span data-i18n="My journey starts in Europe">My journey starts in Europe</span></small><span class="choice-arrow" data-i18n="Let\'s go →">Let\'s go →</span></button><button class="choice-card non-eu-choice" data-path="non-eu" type="button"><span class="choice-emoji">🌍</span><strong><span data-i18n="Non-EU citizen">Non-EU citizen</span></strong><small><span data-i18n="My journey starts elsewhere">My journey starts elsewhere</span></small><span class="choice-arrow" data-i18n="Let\'s go →">Let\'s go →</span></button>';
     conversation.appendChild(choices);
+    if (window.CICAN_I18N && window.CICAN_I18N.apply) window.CICAN_I18N.apply();
     bindEntryChoices();
   }
 
