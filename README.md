@@ -74,3 +74,8 @@ The roadmap includes a progress summary and an explicit **Save my progress** act
 ## V1.1 — Topic navigation
 
 The personalised roadmap now includes topic filters: All topics, Immigration, Work & money, Housing & family, Health & care, Transport & phone, Support & safety, and Essentials. Selecting a topic filters the roadmap task cards in place and shows how many cards are visible. The progress dashboard still counts all tasks, including those temporarily filtered out. Navigation labels are translated into Romanian. Service-worker cache version 12.
+
+
+## V1.2 — Nearby service shortcuts
+
+The personalised roadmap includes optional Google Maps searches for nearby GPs and clinics, pharmacies, Garda stations, supermarkets, public transport and Citizens Information Centres. These are external map searches, not verified live directories or endorsements. CICAN does not request or receive the visitor's device location for these shortcuts; Google Maps may use its own location permissions and settings. The shortcuts and privacy explanation are available in English and Romanian. Service-worker cache version 13.
