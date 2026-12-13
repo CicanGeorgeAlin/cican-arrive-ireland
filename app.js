@@ -169,18 +169,27 @@
       const raw = localStorage.getItem(SAVED_PLAN_KEY);
       if (!raw) return null;
       const saved = JSON.parse(raw);
-      if (!saved || saved.version !== 1 || !saved.state || !["eu", "non-eu"].includes(saved.state.pathway) || !Array.isArray(saved.completed)) return null;
+      if (!saved || saved.version !== 1 || !saved.state || !["eu", "non-eu"].includes(saved.state.pathway) || !saved.state.purpose || !saved.state.arrived || !saved.state.accommodation || !Array.isArray(saved.completed) || !saved.completed.every(key => typeof key === "string")) return null;
       return saved;
     } catch (_) {
       return null;
     }
   }
 
+  function savedPlanStatus(saved) {
+    if (!saved || !saved.savedAt) return t("Saved on this device only. You can clear it at any time.");
+    const date = new Date(saved.savedAt);
+    if (Number.isNaN(date.getTime())) return t("Saved on this device only. You can clear it at any time.");
+    const locale = window.CICAN_I18N && window.CICAN_I18N.getLanguage() === "ro" ? "ro-RO" : "en-IE";
+    return t("Last saved on this device:") + " " + date.toLocaleString(locale);
+  }
+
   function savePlanProgress(statusElement) {
     const completed = [...conversation.querySelectorAll("input[data-plan-check]:checked")].map(box => box.dataset.planCheck);
     try {
-      localStorage.setItem(SAVED_PLAN_KEY, JSON.stringify({ version: 1, state: { ...state }, completed }));
-      if (statusElement) statusElement.textContent = t("Saved on this device only. You can clear it at any time.");
+      const savedAt = new Date().toISOString();
+      localStorage.setItem(SAVED_PLAN_KEY, JSON.stringify({ version: 1, state: { ...state }, completed, savedAt }));
+      if (statusElement) statusElement.textContent = savedPlanStatus({ savedAt });
       return true;
     } catch (_) {
       if (statusElement) statusElement.textContent = t("Could not save here. Check your browser storage settings.");
@@ -294,7 +303,7 @@
     dashboardStatus.dataset.i18n = "Not saved yet. Choose Save my progress if you want to return later.";
     dashboardStatus.textContent = t(dashboardStatus.dataset.i18n);
     const existingSavedPlan = readSavedPlan();
-    if (existingSavedPlan) dashboardStatus.textContent = t("Saved on this device only. You can clear it at any time.");
+    if (existingSavedPlan) dashboardStatus.textContent = savedPlanStatus(existingSavedPlan);
     const dashboardPrivacy = document.createElement("small");
     dashboardPrivacy.className = "progress-dashboard-privacy";
     dashboardPrivacy.dataset.i18n = "Saving stores your journey answers and checked tasks in this browser on this device. Nothing is sent to CICAN.";
