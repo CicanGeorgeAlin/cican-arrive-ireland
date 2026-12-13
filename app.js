@@ -273,7 +273,7 @@
     tasks.push(task("🏦","Prepare to open a bank account","Banks set their own account-opening checks. The CCPC explains that providers commonly ask for valid photo ID and recent proof of address, but accepted documents and application methods vary. Contact your chosen provider before applying; never send bank details through this guide.","https://www.ccpc.ie/manage-your-money/day-to-day-finances/current-accounts-and-bank-cards/opening-a-bank-account/","BANK ACCOUNT CHECKLIST"));
     if (state.arrived === "Arriving soon" || state.arrived === "I've arrived") {
       tasks.push(task("📱","Choose a mobile phone plan","Compare prepaid and bill-pay options, coverage, data allowances, contract length and total cost before choosing. ComReg provides a free comparison tool; availability and prices change, so check providers directly.","https://www.comreg.ie/compare-phone-and-broadband-plans/","COMPARE MOBILE PLANS"));
-      if (state.accommodation !== "Still looking") {
+      if (state.accommodation === "I have a place") {
         tasks.push(task("📍","Find the Eircode for your address","An Eircode is the unique postcode for an address. Use the official Eircode Finder to look up an existing property; you do not need to apply for an Eircode yourself. Some new or unusual addresses may not appear immediately.","https://www.eircode.ie/getting-an-eircode","FIND AN EIRCODE"));
       }
     }
@@ -288,8 +288,10 @@
     }
     if (state.accommodation === "Still looking") {
       tasks.push(task("🏡","Search safely and avoid rental scams","View the property in person, verify who is offering it, get written terms and a receipt, and do not pay a deposit before you have checked the property and agreement. Be wary of pressure, unusually cheap listings and requests to pay before a viewing.","https://www.ccpc.ie/manage-your-money/scams-and-frauds/common-scams/rental-scams/","AVOID RENTAL SCAMS"));
-    } else {
+    } else if (state.accommodation === "I have a place") {
       tasks.push(task("🏡","Understand your accommodation rights","If you rent, check the rules on deposits, tenancy registration, rent reviews and dispute resolution. Your rights depend on the type of arrangement.","https://www.rtb.ie/","TENANCY INFORMATION"));
+    } else {
+      tasks.push(task("🧳","Protect your temporary accommodation booking","Keep your booking confirmation, receipt, full address, check-in details and cancellation terms. If the accommodation is not as described or a booking is cancelled, check the CCPC guidance on your consumer rights.","https://www.ccpc.ie/consumer-advice/travel/accommodation","TEMPORARY ACCOMMODATION RIGHTS"));
     }
     tasks.push(task("🩺","Find a GP near where you live","Use the HSE Find a GP directory to search by place or address. Contact practices directly to ask whether they are accepting new patients and what fees or card arrangements apply.","https://www.hse.ie/services/find-a-gp/","FIND A GP"));
     tasks.push(task("💚","Check GP Visit Card and Medical Card information","A GP Visit Card covers GP visits, while medicines and other services may still have charges. Eligibility and application routes vary, so check the current HSE guidance rather than assuming you qualify.","https://www.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-cards/","CHECK CARD ELIGIBILITY"));
