@@ -27,7 +27,7 @@ The experience is a short, friendly guided conversation that produces practical 
 
 ## Character cast
 
-The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The high-definition four-character artwork is stored in `assets/characters-hd.png` and used across the welcome area, character cards and conversation avatars. The older SVG sprite is retained as a fallback asset but is not the active avatar artwork. The Garda character is fictional and does not represent or speak for An Garda Síochána.
+The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The real CICAN founder portrait is stored in `assets/cican.jpg` and used in every CICAN avatar position. The other three newcomer and fictional Garda illustrations come from `assets/characters-hd.png`. The older SVG sprite is retained as a fallback asset but is not the active avatar artwork. The Garda character is fictional and does not represent or speak for An Garda Síochána.
 
 ## Technology
 
