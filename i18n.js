@@ -215,7 +215,17 @@
   "Progress saved": "Progres salvat",
   "Clear saved plan": "Șterge planul salvat",
   "Saved plan cleared from this device.": "Planul salvat a fost șters de pe acest dispozitiv.",
-  "Saving stores your journey answers and checked tasks in this browser on this device. Nothing is sent to CICAN.": "Salvarea păstrează răspunsurile despre traseul tău și pașii bifați în acest browser, pe acest dispozitiv. Nimic nu este trimis către CICAN."
+  "Saving stores your journey answers and checked tasks in this browser on this device. Nothing is sent to CICAN.": "Salvarea păstrează răspunsurile despre traseul tău și pașii bifați în acest browser, pe acest dispozitiv. Nimic nu este trimis către CICAN.",
+  "Jump to a topic": "Mergi direct la un subiect",
+  "All topics": "Toate subiectele",
+  "Immigration": "Imigrare",
+  "Work & money": "Muncă și bani",
+  "Housing & family": "Locuință și familie",
+  "Health & care": "Sănătate și îngrijire",
+  "Transport & phone": "Transport și telefon",
+  "Support & safety": "Sprijin și siguranță",
+  "Essentials": "Informații esențiale",
+  "topics shown": "subiecte afișate"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
