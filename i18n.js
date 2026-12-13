@@ -267,10 +267,121 @@
   "Brilliant. I've got the basics! 🎉 Here's your starter map. These are your next signposts, not a one-size-fits-all legal decision.": "Excelent. Am informațiile de bază! 🎉 Iată harta ta de început. Aceștia sunt pașii următori, nu o decizie juridică universal valabilă.",
   "One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.": "Un mesaj important despre siguranță: dacă cineva este în pericol imediat sau are loc o infracțiune, sună la 999 sau 112. Pentru sesizări care nu sunt urgente, contactează secția Garda locală. Folosește datele oficiale de contact de mai jos."
 };
+  const multilingual = {
+  "Find services near you": {"pl":"Znajdź usługi w pobliżu","fr":"Trouver des services à proximité","es":"Encontrar servicios cercanos","pt":"Encontrar serviços nas proximidades"},
+  "GPs and clinics": {"pl":"Lekarze rodzinni i przychodnie","fr":"Médecins généralistes et cliniques","es":"Médicos de cabecera y clínicas","pt":"Médicos de família e clínicas"},
+  "Pharmacies": {"pl":"Apteki","fr":"Pharmacies","es":"Farmacias","pt":"Farmácias"},
+  "Garda stations": {"pl":"Posterunki Garda","fr":"Postes de Garda","es":"Comisarías de Garda","pt":"Esquadras da Garda"},
+  "Supermarkets": {"pl":"Supermarkety","fr":"Supermarchés","es":"Supermercados","pt":"Supermercados"},
+  "Public transport": {"pl":"Transport publiczny","fr":"Transports publics","es":"Transporte público","pt":"Transportes públicos"},
+  "Citizens Information": {"pl":"Citizens Information","fr":"Citizens Information","es":"Citizens Information","pt":"Citizens Information"},
+  "YOUR NEW CHAPTER STARTS HERE": {"pl":"TWOJA NOWA HISTORIA ZACZYNA SIĘ TUTAJ","fr":"VOTRE NOUVEAU CHAPITRE COMMENCE ICI","es":"TU NUEVA ETAPA COMIENZA AQUÍ","pt":"O SEU NOVO CAPÍTULO COMEÇA AQUI"},
+  "New country?": {"pl":"Nowy kraj?","fr":"Un nouveau pays ?","es":"¿Un país nuevo?","pt":"Um novo país?"},
+  "New beginning.": {"pl":"Nowy początek.","fr":"Un nouveau départ.","es":"Un nuevo comienzo.","pt":"Um novo começo."},
+  "Let's get you sorted in Ireland — without the paperwork headache or the 47 open browser tabs. ☘️": {"pl":"Pomożemy Ci odnaleźć się w Irlandii — bez stresu z dokumentami i 47 otwartych kart w przeglądarce. ☘️","fr":"Nous allons vous aider à vous installer en Irlande — sans casse-tête administratif ni 47 onglets ouverts. ☘️","es":"Te ayudamos a organizar tu llegada a Irlanda, sin quebraderos de cabeza con los trámites ni 47 pestañas abiertas. ☘️","pt":"Vamos ajudar a orientar a sua chegada à Irlanda — sem dores de cabeça com papelada nem 47 separadores abertos. ☘️"},
+  "💚 Friendly help": {"pl":"💚 Życzliwa pomoc","fr":"💚 Une aide conviviale","es":"💚 Ayuda cercana","pt":"💚 Apoio amigável"},
+  "🧭 Clear next steps": {"pl":"🧭 Jasne kolejne kroki","fr":"🧭 Des prochaines étapes claires","es":"🧭 Próximos pasos claros","pt":"🧭 Próximos passos claros"},
+  "🔗 Official links": {"pl":"🔗 Oficjalne linki","fr":"🔗 Liens officiels","es":"🔗 Enlaces oficiales","pt":"🔗 Ligações oficiais"},
+  "THE ARRIVAL CREW": {"pl":"EKIPA POWITALNA","fr":"L'ÉQUIPE D'ACCUEIL","es":"EL EQUIPO DE BIENVENIDA","pt":"A EQUIPA DE BOAS-VINDAS"},
+  "Four characters. One big welcome. ☘️": {"pl":"Cztery postacie. Jedno wielkie powitanie. ☘️","fr":"Quatre personnages. Un grand accueil. ☘️","es":"Cuatro personajes. Una gran bienvenida. ☘️","pt":"Quatro personagens. Uma grande receção. ☘️"},
+  "Your friendly guide": {"pl":"Twój przyjazny przewodnik","fr":"Votre guide sympathique","es":"Tu guía amable","pt":"O seu guia amigável"},
+  "New arrival": {"pl":"Nowa osoba w Irlandii","fr":"Nouvel arrivant","es":"Persona recién llegada","pt":"Recém-chegado"},
+  "Curious and prepared": {"pl":"Ciekawa i przygotowana","fr":"Curieuse et préparée","es":"Curiosa y preparada","pt":"Curiosa e preparada"},
+  "Ready for the adventure": {"pl":"Gotowy na przygodę","fr":"Prêt pour l'aventure","es":"Listo para la aventura","pt":"Pronto para a aventura"},
+  "Garda guide": {"pl":"Przewodnik Garda","fr":"Guide Garda","es":"Guía de Garda","pt":"Guia Garda"},
+  "Public-safety signposting": {"pl":"Informacje dotyczące bezpieczeństwa publicznego","fr":"Informations sur la sécurité publique","es":"Información sobre seguridad pública","pt":"Informações de segurança pública"},
+  "The Garda character is fictional and educational, not an official representative of An Garda Síochána.": {"pl":"Postać Garda jest fikcyjna i edukacyjna; nie jest oficjalnym przedstawicielem An Garda Síochána.","fr":"Le personnage Garda est fictif et éducatif ; il ne représente pas officiellement An Garda Síochána.","es":"El personaje de Garda es ficticio y educativo; no representa oficialmente a An Garda Síochána.","pt":"A personagem Garda é fictícia e educativa; não representa oficialmente a An Garda Síochána."},
+  "Let's get you started": {"pl":"Zaczynajmy","fr":"Commençons","es":"Empecemos","pt":"Vamos começar"},
+  "Your Ireland arrival buddy": {"pl":"Twój przewodnik po przyjeździe do Irlandii","fr":"Votre compagnon d'arrivée en Irlande","es":"Tu guía para llegar a Irlanda","pt":"O seu guia de chegada à Irlanda"},
+  "NO ACCOUNT NEEDED": {"pl":"KONTO NIE JEST POTRZEBNE","fr":"AUCUN COMPTE NÉCESSAIRE","es":"NO SE NECESITA CUENTA","pt":"NÃO É NECESSÁRIA UMA CONTA"},
+  "Hey, you made it! 🎉 Welcome to Ireland. I'm your CICAN arrival buddy.": {"pl":"Udało Ci się! 🎉 Witamy w Irlandii. Jestem Twoim przewodnikiem CICAN.","fr":"Vous y êtes ! 🎉 Bienvenue en Irlande. Je suis votre guide CICAN.","es":"¡Lo has conseguido! 🎉 Bienvenido a Irlanda. Soy tu guía CICAN.","pt":"Conseguiu chegar! 🎉 Bem-vindo à Irlanda. Sou o seu guia CICAN."},
+  "Quick question before we start: which journey are we taking?": {"pl":"Krótkie pytanie na początek: którą drogę wybierasz?","fr":"Une petite question avant de commencer : quel parcours suivons-nous ?","es":"Una pregunta rápida antes de empezar: ¿qué camino vamos a seguir?","pt":"Uma pergunta rápida antes de começarmos: que percurso vamos seguir?"},
+  "EU / EEA / Swiss citizen": {"pl":"Obywatel UE / EOG / Szwajcarii","fr":"Citoyen UE / EEE / Suisse","es":"Ciudadano de la UE / EEE / Suiza","pt":"Cidadão da UE / EEE / Suíça"},
+  "My journey starts in Europe": {"pl":"Moja podróż zaczyna się w Europie","fr":"Mon parcours commence en Europe","es":"Mi camino empieza en Europa","pt":"O meu percurso começa na Europa"},
+  "Let's go →": {"pl":"Zaczynamy →","fr":"C'est parti →","es":"Vamos →","pt":"Vamos →"},
+  "Non-EU citizen": {"pl":"Obywatel spoza UE","fr":"Citoyen hors UE","es":"Ciudadano de fuera de la UE","pt":"Cidadão de fora da UE"},
+  "My journey starts elsewhere": {"pl":"Moja podróż zaczyna się gdzie indziej","fr":"Mon parcours commence ailleurs","es":"Mi camino empieza en otro lugar","pt":"O meu percurso começa noutro lugar"},
+  "Type EU or non-EU to begin…": {"pl":"Wpisz UE lub spoza UE, aby rozpocząć…","fr":"Saisissez UE ou hors UE pour commencer…","es":"Escribe UE o fuera de la UE para empezar…","pt":"Escreva UE ou fora da UE para começar…"},
+  "Send ↗": {"pl":"Wyślij ↗","fr":"Envoyer ↗","es":"Enviar ↗","pt":"Enviar ↗"},
+  "Type your answer": {"pl":"Wpisz odpowiedź","fr":"Saisissez votre réponse","es":"Escribe tu respuesta","pt":"Escreva a sua resposta"},
+  "You can use the buttons, type, or try the microphone.": {"pl":"Możesz użyć przycisków, wpisać odpowiedź lub skorzystać z mikrofonu.","fr":"Vous pouvez utiliser les boutons, saisir une réponse ou essayer le microphone.","es":"Puedes usar los botones, escribir o probar el micrófono.","pt":"Pode usar os botões, escrever ou experimentar o microfone."},
+  "Plain English": {"pl":"Prosty język","fr":"Un langage simple","es":"Lenguaje sencillo","pt":"Linguagem simples"},
+  "No government-speak.": {"pl":"Bez urzędowego żargonu.","fr":"Pas de jargon administratif.","es":"Sin lenguaje burocrático.","pt":"Sem linguagem burocrática."},
+  "Two equal journeys": {"pl":"Dwie równorzędne ścieżki","fr":"Deux parcours sur un pied d'égalité","es":"Dos caminos igual de importantes","pt":"Dois percursos igualmente importantes"},
+  "EU and non-EU both matter.": {"pl":"UE i kraje spoza UE są równie ważne.","fr":"L'UE et les pays hors UE comptent autant.","es":"La UE y los países de fuera de la UE importan por igual.","pt":"A UE e os países fora da UE são igualmente importantes."},
+  "Private by design": {"pl":"Prywatność od samego początku","fr":"La confidentialité dès la conception","es":"Privacidad desde el diseño","pt":"Privacidade desde a conceção"},
+  "Your answers stay in this browser.": {"pl":"Twoje odpowiedzi pozostają w tej przeglądarce.","fr":"Vos réponses restent dans ce navigateur.","es":"Tus respuestas permanecen en este navegador.","pt":"As suas respostas ficam neste navegador."},
+  "Independent information guide. Not a government website and not a substitute for official decisions or legal advice.": {"pl":"Niezależny przewodnik informacyjny. To nie jest strona rządowa ani zamiennik oficjalnych decyzji lub porady prawnej.","fr":"Guide d'information indépendant. Ce site n'est pas un site gouvernemental et ne remplace ni les décisions officielles ni un conseil juridique.","es":"Guía informativa independiente. No es un sitio gubernamental ni sustituye las decisiones oficiales o el asesoramiento jurídico.","pt":"Guia informativo independente. Não é um site governamental nem substitui decisões oficiais ou aconselhamento jurídico."},
+  "We link to official Irish services so you can check the latest rules before acting.": {"pl":"Podajemy linki do oficjalnych irlandzkich instytucji, aby przed podjęciem działań można było sprawdzić aktualne zasady.","fr":"Nous renvoyons aux services officiels irlandais afin que vous puissiez vérifier les règles en vigueur avant d'agir.","es":"Enlazamos con los servicios oficiales irlandeses para que puedas comprobar las normas vigentes antes de actuar.","pt":"Indicamos serviços oficiais irlandeses para que possa confirmar as regras atuais antes de agir."},
+  "What's bringing you to Ireland? ☘️": {"pl":"Co sprowadza Cię do Irlandii? ☘️","fr":"Qu'est-ce qui vous amène en Irlande ? ☘️","es":"¿Qué te trae a Irlanda? ☘️","pt":"O que o traz à Irlanda? ☘️"},
+  "Work": {"pl":"Praca","fr":"Travail","es":"Trabajo","pt":"Trabalho"},
+  "Study": {"pl":"Nauka","fr":"Études","es":"Estudios","pt":"Estudos"},
+  "Join family": {"pl":"Dołączenie do rodziny","fr":"Rejoindre sa famille","es":"Reunirse con la familia","pt":"Juntar-se à família"},
+  "Something else": {"pl":"Coś innego","fr":"Autre chose","es":"Otra cosa","pt":"Outra coisa"},
+  "Have you landed already, or are you planning your big Irish entrance? ✈️": {"pl":"Czy jesteś już w Irlandii, czy dopiero planujesz przyjazd? ✈️","fr":"Êtes-vous déjà arrivé ou préparez-vous votre arrivée en Irlande ? ✈️","es":"¿Ya has llegado o estás preparando tu llegada a Irlanda? ✈️","pt":"Já chegou ou está a preparar a sua chegada à Irlanda? ✈️"},
+  "I've arrived": {"pl":"Już przyjechałem/przyjechałam","fr":"Je suis arrivé(e)","es":"Ya he llegado","pt":"Já cheguei"},
+  "Arriving soon": {"pl":"Wkrótce przyjeżdżam","fr":"J'arrive bientôt","es":"Llego pronto","pt":"Chego em breve"},
+  "I've been here a while": {"pl":"Jestem tu już od jakiegoś czasu","fr":"Je suis ici depuis quelque temps","es":"Llevo aquí un tiempo","pt":"Já estou cá há algum tempo"},
+  "And where will you be resting your head? 🏠": {"pl":"Gdzie będziesz mieszkać? 🏠","fr":"Et où allez-vous loger ? 🏠","es":"¿Dónde te alojarás? 🏠","pt":"Onde vai ficar alojado? 🏠"},
+  "Temporary accommodation": {"pl":"Zakwaterowanie tymczasowe","fr":"Hébergement temporaire","es":"Alojamiento temporal","pt":"Alojamento temporário"},
+  "I have a place": {"pl":"Mam już miejsce do zamieszkania","fr":"J'ai déjà un logement","es":"Ya tengo alojamiento","pt":"Já tenho alojamento"},
+  "Still looking": {"pl":"Wciąż szukam","fr":"Je cherche encore","es":"Sigo buscando","pt":"Ainda estou à procura"},
+  "What's the work situation? 💼": {"pl":"Jaka jest Twoja sytuacja zawodowa? 💼","fr":"Quelle est votre situation professionnelle ? 💼","es":"¿Cuál es tu situación laboral? 💼","pt":"Qual é a sua situação profissional? 💼"},
+  "I have a job": {"pl":"Mam pracę","fr":"J'ai un emploi","es":"Tengo trabajo","pt":"Tenho emprego"},
+  "Looking for work": {"pl":"Szukam pracy","fr":"Je cherche un emploi","es":"Busco trabajo","pt":"Procuro trabalho"},
+  "Not working / studying": {"pl":"Nie pracuję / uczę się","fr":"Je ne travaille pas / j'étudie","es":"No trabajo / estudio","pt":"Não trabalho / estudo"},
+  "Not sure yet": {"pl":"Jeszcze nie wiem","fr":"Je ne sais pas encore","es":"Aún no lo sé","pt":"Ainda não sei"},
+  "Are you planning to stay in Ireland for more than 90 days? 📅": {"pl":"Czy planujesz pozostać w Irlandii dłużej niż 90 dni? 📅","fr":"Prévoyez-vous de rester en Irlande plus de 90 jours ? 📅","es":"¿Piensas quedarte en Irlanda más de 90 días? 📅","pt":"Está a planear ficar na Irlanda por mais de 90 dias? 📅"},
+  "Yes, more than 90 days": {"pl":"Tak, ponad 90 dni","fr":"Oui, plus de 90 jours","es":"Sí, más de 90 días","pt":"Sim, mais de 90 dias"},
+  "90 days or less": {"pl":"90 dni lub krócej","fr":"90 jours ou moins","es":"90 días o menos","pt":"90 dias ou menos"},
+  "I'm not sure": {"pl":"Nie jestem pewien/pewna","fr":"Je ne suis pas sûr(e)","es":"No estoy seguro/a","pt":"Não tenho a certeza"},
+  "Have you already been granted permission to remain in Ireland? 🛂": {"pl":"Czy przyznano Ci już pozwolenie na pobyt w Irlandii? 🛂","fr":"Avez-vous déjà obtenu une autorisation de séjour en Irlande ? 🛂","es":"¿Ya te han concedido permiso para permanecer en Irlanda? 🛂","pt":"Já lhe foi concedida autorização para permanecer na Irlanda? 🛂"},
+  "Yes, I have permission": {"pl":"Tak, mam pozwolenie","fr":"Oui, j'ai une autorisation","es":"Sí, tengo permiso","pt":"Sim, tenho autorização"},
+  "Not yet / still checking": {"pl":"Jeszcze nie / nadal sprawdzam","fr":"Pas encore / je vérifie","es":"Todavía no / sigo comprobándolo","pt":"Ainda não / continuo a verificar"},
+  "How long do you expect to stay in Ireland? 📅": {"pl":"Jak długo planujesz pozostać w Irlandii? 📅","fr":"Combien de temps pensez-vous rester en Irlande ? 📅","es":"¿Cuánto tiempo esperas quedarte en Irlanda? 📅","pt":"Quanto tempo espera ficar na Irlanda? 📅"},
+  "Up to 3 months": {"pl":"Do 3 miesięcy","fr":"Jusqu'à 3 mois","es":"Hasta 3 meses","pt":"Até 3 meses"},
+  "More than 3 months": {"pl":"Ponad 3 miesiące","fr":"Plus de 3 mois","es":"Más de 3 meses","pt":"Mais de 3 meses"},
+  "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀": {"pl":"Świetnie! Ścieżka dla obywateli europejskich ma własne zasady. Zasadniczo nie potrzebujesz irlandzkiego pozwolenia na pracę. Wskażemy Ci oficjalne informacje o pobycie i praktyczne kroki. Bez papierologii skrzatów. 🍀","fr":"Parfait ! Le parcours européen obéit à ses propres règles. En général, vous n'avez pas besoin d'un permis de travail irlandais. Nous vous orienterons vers les informations officielles sur le séjour et les démarches pratiques. 🍀","es":"¡Genial! La vía europea tiene sus propias normas. Por lo general, no necesitas un permiso de trabajo irlandés. Te indicaremos la información oficial sobre residencia y los pasos prácticos. 🍀","pt":"Ótimo! O percurso europeu tem regras próprias. Em geral, não precisa de uma autorização de trabalho irlandesa. Vamos indicar-lhe as informações oficiais sobre residência e os passos práticos. 🍀"},
+  "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.": {"pl":"Witamy! 🌍 Twoja ścieżka zależy od obywatelstwa i irlandzkiego pozwolenia imigracyjnego. Pomożemy Ci sprawdzić właściwe oficjalne kroki — bez zgadywania w sprawach imigracyjnych.","fr":"Bienvenue ! 🌍 Votre parcours dépend de votre nationalité et de votre autorisation d'immigration irlandaise. Nous vous aiderons à vérifier les démarches officielles adaptées, sans supposer les règles.","es":"¡Bienvenido! 🌍 Tu camino depende de tu nacionalidad y de tu permiso de inmigración irlandés. Te ayudaremos a comprobar los pasos oficiales adecuados, sin hacer suposiciones.","pt":"Bem-vindo! 🌍 O seu percurso depende da sua nacionalidade e da autorização de imigração irlandesa. Vamos ajudar a confirmar os passos oficiais adequados, sem fazer suposições."},
+  "I'll guide you through this one step at a time. Our two newcomers will pop in with their questions too. ☘️": {"pl":"Poprowadzę Cię krok po kroku. Dwójka nowych mieszkańców również pojawi się ze swoimi pytaniami. ☘️","fr":"Je vais vous guider étape par étape. Nos deux nouveaux arrivants interviendront aussi avec leurs questions. ☘️","es":"Te guiaré paso a paso. Las otras dos personas recién llegadas también harán sus preguntas. ☘️","pt":"Vou guiá-lo passo a passo. As outras duas pessoas recém-chegadas também participarão com as suas perguntas. ☘️"},
+  "Welcome to Ireland! Let's get you oriented. 🇮🇪": {"pl":"Witamy w Irlandii! Pomóżmy Ci się odnaleźć. 🇮🇪","fr":"Bienvenue en Irlande ! Faisons le point pour bien vous orienter. 🇮🇪","es":"¡Bienvenido a Irlanda! Vamos a ayudarte a orientarte. 🇮🇪","pt":"Bem-vindo à Irlanda! Vamos ajudá-lo a orientar-se. 🇮🇪"},
+  "Your Ireland starter map 🗺️": {"pl":"Twój plan na początek w Irlandii 🗺️","fr":"Votre guide de départ en Irlande 🗺️","es":"Tu guía inicial para Irlanda 🗺️","pt":"O seu guia inicial para a Irlanda 🗺️"},
+  "Your progress": {"pl":"Twoje postępy","fr":"Votre progression","es":"Tu progreso","pt":"O seu progresso"},
+  "steps complete": {"pl":"ukończonych kroków","fr":"étapes terminées","es":"pasos completados","pt":"etapas concluídas"},
+  "Your first month — a gentle timeline": {"pl":"Twój pierwszy miesiąc — spokojny plan","fr":"Votre premier mois — un calendrier progressif","es":"Tu primer mes: un calendario orientativo","pt":"O seu primeiro mês — um plano gradual"},
+  "These are suggested priorities, not legal deadlines. Your own order may differ depending on your circumstances.": {"pl":"To sugerowana kolejność działań, a nie terminy prawne. Twoja kolejność może być inna w zależności od sytuacji.","fr":"Il s'agit de priorités suggérées, pas de délais légaux. L'ordre peut varier selon votre situation.","es":"Son prioridades orientativas, no plazos legales. El orden puede variar según tus circunstancias.","pt":"São prioridades sugeridas, não prazos legais. A sua ordem pode variar consoante as circunstâncias."},
+  "Emergency help": {"pl":"Pomoc w nagłych wypadkach","fr":"Aide d'urgence","es":"Ayuda de emergencia","pt":"Ajuda de emergência"},
+  "Print or save as PDF": {"pl":"Drukuj lub zapisz jako PDF","fr":"Imprimer ou enregistrer en PDF","es":"Imprimir o guardar como PDF","pt":"Imprimir ou guardar como PDF"},
+  "Mark as done": {"pl":"Oznacz jako wykonane","fr":"Marquer comme terminé","es":"Marcar como completado","pt":"Marcar como concluído"},
+  "Mark this step as complete": {"pl":"Oznacz ten krok jako ukończony","fr":"Marquer cette étape comme terminée","es":"Marcar este paso como completado","pt":"Marcar esta etapa como concluída"},
+  "Start again": {"pl":"Zacznij od nowa","fr":"Recommencer","es":"Empezar de nuevo","pt":"Recomeçar"},
+  "Save my progress": {"pl":"Zapisz moje postępy","fr":"Enregistrer ma progression","es":"Guardar mi progreso","pt":"Guardar o meu progresso"},
+  "Progress saved": {"pl":"Postępy zapisane","fr":"Progression enregistrée","es":"Progreso guardado","pt":"Progresso guardado"},
+  "Clear saved plan": {"pl":"Usuń zapisany plan","fr":"Effacer le plan enregistré","es":"Borrar el plan guardado","pt":"Limpar o plano guardado"},
+  "All topics": {"pl":"Wszystkie tematy","fr":"Tous les sujets","es":"Todos los temas","pt":"Todos os tópicos"},
+  "Immigration": {"pl":"Imigracja","fr":"Immigration","es":"Inmigración","pt":"Imigração"},
+  "Work & money": {"pl":"Praca i pieniądze","fr":"Travail et argent","es":"Trabajo y dinero","pt":"Trabalho e dinheiro"},
+  "Housing & family": {"pl":"Mieszkanie i rodzina","fr":"Logement et famille","es":"Vivienda y familia","pt":"Habitação e família"},
+  "Health & care": {"pl":"Zdrowie i opieka","fr":"Santé et soins","es":"Salud y atención","pt":"Saúde e cuidados"},
+  "Transport & phone": {"pl":"Transport i telefon","fr":"Transports et téléphone","es":"Transporte y teléfono","pt":"Transportes e telemóvel"},
+  "Support & safety": {"pl":"Wsparcie i bezpieczeństwo","fr":"Aide et sécurité","es":"Apoyo y seguridad","pt":"Apoio e segurança"},
+  "Essentials": {"pl":"Najważniejsze informacje","fr":"L'essentiel","es":"Información esencial","pt":"Informações essenciais"},
+  "topics shown": {"pl":"wyświetlone tematy","fr":"sujets affichés","es":"temas mostrados","pt":"tópicos apresentados"},
+  "Source:": {"pl":"Źródło:","fr":"Source :","es":"Fuente:","pt":"Fonte:"},
+  "Voice input isn't available in this browser. You can still type or tap the answer buttons.": {"pl":"W tej przeglądarce nie można używać głosu. Nadal możesz pisać lub wybierać odpowiedzi przyciskami.","fr":"La saisie vocale n'est pas disponible dans ce navigateur. Vous pouvez toujours écrire ou toucher les boutons.","es":"La entrada de voz no está disponible en este navegador. Aún puedes escribir o pulsar los botones.","pt":"A entrada por voz não está disponível neste navegador. Ainda pode escrever ou tocar nos botões."},
+  "Listening… go ahead, I'm all ears. 👂": {"pl":"Słucham… mów śmiało. 👂","fr":"J'écoute… allez-y, je vous écoute. 👂","es":"Te escucho… adelante. 👂","pt":"Estou a ouvir… pode falar. 👂"},
+  "No speech was recognised. Try again, type, or tap an answer.": {"pl":"Nie rozpoznano mowy. Spróbuj ponownie, wpisz odpowiedź lub wybierz przycisk.","fr":"Aucune parole n'a été reconnue. Réessayez, saisissez une réponse ou touchez un bouton.","es":"No se reconoció la voz. Inténtalo de nuevo, escribe o pulsa una respuesta.","pt":"Não foi reconhecida qualquer fala. Tente novamente, escreva ou toque numa resposta."},
+  "Got it! Check the words, then tap Send.": {"pl":"Rozumiem! Sprawdź tekst, a następnie naciśnij Wyślij.","fr":"C'est noté ! Vérifiez le texte, puis appuyez sur Envoyer.","es":"¡Entendido! Revisa el texto y pulsa Enviar.","pt":"Entendido! Verifique o texto e toque em Enviar."},
+  "Microphone permission was blocked. You can enable it in your browser settings.": {"pl":"Odmówiono dostępu do mikrofonu. Możesz go włączyć w ustawieniach przeglądarki.","fr":"L'autorisation du microphone a été bloquée. Vous pouvez l'activer dans les paramètres du navigateur.","es":"Se bloqueó el permiso del micrófono. Puedes activarlo en la configuración del navegador.","pt":"A permissão do microfone foi bloqueada. Pode ativá-la nas definições do navegador."},
+  "No microphone was found. You can still type or tap an answer.": {"pl":"Nie znaleziono mikrofonu. Nadal możesz wpisać odpowiedź lub wybrać przycisk.","fr":"Aucun microphone n'a été détecté. Vous pouvez toujours saisir une réponse ou toucher un bouton.","es":"No se encontró ningún micrófono. Puedes escribir o pulsar una respuesta.","pt":"Não foi encontrado nenhum microfone. Ainda pode escrever ou tocar numa resposta."},
+  "Voice recognition language set. Spoken replies use your browser's available voice.": {"pl":"Ustawiono język rozpoznawania mowy. Odpowiedzi głosowe korzystają z głosu dostępnego w przeglądarce.","fr":"La langue de reconnaissance vocale est définie. Les réponses vocales utilisent la voix disponible dans votre navigateur.","es":"Se ha configurado el idioma de reconocimiento de voz. Las respuestas habladas usan la voz disponible en tu navegador.","pt":"O idioma de reconhecimento de voz foi definido. As respostas faladas usam a voz disponível no navegador."},
+  "Spoken replies are on (using your browser's voice).": {"pl":"Odpowiedzi głosowe są włączone (głos przeglądarki).","fr":"Les réponses vocales sont activées (voix du navigateur).","es":"Las respuestas habladas están activadas (voz del navegador).","pt":"As respostas faladas estão ativadas (voz do navegador)."},
+  "Spoken replies are off.": {"pl":"Odpowiedzi głosowe są wyłączone.","fr":"Les réponses vocales sont désactivées.","es":"Las respuestas habladas están desactivadas.","pt":"As respostas faladas estão desativadas."},
+  };
   let language = "en";
-  const translate = value => language === "ro" ? (translations[value] || value) : value;
+  const translate = value => language === "en" ? value : (multilingual[value]?.[language] || (language === "ro" ? translations[value] || value : value));
   function apply() {
-    document.documentElement.lang = language === "ro" ? "ro" : "en";
+    document.documentElement.lang = language;
     document.querySelectorAll("[data-i18n]").forEach(el => {
       const key = el.getAttribute("data-i18n");
       el.textContent = translate(key);
@@ -281,7 +392,7 @@
       }
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-      el.placeholder = language === "ro" ? translate("Type EU or non-EU to begin…") : "Type EU or non-EU to begin…";
+      el.placeholder = translate("Type EU or non-EU to begin…");
     });
     document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
       const key = el.getAttribute("data-i18n-aria-label");
@@ -292,7 +403,7 @@
   window.CICAN_I18N = {
     t: translate,
     getLanguage: () => language,
-    setLanguage(next) { language = next === "ro" ? "ro" : "en"; apply(); }
+    setLanguage(next) { language = ["en","ro","pl","fr","es","pt"].includes(next) ? next : "en"; apply(); }
   };
   document.addEventListener("DOMContentLoaded", () => {
     const selector = document.getElementById("ui-language");
