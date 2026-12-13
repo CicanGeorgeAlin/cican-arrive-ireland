@@ -106,6 +106,7 @@ test("CICAN hosts the conversation and newcomers interject before the official c
   assert.match(app, /newcomerDialogue/);
   assert.match(app, /official information checkpoint/);
   assert.match(app, /fictional Garda information character, not a real officer/);
-  assert.match(app, /"bot", "tourist-green"/);
-  assert.match(app, /"bot", "tourist-yellow"/);
+  assert.match(app, /"tourist-green"/);
+  assert.match(app, /"tourist-yellow"/);
+  assert.match(app, /addMessage\(newcomerDialogue\[1\], "bot", newcomerDialogue\[0\]\)/);
 });
