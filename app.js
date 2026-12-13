@@ -102,7 +102,7 @@
     addMessage(path === "eu"
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
       : "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.");
-    addMessage("Our Garda guide points you towards official public-safety information when relevant. This is a fictional learning character, not an official Garda voice.", "bot", "garda");
+    addMessage("I'll guide you through this one step at a time. Our two newcomers will pop in with their questions too. ☘️");
     askStep(0);
   }
 
@@ -112,9 +112,26 @@
     const currentSteps = journeySteps();
     if (index >= currentSteps.length) return showRoadmap();
     const step = currentSteps[index];
-    addMessage(step.prompt + (step.sub ? " " + step.sub : ""));
+    const speaker = ({
+      purpose: "cican",
+      arrived: "tourist-green",
+      accommodation: "tourist-yellow",
+      work: "tourist-green",
+      duration: "tourist-yellow",
+      permission: "cican"
+    })[step.key] || "cican";
+    addMessage(step.prompt + (step.sub ? " " + step.sub : ""), "bot", speaker);
     addOptions(step.options, (answer) => {
       state[step.key] = answer;
+      const reaction = ({
+        purpose: answer === "Work" ? "Great — we'll keep employment steps in view. 💼" : answer === "Study" ? "Lovely! We'll include the study signposts that may matter. 📚" : answer === "Join family" ? "Family journeys can have their own rules, so we'll keep the guidance careful. ❤️" : "No problem — we'll keep the next steps general and practical. 🧭",
+        arrived: answer === "I've arrived" ? "Welcome to Ireland! Let's get you oriented. 🇮🇪" : answer === "Arriving soon" ? "A little preparation can make arrival day easier. ✈️" : "Then let's check the practical things that may still be on your list. ☘️",
+        accommodation: answer === "Still looking" ? "House-hunting can be a sport of its own. We'll add safe-search signposting. 🏡" : "Good to know — we'll include the right housing information. 🏠",
+        work: answer === "I have a job" ? "Brilliant — we'll add the Revenue starting-a-job information. 💶" : answer === "Looking for work" ? "We'll keep the job and permission checks clear. 🔎" : "Got it — we'll leave out steps that don't apply yet. 😊",
+        duration: "Thanks — the length of stay can change which official guidance matters. 📅",
+        permission: answer === "Yes, I have permission" ? "Good — check the conditions written on your permission before making plans. 🛂" : "That's important to clarify with the official service before relying on any assumptions. 🧭"
+      })[step.key];
+      addMessage(reaction, "bot", "cican");
       askStep(index + 1);
     });
   }
@@ -156,6 +173,7 @@
       tasks.push(task("🏡","Understand your accommodation rights","If you rent, check the rules on deposits, tenancy registration, rent reviews and dispute resolution. Your rights depend on the type of arrangement.","https://www.rtb.ie/","TENANCY INFORMATION"));
     }
     tasks.push(task("🩺","Find your healthcare starting point","Learn how to access a GP and check eligibility for a Medical Card or GP Visit Card. Entitlements depend on your circumstances and residence status.","https://www2.hse.ie/","VISIT THE HSE"));
+    tasks.push(task("🚨","Know how to get urgent help","If there is immediate danger, a serious risk to life or a crime in progress, call 999 or 112. For non-emergency crime reports or general enquiries, contact your local Garda Station. This is official contact information, not advice from our fictional character.","https://www.garda.ie/en/contact-us/useful-contact-numbers/","GARDA CONTACT INFORMATION"));
 
     const card = document.createElement("section");
     card.className = "result-card";
@@ -190,6 +208,7 @@
     disclaimer.textContent = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
     card.appendChild(disclaimer);
     conversation.appendChild(card);
+    addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
     const restart = document.createElement("button");
     restart.className = "restart-button";
     restart.type = "button";
