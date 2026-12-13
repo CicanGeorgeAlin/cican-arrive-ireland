@@ -33,6 +33,13 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
+      - name: Install Playwright browser
+        run: |
+          npm init -y
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Run browser smoke tests
+        run: node tests/browser.cjs
   deploy:
     environment:
       name: github-pages
