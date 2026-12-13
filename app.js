@@ -568,13 +568,17 @@
     window.speechSynthesis.speak(utterance);
   }
 
+  function setVoiceStatus(message, isError = false) {
+    voiceStatus.textContent = t(message);
+    voiceStatus.classList.toggle("error", isError);
+  }
+
   function initSpeechRecognition() {
     const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SpeechRecognition) {
-      voiceStatus.textContent = "Voice input isn't available in this browser. You can still type or tap the answer buttons.";
-      voiceStatus.classList.add("error");
+      setVoiceStatus("Voice input isn't available in this browser. You can still type or tap the answer buttons.", true);
       mic.disabled = true;
-      mic.title = "Voice input is not supported by this browser";
+      mic.title = t("Voice input is not supported by this browser");
       return;
     }
     recognition = new SpeechRecognition();
@@ -583,49 +587,62 @@
     recognition.maxAlternatives = 1;
     recognition.onstart = () => {
       mic.classList.add("listening");
-      voiceStatus.textContent = "Listening… go ahead, I'm all ears. 👂";
-      voiceStatus.classList.remove("error");
+      setVoiceStatus("Listening… go ahead, I'm all ears. 👂");
     };
     recognition.onresult = event => {
+      const transcript = event.results && event.results[0] && event.results[0][0] ? event.results[0][0].transcript : "";
+      if (!transcript.trim()) {
+        setVoiceStatus("No speech was recognised. Try again, type, or tap an answer.", true);
+        return;
+      }
       input.disabled = false;
-      input.value = event.results[0][0].transcript;
+      input.value = transcript;
       send.disabled = false;
-      voiceStatus.textContent = "Got it! Check the words, then tap Send.";
+      setVoiceStatus("Got it! Check the words, then tap Send.");
       input.focus();
     };
     recognition.onerror = event => {
-      voiceStatus.textContent = event.error === "not-allowed" ? "Microphone permission was blocked. You can enable it in your browser settings." : "Couldn't hear that clearly. Try again or use the buttons.";
-      voiceStatus.classList.add("error");
+      const messages = {
+        "not-allowed": "Microphone permission was blocked. You can enable it in your browser settings.",
+        "service-not-allowed": "Microphone access is not allowed by this browser or device. You can still type or tap an answer.",
+        "audio-capture": "No microphone was found. You can still type or tap an answer.",
+        "no-speech": "No speech was recognised. Try again, type, or tap an answer."
+      };
+      setVoiceStatus(messages[event.error] || "Couldn't hear that clearly. Try again, type, or tap an answer.", true);
     };
     recognition.onend = () => mic.classList.remove("listening");
   }
 
   $("voice-language").addEventListener("change", () => {
     if (recognition) recognition.lang = voiceLanguage.value;
-    voiceStatus.textContent = t("Voice recognition language set. Spoken replies use your browser's available voice.");
+    setVoiceStatus("Voice recognition language set. Spoken replies use your browser's available voice.");
   });
   mic.addEventListener("click", () => {
     if (!recognition) return;
-    try { recognition.start(); } catch (_) { voiceStatus.textContent = "One moment — the microphone is already listening."; }
+    try { recognition.start(); } catch (_) { setVoiceStatus("One moment — the microphone is already listening.", true); }
   });
   soundToggle.addEventListener("click", () => {
     speakReplies = !speakReplies;
     soundToggle.textContent = speakReplies ? "🔈" : "🔊";
     soundToggle.setAttribute("aria-label", speakReplies ? "Turn spoken replies off" : "Turn spoken replies on");
-    voiceStatus.textContent = speakReplies ? "Spoken replies are on (using your browser's voice)." : "Spoken replies are off.";
+    setVoiceStatus(speakReplies ? "Spoken replies are on (using your browser's voice)." : "Spoken replies are off.");
   });
+  function normaliseAnswer(value) {
+    return value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim().replace(/\\s+/g, " ");
+  }
+
   function handleTypedAnswer(value) {
-    const text = value.toLowerCase();
+    const text = normaliseAnswer(value);
     if (!state.pathway) {
-      if (/\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\b/.test(text)) return startPathway("eu");
-      if (/\b(non.?eu|outside europe|not eu|other country|non european|din afara ue|din afara uniunii europene)\b/.test(text)) return startPathway("non-eu");
+      if (/\\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\\b/.test(text)) return startPathway("eu");
+      if (/\\b(non eu|non european|outside europe|not eu|other country|din afara ue|din afara uniunii europene)\\b/.test(text)) return startPathway("non-eu");
       addMessage("Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪");
       return;
     }
     const match = activeOptions.find(([, label]) => {
-      const key = label.toLowerCase();
-      const translated = t(label).toLowerCase();
-      return text === key || text.includes(key) || text === translated || text.includes(translated) || key.split(/[ /]+/).some(word => word.length > 3 && text.includes(word));
+      const key = normaliseAnswer(label);
+      const translated = normaliseAnswer(t(label));
+      return text === key || text === translated || (key.length >= 8 && text.includes(key)) || (translated.length >= 8 && text.includes(translated));
     });
     if (match) {
       chooseOption(match[1]);
