@@ -153,6 +153,17 @@
     return { icon, title, description, url, linkText };
   }
 
+  function categoryForTask(title) {
+    const value = title.toLowerCase();
+    if (/immigration|residence|registration|permission|visa|family reunification|family residence|sponsor|family route/.test(value)) return "Immigration";
+    if (/employment|job|work|payslip|bank account|pps number|revenue|tax/.test(value)) return "Work & money";
+    if (/accommodation|housing|rent|tenancy|rental|eircode|address|school/.test(value)) return "Housing & family";
+    if (/gp|health|medical|vaccin|child benefit/.test(value)) return "Health & care";
+    if (/airport|journey|transport|leap card|mobile phone/.test(value)) return "Transport & phone";
+    if (/citizens information|urgent help|garda/.test(value)) return "Support & safety";
+    return "Essentials";
+  }
+
   function readSavedPlan() {
     try {
       const raw = localStorage.getItem(SAVED_PLAN_KEY);
@@ -348,9 +359,51 @@
       });
     });
 
+    const categories = ["All topics", "Immigration", "Work & money", "Housing & family", "Health & care", "Transport & phone", "Support & safety", "Essentials"];
+    const categoryNav = document.createElement("nav");
+    categoryNav.className = "roadmap-category-nav";
+    categoryNav.setAttribute("aria-label", t("Jump to a topic"));
+    const taskRows = [];
+    let activeCategory = "All topics";
+    const categoryButtons = new Map();
+    const updateCategoryView = () => {
+      let visible = 0;
+      taskRows.forEach(({ row, category }) => {
+        const show = activeCategory === "All topics" || category === activeCategory;
+        row.hidden = !show;
+        if (show) visible++;
+      });
+      categoryButtons.forEach((button, category) => {
+        const active = category === activeCategory;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      categoryCount.textContent = visible + " " + t("topics shown");
+    };
+    categories.forEach((category) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "roadmap-category-button";
+      button.dataset.i18n = category;
+      button.textContent = t(category);
+      button.addEventListener("click", () => {
+        activeCategory = category;
+        updateCategoryView();
+      });
+      categoryButtons.set(category, button);
+      categoryNav.appendChild(button);
+    });
+    const categoryCount = document.createElement("p");
+    categoryCount.className = "roadmap-category-count";
+    categoryNav.appendChild(categoryCount);
+    card.appendChild(categoryNav);
+
     tasks.forEach((item) => {
       const row = document.createElement("div");
       row.className = "task";
+      const category = categoryForTask(item.title);
+      row.dataset.category = category;
+      taskRows.push({ row, category });
       const emoji = document.createElement("span");
       emoji.className = "task-icon";
       emoji.textContent = item.icon;
@@ -388,6 +441,7 @@
       row.append(emoji, body);
       card.appendChild(row);
     });
+    updateCategoryView();
     const disclaimer = document.createElement("p");
     disclaimer.className = "disclaimer";
     disclaimer.dataset.i18n = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
