@@ -14,6 +14,9 @@
   const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, step: 0 };
   let recognition = null;
   let speakReplies = false;
+  let activeOptions = [];
+  let activeOptionCallback = null;
+  let activeOptionsWrap = null;
 
   const steps = [
     { key: "purpose", prompt: "What's bringing you to Ireland? ☘️", sub: "No wrong answers. Well, unless it's to steal all the teabags. 🫖", options: [["💼","Work"],["📚","Study"],["❤️","Join family"],["🧳","Something else"]] },
@@ -42,19 +45,28 @@
     if (who === "bot" && speakReplies) speak(text);
   }
 
+  function chooseOption(label) {
+    if (activeOptionsWrap) activeOptionsWrap.remove();
+    addMessage(label, "user");
+    const callback = activeOptionCallback;
+    activeOptions = [];
+    activeOptionCallback = null;
+    activeOptionsWrap = null;
+    if (callback) callback(label);
+  }
+
   function addOptions(options, callback) {
     const wrap = document.createElement("div");
     wrap.className = "option-list";
+    activeOptions = options;
+    activeOptionCallback = callback;
+    activeOptionsWrap = wrap;
     options.forEach(([emoji, label]) => {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "option-button";
       button.textContent = emoji + " " + label;
-      button.addEventListener("click", () => {
-        wrap.remove();
-        addMessage(label, "user");
-        callback(label);
-      });
+      button.addEventListener("click", () => chooseOption(label));
       wrap.appendChild(button);
     });
     conversation.appendChild(wrap);
@@ -159,9 +171,9 @@
     Object.keys(state).forEach(k => state[k] = null);
     state.step = 0;
     conversation.innerHTML = "";
-    input.disabled = true;
+    input.disabled = false;
     send.disabled = true;
-    input.placeholder = "You can type an answer here…";
+    input.placeholder = "Type EU or non-EU to begin…";
     progressWrap.hidden = true;
     addMessage("Fresh start! ☘️ Which journey are we taking?");
     const choices = document.createElement("div");
@@ -230,14 +242,32 @@
     soundToggle.setAttribute("aria-label", speakReplies ? "Turn spoken replies off" : "Turn spoken replies on");
     voiceStatus.textContent = speakReplies ? "Spoken replies are on (using your browser's voice)." : "Spoken replies are off.";
   });
+  function handleTypedAnswer(value) {
+    const text = value.toLowerCase();
+    if (!state.pathway) {
+      if (/\b(eu|european|eea|swiss|europe)\b/.test(text)) return startPathway("eu");
+      if (/\b(non.?eu|outside europe|not eu|other country|non european)\b/.test(text)) return startPathway("non-eu");
+      addMessage("Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪");
+      return;
+    }
+    const match = activeOptions.find(([, label]) => {
+      const key = label.toLowerCase();
+      return text === key || text.includes(key) || key.split(/[ /]+/).some(word => word.length > 3 && text.includes(word));
+    });
+    if (match) {
+      chooseOption(match[1]);
+      return;
+    }
+    addMessage("I don't want to guess and send you down the wrong road. 😊 Please tap the closest button above, or try a shorter answer.");
+  }
+
   $("chat-input-form").addEventListener("submit", event => {
     event.preventDefault();
     const value = input.value.trim();
     if (!value || input.disabled) return;
-    addMessage(value, "user");
     input.value = "";
     send.disabled = true;
-    addMessage("Thanks! For this quick starter version, choose one of the buttons above so I can keep your plan accurate. 😊");
+    handleTypedAnswer(value);
   });
   input.addEventListener("input", () => { send.disabled = !input.value.trim(); });
   bindEntryChoices();
