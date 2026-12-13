@@ -44,7 +44,7 @@
     else row.append(avatar, bubble);
     conversation.appendChild(row);
     conversation.scrollTop = conversation.scrollHeight;
-    if (who === "bot" && speakReplies) speak(text);
+    if (who === "bot" && speakReplies) speak(t(text));
   }
 
   function chooseOption(label) {
