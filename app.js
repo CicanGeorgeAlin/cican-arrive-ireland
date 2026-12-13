@@ -88,7 +88,7 @@
         { key: "duration", prompt: "Are you planning to stay in Ireland for more than 90 days? 📅", options: [["🗓️","Yes, more than 90 days"],["🧳","90 days or less"],["🤔","I'm not sure"]] },
         { key: "permission", prompt: "Have you already been granted permission to remain in Ireland? 🛂", options: [["✅","Yes, I have permission"],["⏳","Not yet / still checking"],["🤔","I'm not sure"]] }
       );
-    } else {
+    } else if (state.pathway === "eu") {
       shared.push(
         { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
       );
@@ -116,6 +116,7 @@
     addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
+      : path === "cta" ? "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route."
       : "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.");
     addMessage("I'll guide you through this one step at a time. Our two newcomers will pop in with their questions too. ☘️");
     askStep(0);
@@ -173,7 +174,7 @@
       const raw = localStorage.getItem(SAVED_PLAN_KEY);
       if (!raw) return null;
       const saved = JSON.parse(raw);
-      if (!saved || saved.version !== 1 || !saved.state || !["eu", "non-eu"].includes(saved.state.pathway) || !saved.state.purpose || !saved.state.arrived || !saved.state.accommodation || !Array.isArray(saved.completed) || !saved.completed.every(key => typeof key === "string")) return null;
+      if (!saved || saved.version !== 1 || !saved.state || !["eu", "non-eu", "cta"].includes(saved.state.pathway) || !saved.state.purpose || !saved.state.arrived || !saved.state.accommodation || !Array.isArray(saved.completed) || !saved.completed.every(key => typeof key === "string")) return null;
       return saved;
     } catch (_) {
       return null;
@@ -233,15 +234,19 @@
       } else if (state.duration === "I'm not sure") {
         tasks.push(task("📅","Confirm your intended length of stay","The 90-day registration rules depend on your circumstances and intended stay. Check the official guidance before making travel or residence plans.","https://www.irishimmigration.ie/registering-your-immigration-permission/","CHECK STAY RULES"));
       }
-    } else {
+    } else if (state.pathway === "eu") {
       tasks.push(task("🇪🇺","Know your EU / EEA / Swiss residence rights","You generally do not need an Irish visa or immigration registration. If staying longer than three months, residence conditions can depend on work, self-employment, study, resources and health insurance.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","UNDERSTAND YOUR RIGHTS"));
+    } else {
+      tasks.push(task("🇮🇪","Understand your Common Travel Area rights","Irish and UK citizens can live and work in Ireland under the Common Travel Area. UK citizens do not need an Irish visa or employment permit. These rights are separate from EU free movement rules.","https://www.irishimmigration.ie/at-the-border/common-travel-area/","COMMON TRAVEL AREA GUIDE"));
     }
     if (state.purpose === "Join family") {
       if (state.pathway === "eu") {
         tasks.push(task("❤️","Check the family residence route","Family rights depend on your relationship to the EU/EEA/Swiss citizen and that person's residence basis in Ireland. Non-EU family members may need a visa before travel and a residence application after arrival. Check the official categories before making plans.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","EU FAMILY RIGHTS"));
-      } else {
+      } else if (state.pathway === "non-eu") {
         tasks.push(task("❤️","Check the family reunification route","Family reunification is not automatic. Eligibility can depend on the sponsor's immigration category, relationship, waiting period, finances and other evidence. The Irish policy changed in June 2026; use the current policy and FAQ for applications made now. Do not book travel based on assumptions.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","CURRENT FAMILY REUNIFICATION RULES"));
         tasks.push(task("📋","Check the current family reunification policy","Immigration Service Delivery publishes the policy version and explains which version applies based on the application date. Check the latest policy and the relevant route for your family member.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/policy-document-archive/","POLICY VERSION ARCHIVE"));
+      } else {
+        tasks.push(task("👨‍👩‍👧","Check whether your family members need a separate residence route","Common Travel Area rights belong to Irish and UK citizens; they do not automatically extend to relatives who are neither Irish nor UK citizens. Check the rules for each family member before travel.","https://www.citizensinformation.ie/en/government-in-ireland/ireland-and-the-uk/residence-rules-UK-citizens/","FAMILY MEMBERS OF UK CITIZENS"));
       }
       if (state.familyPlan === "I'm joining family already in Ireland") {
         tasks.push(task("🧭","Confirm the sponsor's status and your own route","Before applying, identify the family member's Irish citizenship or immigration permission and check which family category applies. Different routes apply to Irish, EU/EEA/Swiss, UK and non-EEA sponsors.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-of-family-members/","COMPARE FAMILY ROUTES"));
@@ -288,7 +293,7 @@
     heading.textContent = "Your Ireland starter map 🗺️";
     card.appendChild(heading);
     const intro = document.createElement("p");
-    intro.textContent = t(state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + t(state.purpose) + " · " + t(state.arrived) + " · " + t(state.accommodation);
+    intro.textContent = t(state.pathway === "eu" ? "EU / EEA / Swiss route" : state.pathway === "cta" ? "Irish / UK Common Travel Area route" : "Non-EU route") + " · " + t(state.purpose) + " · " + t(state.arrived) + " · " + t(state.accommodation);
     card.appendChild(intro);
     const dashboard = document.createElement("section");
     dashboard.className = "progress-dashboard";
@@ -634,9 +639,10 @@
   function handleTypedAnswer(value) {
     const text = normaliseAnswer(value);
     if (!state.pathway) {
+      if (/\b(irish|british|uk|united kingdom|common travel area|cta|irlandez|britanic)\b/.test(text)) return startPathway("cta");
       if (/\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\b/.test(text)) return startPathway("eu");
       if (/\b(non eu|non european|outside europe|not eu|other country|din afara ue|din afara uniunii europene)\b/.test(text)) return startPathway("non-eu");
-      addMessage("Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪");
+      addMessage("Choose Irish / UK, EU / EEA / Swiss, or non-EU to begin. ☘️");
       return;
     }
     const match = activeOptions.find(([, label]) => {
