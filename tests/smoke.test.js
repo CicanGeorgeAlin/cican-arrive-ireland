@@ -98,3 +98,14 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
   assert.match(app, /Protect your temporary accommodation booking/);
   assert.match(app, /consumer-advice\/travel\/accommodation/);
 });
+
+
+test("CICAN hosts the conversation and newcomers interject before the official checkpoint", () => {
+  const app = read("app.js");
+  assert.match(app, /const speaker = "cican"/);
+  assert.match(app, /newcomerDialogue/);
+  assert.match(app, /official information checkpoint/);
+  assert.match(app, /fictional Garda information character, not a real officer/);
+  assert.match(app, /"bot", "tourist-green"/);
+  assert.match(app, /"bot", "tourist-yellow"/);
+});
