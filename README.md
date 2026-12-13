@@ -147,3 +147,8 @@ The guide now distinguishes people who have a settled place, people still search
 ## V1.15 — Real-browser functional testing
 
 The deployment workflow now installs Chromium through Playwright and runs browser-level tests against a local HTTP copy of the site before deployment. Coverage includes all three arrival pathways, conditional non-EU permission questions, temporary accommodation logic, Romanian reset labels, saved-plan restoration and clearing, mobile horizontal overflow, legal pages, and offline service-worker navigation. Static checks remain in place as a separate layer.
+
+
+## V1.15 — Interactive arrival crew and official information checkpoint
+
+CICAN now remains the host and asks every guided intake question in the friendly, humorous voice established at the start. The two newcomer characters interject with short, relevant questions and practical reactions after each answer, so the chat reads as a conversation among the arrival crew rather than a sequence of disconnected prompts. At the end, the experience changes tone into an official-information checkpoint: the fictional Garda character clearly identifies itself as fictional, limits its role to public-safety signposting, and directs immigration, PPS, tax, housing and healthcare questions to the linked public authorities. The two newcomers reinforce the evidence-first approach. The service-worker cache is version 29.
