@@ -24,6 +24,10 @@ The experience is a short, friendly guided conversation that produces practical 
 - Never invent legal rules or promise eligibility.
 - Mobile-first and designed as an installable Progressive Web App (PWA).
 
+## Character cast
+
+The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The character artwork is stored in `assets/characters.svg` as a compact four-portrait sprite. The Garda character is fictional and does not represent or speak for An Garda Síochána.
+
 ## Technology
 
 Plain HTML, CSS and JavaScript. No paid AI API, no framework requirement and no backend for the initial version.
