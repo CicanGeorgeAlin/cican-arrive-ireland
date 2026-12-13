@@ -1,7 +1,7 @@
 {
-  "name": "CICAN ARRIVE — Ireland",
-  "short_name": "CICAN ARRIVE",
-  "description": "A friendly, practical starting point for arriving, settling and living in Ireland.",
+  "name": "CICAN ARRIVAL DUBLIN — Ireland",
+  "short_name": "CICAN ARRIVAL DUBLIN",
+  "description": "An independent, practical guide to arriving, settling and living in Ireland.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
