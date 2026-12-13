@@ -282,13 +282,19 @@
     dashboardStatus.className = "progress-dashboard-status";
     dashboardStatus.dataset.i18n = "Not saved yet. Choose Save my progress if you want to return later.";
     dashboardStatus.textContent = t(dashboardStatus.dataset.i18n);
+    const existingSavedPlan = readSavedPlan();
+    if (existingSavedPlan) dashboardStatus.textContent = t("Saved on this device only. You can clear it at any time.");
+    const dashboardPrivacy = document.createElement("small");
+    dashboardPrivacy.className = "progress-dashboard-privacy";
+    dashboardPrivacy.dataset.i18n = "Saving stores your journey answers and checked tasks in this browser on this device. Nothing is sent to CICAN.";
+    dashboardPrivacy.textContent = t(dashboardPrivacy.dataset.i18n);
     const updateDashboard = () => {
       const checks = [...card.querySelectorAll("input[data-plan-check]")];
       const done = checks.filter(box => box.checked).length;
       dashboardCount.textContent = done + " / " + checks.length + " " + t("steps complete");
       dashboardFill.style.width = (checks.length ? done / checks.length * 100 : 0) + "%";
     };
-    dashboard.append(dashboardTitle, dashboardCount, dashboardTrack, dashboardStatus);
+    dashboard.append(dashboardTitle, dashboardCount, dashboardTrack, dashboardPrivacy, dashboardStatus);
     card.appendChild(dashboard);
     const timelineHeading = document.createElement("h4");
     timelineHeading.className = "first-month-heading";
