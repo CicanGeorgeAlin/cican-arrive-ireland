@@ -106,6 +106,12 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
 });
 
 
+test("Revenue first-job registration responsibilities are accurately explained", () => {
+  const app = read("app.js");
+  assert.match(app, /first job in Ireland, register it yourself through Revenue myAccount/);
+  assert.match(app, /Your employer registers later jobs/);
+});
+
 test("CICAN hosts the conversation and newcomers interject before the official checkpoint", () => {
   const app = read("app.js");
   assert.match(app, /const speaker = "cican"/);
