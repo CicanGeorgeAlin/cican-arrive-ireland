@@ -471,7 +471,7 @@
       link.textContent = t(item.linkText) + " ↗";
       const sourceHost = document.createElement("small");
       sourceHost.className = "task-source";
-      sourceHost.textContent = t("Source:") + " " + new URL(item.url).hostname.replace(/^www\\./, "");
+      sourceHost.textContent = t("Source:") + " " + new URL(item.url).hostname.replace(/^www\./, "");
       body.append(title, desc, link, sourceHost, completion);
       row.append(emoji, body);
       card.appendChild(row);
