@@ -111,3 +111,12 @@
 /* V1.3: make external source destinations visible at a glance. */
 .task-source{display:block;margin-top:4px;color:#7a8496;font-size:9px;line-height:1.35;overflow-wrap:anywhere}
 .nearby-service-link{line-height:1.4}
+
+
+/* Founder photo: use the real CICAN portrait while preserving the other three character avatars. */
+.character-avatar.cican{
+  background-image:url("./assets/cican.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
