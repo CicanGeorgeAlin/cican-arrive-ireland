@@ -32,6 +32,7 @@
     const bubble = document.createElement("div");
     bubble.className = "message " + (who === "user" ? "user-message" : "bot-message");
     const p = document.createElement("p");
+    p.dataset.i18n = text;
     p.textContent = t(text);
     bubble.appendChild(p);
     const avatar = document.createElement("div");
@@ -65,6 +66,8 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "option-button";
+      button.dataset.i18n = label;
+      button.dataset.i18nPrefix = emoji + " ";
       button.textContent = emoji + " " + t(label);
       button.addEventListener("click", () => chooseOption(label));
       wrap.appendChild(button);
@@ -192,13 +195,17 @@
       emoji.textContent = item.icon;
       const body = document.createElement("div");
       const title = document.createElement("strong");
+      title.dataset.i18n = item.title;
       title.textContent = item.title;
       const desc = document.createElement("small");
+      desc.dataset.i18n = item.description;
       desc.textContent = item.description;
       const link = document.createElement("a");
       link.href = item.url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
+      link.dataset.i18n = item.linkText;
+      link.dataset.i18nSuffix = " ↗";
       link.textContent = item.linkText + " ↗";
       body.append(title, desc, link);
       row.append(emoji, body);
@@ -206,7 +213,8 @@
     });
     const disclaimer = document.createElement("p");
     disclaimer.className = "disclaimer";
-    disclaimer.textContent = t("Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.");
+    disclaimer.dataset.i18n = "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.";
+    disclaimer.textContent = t(disclaimer.dataset.i18n);
     card.appendChild(disclaimer);
     conversation.appendChild(card);
     addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
