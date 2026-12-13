@@ -122,7 +122,7 @@
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
       : path === "cta" ? "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route."
       : "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.");
-    addMessage("I'll guide you through this one step at a time. Our two newcomers will pop in with their questions too. ☘️");
+    addMessage("I'll be your host — I'll ask the questions, keep the paperwork jokes coming, and make sure we don't miss a step. Our two newcomers will jump into the conversation with their own questions and experiences. ☘️");
     askStep(0);
   }
 
@@ -132,14 +132,7 @@
     const currentSteps = journeySteps();
     if (index >= currentSteps.length) return showRoadmap();
     const step = currentSteps[index];
-    const speaker = ({
-      purpose: "cican",
-      arrived: "tourist-green",
-      accommodation: "tourist-yellow",
-      work: "tourist-green",
-      duration: "tourist-yellow",
-      permission: "cican"
-    })[step.key] || "cican";
+    const speaker = "cican";
     addMessage(step.prompt + (step.sub ? " " + step.sub : ""), "bot", speaker);
     addOptions(step.options, (answer) => {
       state[step.key] = answer;
@@ -154,6 +147,17 @@
         children: answer === "Yes, children are involved" ? "We'll add school, healthcare and family support signposts. Every child deserves a smooth start. 🎒" : answer === "No children" ? "Got it — we'll keep the checklist focused on your family situation. 😊" : "No problem. You can still use the general family information whenever you need it. ❤️"
       })[step.key];
       addMessage(reaction, "bot", "cican");
+      const newcomerDialogue = ({
+        purpose: answer === "Work" ? ["tourist-green","A job is exciting — but I had questions about PPS Numbers and starting work! 💼"] : answer === "Study" ? ["tourist-yellow","I came to study too. I want to know what to sort out before classes begin. 📚"] : answer === "Join family" ? ["tourist-green","Family journeys can be complicated. I'm glad we're checking the right route. ❤️"] : ["tourist-yellow","Sometimes you arrive without a fixed plan. That's okay — let's take it one step at a time. 😊"],
+        arrived: answer === "I've arrived" ? ["tourist-yellow","I remember that first day! Transport, a place to stay, and a phone were top of my list. 🚌"] : answer === "Arriving soon" ? ["tourist-green","Before you fly, keep your travel documents and first address easy to find. ✈️"] : ["tourist-yellow","Even if you've been here a while, it's worth checking what is still outstanding. ☘️"],
+        accommodation: answer === "Still looking" ? ["tourist-green","Please be careful with deposits and listings. I nearly fell for a rental scam! 🏡"] : answer === "Temporary accommodation" ? ["tourist-yellow","Keep your booking confirmation and check-in details handy. It makes the first nights easier. 🧳"] : ["tourist-green","Having an address helps, but let's check which proof each service accepts. 🏠"],
+        work: answer === "I have a job" ? ["tourist-yellow","Remember to check the tax and payroll steps with Revenue. 💶"] : answer === "Looking for work" ? ["tourist-green","Let's make sure the work-permission rules for your pathway are clear first. 🔎"] : ["tourist-yellow","Good — we can leave out the steps that don't apply to you. 😊"],
+        duration: ["tourist-green","The length of stay can change the rules, so it's good we checked. 📅"],
+        permission: ["tourist-yellow","If anything is unclear, let's use the official immigration guidance rather than guess. 🛂"],
+        familyPlan: ["tourist-green","The sponsor's status matters. Let's make sure we're following the correct family route. ❤️"],
+        children: ["tourist-yellow","For children, school and healthcare arrangements can be just as important as the paperwork. 🎒"]
+      })[step.key];
+      if (newcomerDialogue) addMessage(newcomerDialogue[1], "bot", newcomerDialogue[0]);
       askStep(index + 1);
     });
   }
@@ -541,6 +545,10 @@
     updateDashboard();
     card.appendChild(planActions);
     conversation.appendChild(card);
+    addMessage("Now let's switch from friendly arrival chat to the official information checkpoint. I'll keep the questions human; the links in your plan will take you to the public bodies that make the actual rules and decisions. ☘️", "bot", "cican");
+    addMessage("A quick clarification: I'm the fictional Garda information character, not a real officer. I can point you to official Garda safety contacts, but I cannot decide immigration status or give legal advice. For immigration, PPS, tax, housing and healthcare, follow the official department links in your checklist.", "bot", "garda");
+    addMessage("That makes sense. We'll use the official sources, not rumours or guesses. And we'll keep asking the questions newcomers actually have. 💚", "bot", "tourist-green");
+    addMessage("Exactly — friendly conversation first, reliable public information when it matters. ☘️", "bot", "tourist-yellow");
     addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
     const restart = document.createElement("button");
     restart.className = "restart-button";
