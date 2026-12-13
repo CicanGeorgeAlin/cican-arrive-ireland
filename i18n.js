@@ -205,7 +205,16 @@
   "FIND LOCAL INFORMATION SUPPORT": "GĂSEȘTE SPRIJIN ȘI INFORMAȚII",
   "Check your written employment terms and payslips": "Verifică termenii scriși ai angajării și fluturașii de salariu",
   "Employees should receive core written terms within five days and the remaining written terms within one month. You should also receive a payslip each time you are paid. Check the current Workplace Relations Commission guidance if anything is missing.": "Angajații ar trebui să primească termenii principali în scris în cinci zile și restul termenilor în scris în termen de o lună. De asemenea, ar trebui să primești un fluturaș de salariu la fiecare plată. Verifică informațiile actuale ale Workplace Relations Commission dacă lipsește ceva.",
-  "CHECK EMPLOYMENT TERMS": "VERIFICĂ TERMENII ANGAJĂRII"
+  "CHECK EMPLOYMENT TERMS": "VERIFICĂ TERMENII ANGAJĂRII",
+  "Your progress": "Progresul tău",
+  "steps complete": "pași finalizați",
+  "Not saved yet. Choose Save my progress if you want to return later.": "Încă nu este salvat. Alege Salvează progresul dacă vrei să revii mai târziu.",
+  "Saved on this device only. You can clear it at any time.": "Salvat doar pe acest dispozitiv. Îl poți șterge oricând.",
+  "Could not save here. Check your browser storage settings.": "Salvarea nu a reușit. Verifică setările de stocare ale browserului.",
+  "Save my progress": "Salvează progresul",
+  "Progress saved": "Progres salvat",
+  "Clear saved plan": "Șterge planul salvat",
+  "Saved plan cleared from this device.": "Planul salvat a fost șters de pe acest dispozitiv."
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
