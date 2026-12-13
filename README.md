@@ -64,3 +64,8 @@ The arrival roadmap now includes practical first-weeks signposting: preparing to
 ## V0.9 — Your first month
 
 The personalised roadmap now includes a suggested first 24 hours / first week / first month timeline with checkable actions. These are flexible priorities, not legal deadlines. It also links to the Citizens Information Centre finder. For visitors who report having a job, it adds a Workplace Relations Commission signpost explaining written employment terms (core terms within five days, remaining terms within one month) and payslips. The service-worker cache is version 10. The timeline checkboxes are local to the current page session; no account or server-side profile is created.
+
+
+## V1.0 — Personal progress dashboard
+
+The roadmap includes a progress summary and an explicit **Save my progress** action. Saving is opt-in. When chosen, the browser stores the selected journey answers and completed checklist keys in local browser storage on that device only; the app does not send this data to a server. A returning visitor on the same browser can reopen the saved roadmap. The user can clear the saved plan from the dashboard or choose Start again. If browser storage is unavailable or cleared, the app continues to work but cannot restore the plan. The dashboard and saved-plan controls are translated into Romanian. Service-worker cache version 11.
