@@ -62,6 +62,19 @@
 .plan-actions{display:flex;justify-content:flex-end;margin-top:18px}
 .print-plan-button{border:0;border-radius:12px;padding:12px 17px;background:#123d2e;color:#fff;font:700 13px inherit;cursor:pointer}
 .print-plan-button:focus-visible,.task-completion input:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}
+
+.progress-dashboard{margin:18px 0 22px;padding:16px;border:1px solid #cfe5d6;border-radius:16px;background:#f4fbf6}
+.progress-dashboard h4{margin:0 0 8px;color:#153f2f;font-size:15px}
+.progress-dashboard-count{display:block;margin-bottom:9px;color:#315b45;font-size:13px}
+.progress-dashboard-track{height:9px;overflow:hidden;border-radius:99px;background:#dcebe1}
+.progress-dashboard-fill{height:100%;width:0;border-radius:99px;background:#258454;transition:width .2s ease}
+.progress-dashboard-status{margin:9px 0 0;color:#526174;font-size:12px;line-height:1.5}
+.plan-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:flex-end;margin-top:18px}
+.save-plan-button,.clear-plan-button{border:1px solid #b9d8c4;border-radius:12px;padding:12px 15px;background:#eaf6ee;color:#174b32;font:700 13px inherit;cursor:pointer}
+.clear-plan-button{background:transparent;color:#536174;border-color:#d6dde4}
+.save-plan-button:focus-visible,.clear-plan-button:focus-visible,.print-plan-button:focus-visible{outline:3px solid #f3b61f;outline-offset:3px}
+@media(max-width:520px){.plan-actions{justify-content:stretch}.plan-actions button{flex:1 1 100%}.progress-dashboard{padding:13px}}
+
 @media print{
   @page{size:A4;margin:15mm}
   body{background:#fff!important;color:#111!important}
