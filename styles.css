@@ -106,3 +106,8 @@
 .nearby-service-link{display:block;padding:11px 12px;border:1px solid #d4e2d8;border-radius:12px;background:#fff;color:#315342;font-size:11px;font-weight:750;text-decoration:none}
 .nearby-service-link:hover,.nearby-service-link:focus-visible{border-color:#246b47;background:#effaf3;outline:3px solid #f3b61f;outline-offset:2px}
 @media(max-width:520px){.nearby-services{padding:12px}.nearby-service-grid{grid-template-columns:1fr}}
+
+
+/* V1.3: make external source destinations visible at a glance. */
+.task-source{display:block;margin-top:4px;color:#7a8496;font-size:9px;line-height:1.35;overflow-wrap:anywhere}
+.nearby-service-link{line-height:1.4}
