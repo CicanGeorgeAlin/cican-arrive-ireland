@@ -81,6 +81,7 @@ async function main() {
     await answer("I have a job");
     let result = await page.locator(".result-card").innerText();
     assert.match(result, /Understand your Common Travel Area rights/);
+    assert.match(result, /Address evidence must show your name and address and be no more than 3 months old/);
     assert.doesNotMatch(result, /Check your first registration/);
 
     // Verify the host, newcomer interjections and official information checkpoint.
