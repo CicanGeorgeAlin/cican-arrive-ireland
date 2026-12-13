@@ -54,7 +54,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v26/);
+  assert.match(sw, /cican-arrive-v27/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -79,6 +79,7 @@ test("privacy and sources pages are linked from the main site", () => {
   assert.match(privacy, /local storage/);
   assert.match(privacy, /speech recognition/);
   assert.match(privacy, /Google Maps/);
+  assert.match(privacy, /Google Fonts/);
   assert.match(sources, /Immigration Service Delivery/);
   assert.match(sources, /Common Travel Area/);
 });
