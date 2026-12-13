@@ -106,6 +106,12 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
 });
 
 
+test("Rental checklist explains the deposit cap and written receipt", () => {
+  const app = read("app.js");
+  assert.match(app, /security deposit of more than one month’s rent/);
+  assert.match(app, /signed, dated receipt/);
+});
+
 test("Revenue first-job registration responsibilities are accurately explained", () => {
   const app = read("app.js");
   assert.match(app, /first job in Ireland, register it yourself through Revenue myAccount/);
