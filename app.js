@@ -193,6 +193,13 @@
       tasks.push(task("🗺️","Plan your first journeys around Dublin","Use the official TFI Journey Planner or TFI Live for door-to-door routes, timetables and live departures across Dublin Bus, Go-Ahead Ireland, Luas, DART and rail. Check live information before setting off.","https://www.transportforireland.ie/plan-a-journey/","PLAN A JOURNEY"));
       tasks.push(task("💳","Understand the TFI Leap Card","A TFI Leap Card is a reusable prepaid travel card accepted on many Dublin public transport services. Check current fares, card types, where to buy and whether a Visitor Card suits your stay. Airport coach operators may have separate ticket rules.","https://www.transportforireland.ie/fares/leap-card/","LEAP CARD INFORMATION"));
     }
+    tasks.push(task("🏦","Prepare to open a bank account","Banks set their own account-opening checks. The CCPC explains that providers commonly ask for valid photo ID and recent proof of address, but accepted documents and application methods vary. Contact your chosen provider before applying; never send bank details through this guide.","https://www.ccpc.ie/manage-your-money/day-to-day-finances/current-accounts-and-bank-cards/opening-a-bank-account/","BANK ACCOUNT CHECKLIST"));
+    if (state.arrived === "Arriving soon" || state.arrived === "I've arrived") {
+      tasks.push(task("📱","Choose a mobile phone plan","Compare prepaid and bill-pay options, coverage, data allowances, contract length and total cost before choosing. ComReg provides a free comparison tool; availability and prices change, so check providers directly.","https://www.comreg.ie/compare-phone-and-broadband-plans/","COMPARE MOBILE PLANS"));
+      if (state.accommodation !== "Still looking") {
+        tasks.push(task("📍","Find the Eircode for your address","An Eircode is the unique postcode for an address. Use the official Eircode Finder to look up an existing property; you do not need to apply for an Eircode yourself. Some new or unusual addresses may not appear immediately.","https://www.eircode.ie/getting-an-eircode","FIND AN EIRCODE"));
+      }
+    }
     tasks.push(task("🧾","Check whether you need a PPS Number","You need a valid reason to apply, plus evidence of identity and address. The Department lists examples such as taking up employment or accessing a specified public service. Never share your PPS Number in this app.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
     if (state.work === "I have a job") {
       tasks.push(task("💶","Get your employment tax setup right","If you are starting a job, check how to register the employment with Revenue and review your tax record. Your employer should give you the details needed to register the job.","https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx","STARTING A JOB"));
@@ -201,7 +208,7 @@
       tasks.push(task("📚","Check your study arrangements","Confirm your course, enrolment and any immigration conditions that apply to your situation. Non-EU students should check the current student permission rules before relying on work-hour assumptions.","https://www.irishimmigration.ie/coming-to-study-in-ireland/","STUDY IN IRELAND"));
     }
     if (state.accommodation === "Still looking") {
-      tasks.push(task("🏡","Search safely for accommodation","Be careful with requests for deposits before viewing or verifying a property. Use trusted tenancy information and understand your rights before paying.","https://www.rtb.ie/","TENANCY INFORMATION"));
+      tasks.push(task("🏡","Search safely and avoid rental scams","View the property in person, verify who is offering it, get written terms and a receipt, and do not pay a deposit before you have checked the property and agreement. Be wary of pressure, unusually cheap listings and requests to pay before a viewing.","https://www.ccpc.ie/manage-your-money/scams-and-frauds/common-scams/rental-scams/","AVOID RENTAL SCAMS"));
     } else {
       tasks.push(task("🏡","Understand your accommodation rights","If you rent, check the rules on deposits, tenancy registration, rent reviews and dispute resolution. Your rights depend on the type of arrangement.","https://www.rtb.ie/","TENANCY INFORMATION"));
     }
