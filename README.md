@@ -126,4 +126,4 @@ The three arrival pathways now include pathway-specific border-entry signposting
 
 ## V1.11 — Privacy notice and evidence directory
 
-Added dedicated Privacy Notice and Sources & Methodology pages, linked from the main footer and included in the offline app cache. The privacy notice explains browser-local questionnaire handling, optional saved progress, browser speech services, Google Maps and offline caching. The source directory groups the principal official Irish government, public-service, consumer, health, education and transport sources used by the guide. The service-worker cache is version 24.
+Added dedicated Privacy Notice and Sources & Methodology pages, linked from the main footer and included in the offline app cache. The privacy notice explains browser-local questionnaire handling, optional saved progress, browser speech services, Google Maps and offline caching. The source directory groups the principal official Irish government, public-service, consumer, health, education and transport sources used by the guide. The service-worker cache is version 25.
