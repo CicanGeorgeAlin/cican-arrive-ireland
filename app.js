@@ -88,7 +88,6 @@
         { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
       );
     }
-    tasks.push(task("🤝","Find your local Citizens Information Centre","Citizens Information offers information, advice and advocacy on public services and rights. Search for a local centre and check opening hours before visiting; phone and email support may also be available.","https://centres.citizensinformation.ie/","FIND LOCAL INFORMATION SUPPORT"));
     if (state.purpose === "Join family") {
       shared.push(
         { key: "familyPlan", prompt: "What's your family situation? ❤️", options: [["🤝","I'm joining family already in Ireland"],["👨‍👩‍👧","We're arriving together"],["✈️","My family will join me later"],["🤔","I'm not sure yet"]] },
@@ -159,6 +158,7 @@
     progressBar.style.width = "100%";
     addMessage("Brilliant. I've got the basics! 🎉 Here's your starter map. These are your next signposts, not a one-size-fits-all legal decision.");
     const tasks = [];
+    tasks.push(task("🤝","Find your local Citizens Information Centre","Citizens Information offers information, advice and advocacy on public services and rights. Search for a local centre and check opening hours before visiting; phone and email support may also be available.","https://centres.citizensinformation.ie/","FIND LOCAL INFORMATION SUPPORT"));
     if (state.pathway === "non-eu") {
       tasks.push(task("🛂","Check your immigration permission","Your entry visa and permission to remain are not the same thing. Check the conditions attached to the permission granted for your purpose and whether it allows work or study.","https://www.irishimmigration.ie/","CHECK IMMIGRATION"));
       if (state.duration === "Yes, more than 90 days") {
