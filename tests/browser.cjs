@@ -113,6 +113,7 @@ async function main() {
     await answer("90 days or less");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Check whether your nationality needs an Irish visa/);
+    assert.match(result, /Check that you have permission to work before starting a job/);
     assert.match(result, /Protect your temporary accommodation booking/);
     assert.doesNotMatch(result, /TENANCY INFORMATION/);
     assert.doesNotMatch(result, /FIND AN EIRCODE/);
