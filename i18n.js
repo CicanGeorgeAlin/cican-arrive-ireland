@@ -214,7 +214,8 @@
   "Save my progress": "Salvează progresul",
   "Progress saved": "Progres salvat",
   "Clear saved plan": "Șterge planul salvat",
-  "Saved plan cleared from this device.": "Planul salvat a fost șters de pe acest dispozitiv."
+  "Saved plan cleared from this device.": "Planul salvat a fost șters de pe acest dispozitiv.",
+  "Saving stores your journey answers and checked tasks in this browser on this device. Nothing is sent to CICAN.": "Salvarea păstrează răspunsurile despre traseul tău și pașii bifați în acest browser, pe acest dispozitiv. Nimic nu este trimis către CICAN."
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
