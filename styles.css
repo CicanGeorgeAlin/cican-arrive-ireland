@@ -135,3 +135,10 @@
 .legal-nav .brand{flex-shrink:0}
 .legal-back{font-size:12px;font-weight:800;color:#26764b;text-decoration:none}
 @media(max-width:700px){.legal-content{margin:16px auto 45px;padding:23px 19px;border-radius:18px}.legal-content p,.legal-content li{font-size:13px}.legal-nav{align-items:flex-start}}
+
+
+/* Mobile header: keep the brand and all language/audio controls inside the viewport. */
+@media(max-width:700px){
+  .topbar{height:auto;min-height:68px;flex-wrap:wrap;row-gap:8px;padding:10px 0}
+  .top-actions{width:100%;justify-content:flex-end;gap:7px}
+}
