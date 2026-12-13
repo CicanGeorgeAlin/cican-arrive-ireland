@@ -628,14 +628,14 @@
     setVoiceStatus(speakReplies ? "Spoken replies are on (using your browser's voice)." : "Spoken replies are off.");
   });
   function normaliseAnswer(value) {
-    return value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim().replace(/\\s+/g, " ");
+    return value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\s+/g, " ");
   }
 
   function handleTypedAnswer(value) {
     const text = normaliseAnswer(value);
     if (!state.pathway) {
-      if (/\\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\\b/.test(text)) return startPathway("eu");
-      if (/\\b(non eu|non european|outside europe|not eu|other country|din afara ue|din afara uniunii europene)\\b/.test(text)) return startPathway("non-eu");
+      if (/\b(eu|ue|european|eea|swiss|europe|uniunea europeana)\b/.test(text)) return startPathway("eu");
+      if (/\b(non eu|non european|outside europe|not eu|other country|din afara ue|din afara uniunii europene)\b/.test(text)) return startPathway("non-eu");
       addMessage("Just tell me EU / EEA / Swiss, or non-EU. Two doors, one big Irish adventure! 🚪");
       return;
     }
