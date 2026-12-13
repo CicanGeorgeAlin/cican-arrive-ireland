@@ -59,3 +59,8 @@ Founder: **CICAN GEORGE ALIN**
 ## V0.8 — First-weeks essentials
 
 The arrival roadmap now includes practical first-weeks signposting: preparing to open a bank account (CCPC guidance on identity and address checks), comparing mobile plans with ComReg, finding an existing address Eircode, and avoiding rental scams using CCPC safety guidance. These are links to independent official or public consumer resources; requirements, availability and prices can vary by provider and circumstance. New roadmap content is translated into Romanian. The offline service-worker cache is version 9.
+
+
+## V0.9 — Your first month
+
+The personalised roadmap now includes a suggested first 24 hours / first week / first month timeline with checkable actions. These are flexible priorities, not legal deadlines. It also links to the Citizens Information Centre finder. For visitors who report having a job, it adds a Workplace Relations Commission signpost explaining written employment terms (core terms within five days, remaining terms within one month) and payslips. The service-worker cache is version 10. The timeline checkboxes are local to the current page session; no account or server-side profile is created.
