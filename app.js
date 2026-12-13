@@ -88,6 +88,7 @@
         { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
       );
     }
+    tasks.push(task("🤝","Find your local Citizens Information Centre","Citizens Information offers information, advice and advocacy on public services and rights. Search for a local centre and check opening hours before visiting; phone and email support may also be available.","https://centres.citizensinformation.ie/","FIND LOCAL INFORMATION SUPPORT"));
     if (state.purpose === "Join family") {
       shared.push(
         { key: "familyPlan", prompt: "What's your family situation? ❤️", options: [["🤝","I'm joining family already in Ireland"],["👨‍👩‍👧","We're arriving together"],["✈️","My family will join me later"],["🤔","I'm not sure yet"]] },
@@ -202,6 +203,8 @@
     }
     tasks.push(task("🧾","Check whether you need a PPS Number","You need a valid reason to apply, plus evidence of identity and address. The Department lists examples such as taking up employment or accessing a specified public service. Never share your PPS Number in this app.","https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/","PPS NUMBER INFORMATION"));
     if (state.work === "I have a job") {
+      tasks.push(task("📄","Check your written employment terms and payslips","Employees should receive core written terms within five days and the remaining written terms within one month. You should also receive a payslip each time you are paid. Check the current Workplace Relations Commission guidance if anything is missing.","https://www.workplacerelations.ie/en/what_you_should_know/employer-obligations/terms-of-employment/","CHECK EMPLOYMENT TERMS"));
+
       tasks.push(task("💶","Get your employment tax setup right","If you are starting a job, check how to register the employment with Revenue and review your tax record. Your employer should give you the details needed to register the job.","https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx","STARTING A JOB"));
     }
     if (state.purpose === "Study") {
@@ -224,6 +227,51 @@
     const intro = document.createElement("p");
     intro.textContent = t(state.pathway === "eu" ? "EU / EEA / Swiss route" : "Non-EU route") + " · " + t(state.purpose) + " · " + t(state.arrived) + " · " + t(state.accommodation);
     card.appendChild(intro);
+    const timelineHeading = document.createElement("h4");
+    timelineHeading.className = "first-month-heading";
+    timelineHeading.dataset.i18n = "Your first month — a gentle timeline";
+    timelineHeading.textContent = t("Your first month — a gentle timeline");
+    card.appendChild(timelineHeading);
+    const timelineIntro = document.createElement("p");
+    timelineIntro.dataset.i18n = "These are suggested priorities, not legal deadlines. Your own order may differ depending on your circumstances.";
+    timelineIntro.textContent = t(timelineIntro.dataset.i18n);
+    card.appendChild(timelineIntro);
+    const milestones = [
+      { title: "FIRST 24 HOURS", items: ["Save 999 and 112 for emergencies and keep your accommodation address accessible.", "Keep your passport and important documents secure; do not share PPSN or bank details in this app."] },
+      { title: "FIRST WEEK", items: ["Make a short list of essential appointments and services you need to arrange.", "Check your address, transport options and how to contact your landlord or accommodation provider."] },
+      { title: "FIRST MONTH", items: ["Review your work, study or family arrangements against the official guidance for your situation.", "Keep copies of important letters, agreements, payslips and application confirmations in a secure place.", "Ask a Citizens Information Centre if you need help understanding public services or your rights."] }
+    ];
+    milestones.forEach((milestone) => {
+      const phase = document.createElement("h4");
+      phase.className = "first-month-phase";
+      phase.dataset.i18n = milestone.title;
+      phase.textContent = t(milestone.title);
+      card.appendChild(phase);
+      milestone.items.forEach((label) => {
+        const row = document.createElement("div");
+        row.className = "task first-month-task";
+        const icon = document.createElement("span");
+        icon.className = "task-icon";
+        icon.textContent = "☑️";
+        const body = document.createElement("div");
+        const title = document.createElement("strong");
+        title.dataset.i18n = label;
+        title.textContent = t(label);
+        const completion = document.createElement("label");
+        completion.className = "task-completion";
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.setAttribute("aria-label", t("Mark this step as complete"));
+        const completionText = document.createElement("span");
+        completionText.dataset.i18n = "Mark as done";
+        completionText.textContent = t("Mark as done");
+        completion.append(checkbox, completionText);
+        body.append(title, completion);
+        row.append(icon, body);
+        card.appendChild(row);
+      });
+    });
+
     tasks.forEach((item) => {
       const row = document.createElement("div");
       row.className = "task";
