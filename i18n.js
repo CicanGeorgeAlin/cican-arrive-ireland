@@ -127,7 +127,10 @@
   "If there is immediate danger, a serious risk to life or a crime in progress, call 999 or 112. For non-emergency crime reports or general enquiries, contact your local Garda Station. This is official contact information, not advice from our fictional character.": "Dacă există un pericol imediat, un risc grav pentru viață sau o infracțiune în desfășurare, sună la 999 sau 112. Pentru sesizări care nu sunt urgente sau întrebări generale, contactează secția Garda locală. Acestea sunt informații oficiale de contact, nu sfaturi oferite de personajul nostru fictiv.",
   "GARDA CONTACT INFORMATION": "INFORMAȚII DE CONTACT GARDA",
   "Important: This is a personalised starting checklist based only on the choices you made. It is not a legal assessment or a decision about eligibility. Immigration conditions depend on your nationality, permission and individual circumstances. Check the linked official source before acting. CICAN ARRIVE is independent and does not make government decisions.": "Important: Aceasta este o listă inițială personalizată doar pe baza răspunsurilor tale. Nu reprezintă o evaluare juridică sau o decizie privind eligibilitatea. Condițiile de imigrare depind de cetățenie, permisiune și circumstanțele individuale. Verifică sursa oficială înainte de a acționa. CICAN ARRIVE este independentă și nu ia decizii guvernamentale.",
-  "Emergency help": "Ajutor de urgență"
+  "Emergency help": "Ajutor de urgență",
+  "Print or save as PDF": "Imprimă sau salvează ca PDF",
+  "Mark as done": "Marchează ca finalizat",
+  "Mark this step as complete": "Marchează acest pas ca finalizat"
 };
   let language = "en";
   const translate = value => language === "ro" ? (translations[value] || value) : value;
