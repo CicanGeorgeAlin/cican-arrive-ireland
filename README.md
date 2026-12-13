@@ -32,7 +32,7 @@ The experience uses four recurring illustrated characters: CICAN as the friendly
 
 Plain HTML, CSS and JavaScript. No paid AI API, no framework requirement and no backend for the initial version.
 
-The interface currently supports English and Romanian. The language selector changes the interface and guided journey; the separate voice-language selector controls browser speech recognition and speech output. Other voice choices do not mean the interface has been translated into those languages. Romanian guidance is an informational translation of the English content and does not replace checking the linked official Irish sources.
+The interface currently supports English and Romanian. The personalised roadmap includes interactive tick-off boxes and a print-friendly A4 layout; visitors can use their browser's Print dialog to save their plan as a PDF. The language selector changes the interface and guided journey; the separate voice-language selector controls browser speech recognition and speech output. Other voice choices do not mean the interface has been translated into those languages. Romanian guidance is an informational translation of the English content and does not replace checking the linked official Irish sources.
 
 The application includes browser-based speech features where supported. Microphone recognition and spoken output depend on the browser, device, language pack and microphone permissions. A language selector is not a claim that every page has been translated; verified translations will be added progressively.
 
