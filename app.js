@@ -85,9 +85,13 @@
     const shared = [...steps];
     if (state.pathway === "non-eu") {
       shared.push(
-        { key: "duration", prompt: "Are you planning to stay in Ireland for more than 90 days? 📅", options: [["🗓️","Yes, more than 90 days"],["🧳","90 days or less"],["🤔","I'm not sure"]] },
-        { key: "permission", prompt: "Have you already been granted permission to remain in Ireland? 🛂", options: [["✅","Yes, I have permission"],["⏳","Not yet / still checking"],["🤔","I'm not sure"]] }
+        { key: "duration", prompt: "Are you planning to stay in Ireland for more than 90 days? 📅", options: [["🗓️","Yes, more than 90 days"],["🧳","90 days or less"],["🤔","I'm not sure"]] }
       );
+      if (state.duration === "Yes, more than 90 days" || state.duration === "I'm not sure") {
+        shared.push(
+          { key: "permission", prompt: "Have you already been granted permission to remain in Ireland? 🛂", options: [["✅","Yes, I have permission"],["⏳","Not yet / still checking"],["🤔","I'm not sure"]] }
+        );
+      }
     } else if (state.pathway === "eu") {
       shared.push(
         { key: "duration", prompt: "How long do you expect to stay in Ireland? 📅", options: [["🧳","Up to 3 months"],["🏡","More than 3 months"],["🤔","I'm not sure"]] }
