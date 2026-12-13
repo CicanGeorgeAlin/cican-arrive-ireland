@@ -139,7 +139,9 @@
         accommodation: answer === "Still looking" ? "House-hunting can be a sport of its own. We'll add safe-search signposting. 🏡" : "Good to know — we'll include the right housing information. 🏠",
         work: answer === "I have a job" ? "Brilliant — we'll add the Revenue starting-a-job information. 💶" : answer === "Looking for work" ? "We'll keep the job and permission checks clear. 🔎" : "Got it — we'll leave out steps that don't apply yet. 😊",
         duration: "Thanks — the length of stay can change which official guidance matters. 📅",
-        permission: answer === "Yes, I have permission" ? "Good — check the conditions written on your permission before making plans. 🛂" : "That's important to clarify with the official service before relying on any assumptions. 🧭"
+        permission: answer === "Yes, I have permission" ? "Good — check the conditions written on your permission before making plans. 🛂" : "That's important to clarify with the official service before relying on any assumptions. 🧭",
+        familyPlan: answer === "I'm joining family already in Ireland" ? "We'll help you find the route that matches the person you're joining. Their status matters. ❤️" : answer === "We're arriving together" ? "Welcome, team Ireland! We'll add practical family and child signposts where relevant. 👨‍👩‍👧" : answer === "My family will join me later" ? "We'll keep the family joining process visible, but remember permission is never automatic. ✈️" : "That's okay — the official family route pages will help you compare the possibilities. 🧭",
+        children: answer === "Yes, children are involved" ? "We'll add school, healthcare and family support signposts. Every child deserves a smooth start. 🎒" : answer === "No children" ? "Got it — we'll keep the checklist focused on your family situation. 😊" : "No problem. You can still use the general family information whenever you need it. ❤️"
       })[step.key];
       addMessage(reaction, "bot", "cican");
       askStep(index + 1);
