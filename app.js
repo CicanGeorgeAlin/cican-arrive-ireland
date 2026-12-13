@@ -398,6 +398,38 @@
     categoryNav.appendChild(categoryCount);
     card.appendChild(categoryNav);
 
+    const nearby = document.createElement("section");
+    nearby.className = "nearby-services";
+    const nearbyHeading = document.createElement("h4");
+    nearbyHeading.dataset.i18n = "Find services near you";
+    nearbyHeading.textContent = t("Find services near you");
+    const nearbyIntro = document.createElement("p");
+    nearbyIntro.dataset.i18n = "Open a nearby search in Google Maps. CICAN does not receive your location; Google Maps may use its own location settings.";
+    nearbyIntro.textContent = t(nearbyIntro.dataset.i18n);
+    const nearbyGrid = document.createElement("div");
+    nearbyGrid.className = "nearby-service-grid";
+    [
+      ["🏥","GPs and clinics","GP near me"],
+      ["💊","Pharmacies","Pharmacy near me"],
+      ["🚓","Garda stations","Garda station near me"],
+      ["🛒","Supermarkets","Supermarket near me"],
+      ["🚌","Public transport","Public transport near me"],
+      ["🏛️","Citizens Information","Citizens Information Centre near me"]
+    ].forEach(([emoji, label, query]) => {
+      const link = document.createElement("a");
+      link.className = "nearby-service-link";
+      link.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = emoji + " " + t(label) + " ↗";
+      link.dataset.i18n = label;
+      link.dataset.i18nPrefix = emoji + " ";
+      link.dataset.i18nSuffix = " ↗";
+      nearbyGrid.appendChild(link);
+    });
+    nearby.append(nearbyHeading, nearbyIntro, nearbyGrid);
+    card.appendChild(nearby);
+
     tasks.forEach((item) => {
       const row = document.createElement("div");
       row.className = "task";
