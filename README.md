@@ -167,3 +167,8 @@ Increased the type scale throughout the landing page, guided conversation, answe
 ## V1.18 — Sponsor-specific family signposting
 
 The family journey now asks a privacy-conscious follow-up when a visitor says they are joining a family member already in Ireland. It distinguishes Irish, EU/EEA/Swiss, UK, non-EEA resident and international-protection sponsor descriptions, then links to the corresponding Immigration Service Delivery route. The question is a signpost only: exact permission, relationship, application date, waiting periods, financial and accommodation criteria may affect eligibility. Visitors who are arriving together or expect family to join later are not asked the sponsor-status question. The service-worker cache is version 45.
+
+
+## V1.19 — Family relationship signposting
+
+Visitors joining a family member already in Ireland can now select a broad relationship category after the sponsor description: spouse/civil partner, de facto partner, child under 18, potentially dependent adult child, dependent parent, another relative or unsure. The checklist adds careful relationship-specific cautions and sponsor-route distinctions. It does not collect names, dates of birth, medical details or immigration identifiers, and it does not determine eligibility. The source directory now links directly to the current ISD family routes, FAQ and the International Protection Act 2026 guidance. Service-worker cache version: 46.
