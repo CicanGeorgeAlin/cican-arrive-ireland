@@ -130,13 +130,13 @@ async function main() {
     assert.match(ppsEvidence, /Department of Social Protection/);
     assert.match(ppsEvidence, /looking for work/);
     await page.locator("#ai-clear-button").click();
-    await page.locator("[data-ai-query*=Child-Benefit]").click();
+    await page.locator("[data-ai-query*=Child]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const childBenefitEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(childBenefitEvidence, /Child Benefit/);
     assert.match(childBenefitEvidence, /verified MyGovID/);
     await page.locator("#ai-clear-button").click();
-    await page.locator("[data-ai-query*=Residency]").click();
+    await page.locator("[data-ai-query*=Habitual]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const hrcEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(hrcEvidence, /Department of Social Protection/);
