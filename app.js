@@ -13,7 +13,7 @@
   const soundToggle = $("sound-toggle");
   const SAVED_PLAN_KEY = "cican-arrive-plan-v1";
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, children: null, step: 0 };
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, children: null, step: 0 };
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -100,6 +100,7 @@
     if (state.purpose === "Join family") {
       shared.push(
         { key: "familyPlan", prompt: "What's your family situation? ❤️", options: [["🤝","I'm joining family already in Ireland"],["👨‍👩‍👧","We're arriving together"],["✈️","My family will join me later"],["🤔","I'm not sure yet"]] },
+        ...(state.familyPlan === "I'm joining family already in Ireland" ? [{ key: "sponsorStatus", prompt: "Which description best fits the person you're joining? This helps us find official guidance; it does not decide eligibility. 🧭", options: [["🇮🇪","An Irish citizen"],["🇪🇺","An EU / EEA / Swiss citizen"],["🇬🇧","A UK citizen"],["🛂","A non-EU citizen with Irish residence permission"],["🕊️","A person granted international protection"],["🤔","I'm not sure"]] }] : []),
         { key: "children", prompt: "Are any children moving with you or joining you? 🧒", options: [["👧","Yes, children are involved"],["👤","No children"],["🤔","I'd rather not say"]] }
       );
     }
@@ -155,6 +156,7 @@
         duration: "I had not realised the length of my stay could change which rules apply. 📅",
         permission: "I do not want to guess about my permission. I will check the official instructions for my own situation. 🛂",
         familyPlan: "I can see why the family member status matters. I want to check the route before making plans. ❤️",
+        sponsorStatus: "I will check the official route for that person's status and my own family category before making travel plans. ❤️",
         children: "For children, school and healthcare arrangements matter just as much as the paperwork. 🎒"
       })[step.key];
       if (arrivalDialogue) addMessage(arrivalDialogue, "bot", "tourist-green");
@@ -162,7 +164,8 @@
         work: "Official information check: the right to work depends on your citizenship and, where relevant, the conditions of your immigration permission. Check the official work-permission guidance before starting a job.",
         duration: state.pathway === "non-eu" ? "Official information check: if you are a non-EU/EEA/Swiss/UK national, permission and registration rules depend on your circumstances and intended stay. Use Immigration Service Delivery current instructions for your route." : null,
         permission: "Official information check: a visa and permission to remain are not the same thing. Follow the conditions and registration instructions attached to your own permission, and contact Immigration Service Delivery if anything is unclear.",
-        familyPlan: "Official information check: family reunification is not automatic. The route depends on the sponsor status, your relationship and the applicable policy. Check the current official family route before making travel plans."
+        familyPlan: "Official information check: family reunification is not automatic. The route depends on the sponsor status, your relationship and the applicable policy. Check the current official family route before making travel plans.",
+        sponsorStatus: "Official information check: this sponsor description is only a starting point. Eligibility can depend on the exact immigration permission, relationship, application date, waiting periods, finances and evidence. I am a fictional educational character, not a real Garda officer or legal adviser."
       })[step.key];
       if (gardaCheckpoint) addMessage(gardaCheckpoint + " I am a fictional educational character, not a real Garda officer or legal adviser. ☘️", "bot", "garda");
       askStep(index + 1);
@@ -269,7 +272,16 @@
         tasks.push(task("👨‍👩‍👧","Check whether your family members need a separate residence route","Common Travel Area rights belong to Irish and UK citizens; they do not automatically extend to relatives who are neither Irish nor UK citizens. Check the rules for each family member before travel.","https://www.citizensinformation.ie/en/government-in-ireland/ireland-and-the-uk/residence-rules-UK-citizens/","FAMILY MEMBERS OF UK CITIZENS"));
       }
       if (state.familyPlan === "I'm joining family already in Ireland") {
-        tasks.push(task("🧭","Confirm the sponsor's status and your own route","Before applying, identify the family member's Irish citizenship or immigration permission and check which family category applies. Different routes apply to Irish, EU/EEA/Swiss, UK and non-EEA sponsors.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-of-family-members/","COMPARE FAMILY ROUTES"));
+        const sponsorRoutes = {
+          "An Irish citizen": task("🇮🇪","Check the Irish-citizen family route","Irish-citizen sponsors use a distinct family route. Separate conditions apply to spouses or partners, minor children, dependent parents and certain dependent adult children. Check the category-specific requirements, financial rules and current policy; this guide cannot assess eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-irish-national/","IRISH NATIONAL FAMILY ROUTE"),
+          "An EU / EEA / Swiss citizen": task("🇪🇺","Check the EU Treaty Rights family route","EU Treaty Rights may apply where the EU/EEA/Swiss citizen is exercising free-movement rights in Ireland. The family relationship category and the sponsor's activity or resources matter. Irish citizens generally use a different route, subject to limited exceptions.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-eea-or-swiss-national/eu-treaty-rights/","EU TREATY RIGHTS"),
+          "A UK citizen": task("🇬🇧","Check the UK-national family route","UK citizens have Common Travel Area rights, but non-EEA family members may need a separate visa or preclearance route. The scheme has its own relationship, sponsor and application conditions; do not assume CTA rights extend to you.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-your-uk-national-family-member/","JOIN A UK NATIONAL"),
+          "A non-EU citizen with Irish residence permission": task("🛂","Check whether the non-EEA sponsor can bring family","Only certain immigration categories can sponsor under the non-EEA family reunification policy. For example, some employment-permit and Stamp 4 categories may qualify, while many student and graduate permissions do not. Check the sponsor category, relationship, waiting period, finances and accommodation rules.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/","NON-EEA SPONSOR RULES"),
+          "A person granted international protection": task("🕊️","Check the separate international-protection family route","Family reunification for people granted international protection is handled under a separate statutory procedure from the general non-EEA policy. The rules changed in 2026 and include a general two-year waiting period, with specific conditions and exceptions. Check the current official procedure before acting.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/family-reunification-of-international-protection-holders/","INTERNATIONAL PROTECTION FAMILY ROUTE")
+        };
+        const routeTask = sponsorRoutes[state.sponsorStatus];
+        if (routeTask) tasks.push(routeTask);
+        else tasks.push(task("🧭","Identify the sponsor's exact status and your route","Ask the person you are joining to confirm their citizenship and, if relevant, their exact Irish immigration permission or protection status. Then compare the official routes. Different rules apply and this guide cannot decide eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","COMPARE OFFICIAL FAMILY ROUTES"));
       }
       if (state.children === "Yes, children are involved") {
         tasks.push(task("🏫","Find schools and contact them about enrolment","Use the Department of Education's Find a School map to identify primary and post-primary schools, then contact schools directly to ask about places and their published admissions policy and annual admissions notice. You can apply to more than one school, but accept only one place. If you cannot find a place or need help with enrolment, contact Tusla's Education Welfare Service (TESS). The map is a search tool, not an enrolment application.","https://www.gov.ie/en/department-of-education/services/find-a-school/","FIND A SCHOOL"));
