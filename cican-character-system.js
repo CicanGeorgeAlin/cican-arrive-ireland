@@ -30,8 +30,8 @@
   function getSavedAvatar(storage) {
     try {
       const value = storage && storage.getItem(STORAGE_KEY);
-      return value === "man" || value === "woman" ? value : "woman";
-    } catch (_) { return "woman"; }
+      return value === "man" || value === "woman" ? value : "man";
+    } catch (_) { return "man"; }
   }
   function saveAvatar(value, storage) {
     const safe = value === "man" ? "man" : "woman";
