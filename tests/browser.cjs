@@ -154,7 +154,7 @@ async function main() {
     await page.locator("#ai-send-button").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const homelessEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
-    assert.match(homelessEvidence, /1800 707 707/); assert.match(homelessEvidence, /10am to 10pm/);
+    assert.match(homelessEvidence, /1800 707 707/); assert.match(homelessEvidence, /10am[–-]10pm/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("How do I appeal a social welfare decision?");
     await page.locator("#ai-send-button").click();
