@@ -506,5 +506,5 @@ test("catalogue retrieves the correct HSE childhood vaccine schedule by birth-da
  const results=engine.search("Which vaccines does my baby get at 12 months and 13 months?",catalogue.records,{today:"2026-12-14"});
  assert.ok(results.some(x=>x.id==="health-childhood-immunisation-schedule-birthdate-cohorts"));
  const r=catalogue.records.find(x=>x.id==="health-childhood-immunisation-schedule-birthdate-cohorts");
- assert.match(r.content,/1 October 2024/); assert.match(r.content,/chickenpox\/varicella/); assert.match(r.content,/catch-up schedule/);
+ assert.match(r.content,/1 October 2024/); assert.match(r.content,/chickenpox\/varicella/); assert.match(r.content,/catch-up timing/);
 });
