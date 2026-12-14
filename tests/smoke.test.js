@@ -181,3 +181,15 @@ test("source directory links directly to current family, school and accessibilit
   assert.match(sources, /transportforireland\.ie\/accessibility/);
   assert.match(sources, /Source directory reviewed: 14 December 2026/);
 });
+
+test("main interface uses accessible readable type and larger three-character portraits", () => {
+  const css = read("styles.css");
+  const html = read("index.html");
+  assert.match(css, /\.message\{[^}]*font-size:16px/);
+  assert.match(css, /\.task small\{[^}]*font-size:14px/);
+  assert.match(css, /\.cast-grid\{grid-template-columns:repeat\(3/);
+  assert.match(css, /\.cast-card \.character-avatar\{width:88px;height:88px/);
+  assert.match(css, /\.choice-grid\{grid-template-columns:1fr/);
+  assert.match(html, /Three characters\. One big welcome/);
+  assert.doesNotMatch(html, />Four characters\. One big welcome/);
+});
