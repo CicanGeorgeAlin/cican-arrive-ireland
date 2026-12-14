@@ -59,7 +59,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v46/);
+  assert.match(sw, /cican-arrive-v47/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -230,4 +230,15 @@ test("family relationship categories receive careful route-specific caveats", ()
   assert.match(app, /serious medical or psychological dependency/);
   assert.match(app, /higher sponsor financial thresholds/);
   assert.match(app, /International Protection Act 2026/);
+});
+
+test("child arrival situations are conditional and produce proportionate reminders", () => {
+  const app = read("app.js");
+  assert.ok(app.includes('state.children === "Yes, children are involved" ? [{ key: "childSituation"'));
+  assert.ok(app.includes("The child is arriving with me"));
+  assert.ok(app.includes("The child will join me later"));
+  assert.ok(app.includes("I'm joining a child already in Ireland"));
+  assert.ok(app.includes("Prepare the child's travel and care documents"));
+  assert.ok(app.includes("Check the correct parent-and-child residence route"));
+  assert.ok(app.includes("Do not send these documents to CICAN"));
 });
