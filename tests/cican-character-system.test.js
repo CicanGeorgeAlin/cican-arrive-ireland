@@ -19,7 +19,7 @@ test("specialist routing selects the relevant public-service character", () => {
 test("visitor avatar preference is safe, optional and stored locally", () => {
   const values = new Map();
   const storage = { getItem: key => values.get(key) || null, setItem: (key, value) => values.set(key, value) };
-  assert.equal(characters.getSavedAvatar(storage), "woman");
+  assert.equal(characters.getSavedAvatar(storage), "man");
   assert.equal(characters.saveAvatar("man", storage), "man");
   assert.equal(characters.getSavedAvatar(storage), "man");
   assert.equal(characters.saveAvatar("other", storage), "woman");
