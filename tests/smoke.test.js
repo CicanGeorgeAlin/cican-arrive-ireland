@@ -215,3 +215,19 @@ test("family journey distinguishes sponsor routes without deciding eligibility",
   assert.match(app, /this guide cannot assess eligibility/);
   assert.match(app, /family-reunification-of-international-protection-holders/);
 });
+
+
+test("family relationship categories receive careful route-specific caveats", () => {
+  const app = read("app.js");
+  assert.match(app, /key: "familyRelationship"/);
+  assert.match(app, /Spouse or civil partner/);
+  assert.match(app, /De facto partner/);
+  assert.match(app, /Child under 18/);
+  assert.match(app, /Adult child who may be dependent/);
+  assert.match(app, /Dependent parent/);
+  assert.match(app, /Another family member/);
+  assert.match(app, /generally not eligible unless exceptional circumstances arise/);
+  assert.match(app, /serious medical or psychological dependency/);
+  assert.match(app, /higher sponsor financial thresholds/);
+  assert.match(app, /International Protection Act 2026/);
+});
