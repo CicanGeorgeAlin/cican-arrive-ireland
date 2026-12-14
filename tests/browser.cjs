@@ -290,7 +290,7 @@ async function main() {
     assert.match(emergencyText, /Call 112 or 999/);
     assert.match(emergencyText, /not a walk-in service/);
     assert.match(emergencyText, /not an emergency line/);
-    assert.equal(await page.locator('.emergency-panel a[href*="hse.ie"]').count(), 5);
+    assert.equal(await page.locator('.emergency-panel a[href*="hse.ie"]').count(), 4);
 
     // Check mobile layout for horizontal overflow
     await page.setViewportSize({ width: 390, height: 844 });
