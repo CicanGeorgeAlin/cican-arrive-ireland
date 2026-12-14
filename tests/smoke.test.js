@@ -32,8 +32,9 @@ test("the three arrival pathways are present", () => {
   assert.match(app, /Common Travel Area rights/);
   assert.match(app, /family members need a separate residence route/);
   assert.match(app, /Check that you have permission to work before starting a job/);
-  assert.match(app, /Address evidence must show your name and address and be no more than 3 months old/);
-  assert.match(app, /household bill plus a note from the bill holder/);
+  assert.match(app, /Banks set their own account-opening checks/);
+  assert.match(app, /valid photo ID and recent proof of address/);
+  assert.ok(app.includes("ccpc.ie/manage-your-money/day-to-day-finances/current-accounts-and-bank-cards/opening-a-bank-account/"));
   assert.ok(app.includes("enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits"));
 });
 
