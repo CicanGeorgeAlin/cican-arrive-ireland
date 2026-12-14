@@ -282,6 +282,16 @@ async function main() {
     assert.doesNotMatch(spanishConversation, /A job is exciting — but I had questions/);
     await page.selectOption("#ui-language", "en");
 
+    // Emergency signposting is visible before a visitor starts the questionnaire.
+    await page.goto(base, { waitUntil: "domcontentloaded" });
+    const emergency = page.locator("#emergency-title");
+    await emergency.waitFor({ state: "visible" });
+    const emergencyText = await page.locator(".emergency-panel").innerText();
+    assert.match(emergencyText, /Call 112 or 999/);
+    assert.match(emergencyText, /not a walk-in service/);
+    assert.match(emergencyText, /not an emergency line/);
+    assert.equal(await page.locator('.emergency-panel a[href*="hse.ie"]').count(), 5);
+
     // Check mobile layout for horizontal overflow
     await page.setViewportSize({ width: 390, height: 844 });
     const dimensions = await page.evaluate(() => {
