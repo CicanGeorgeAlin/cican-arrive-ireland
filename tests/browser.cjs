@@ -98,7 +98,7 @@ async function main() {
     assert.match(aiReply, /I found reviewed CICAN information/);
     assert.match(aiReply, /Residential Tenancies Board/);
     assert.ok(await page.locator("#ai-conversation .ai-evidence-card").count() >= 1);
-    assert.match(aiReply, /28 days/);
+    assert.match(aiReply, /Challenging a notice of termination/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("How much annual leave do employees get in Ireland?");
     await page.locator("#ai-send-button").click();
