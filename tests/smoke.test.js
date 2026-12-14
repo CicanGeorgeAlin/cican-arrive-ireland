@@ -182,6 +182,8 @@ test("source directory links directly to current family, school and accessibilit
   assert.match(sources, /operational-guidelines-child-benefit/);
   assert.match(sources, /tusla\.ie\/tess\/information-for-parents-and-guardians-tess/);
   assert.match(sources, /transportforireland\.ie\/accessibility/);
+  assert.match(sources, /frequently-asked-questions-for-students/);
+  assert.match(sources, /immigration-permission-stamps/);
   assert.match(sources, /Source directory reviewed: 14 December 2026/);
 });
 
