@@ -508,3 +508,18 @@ test("catalogue retrieves the correct HSE childhood vaccine schedule by birth-da
  const r=catalogue.records.find(x=>x.id==="health-childhood-immunisation-schedule-birthdate-cohorts");
  assert.match(r.content,/1 October 2024/); assert.match(r.content,/chickenpox\/varicella/); assert.match(r.content,/catch-up timing/);
 });
+
+test("catalogue retrieves HSE school vaccination programme and school-age vaccine groups", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Which vaccines are offered in junior infants and first year of secondary school?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-school-vaccination-programme-primary-secondary"));
+ const r=catalogue.records.find(x=>x.id==="health-school-vaccination-programme-primary-secondary");
+ assert.match(r.content,/HPV/); assert.match(r.content,/MenACWY/); assert.match(r.content,/home educated/);
+});
+test("catalogue retrieves free HSE child health and development checks up to age five", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("What free health and development checks does my child get before age five?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-child-health-development-checks-birth-to-five"));
+ const r=catalogue.records.find(x=>x.id==="health-child-health-development-checks-birth-to-five");
+ assert.match(r.content,/birth to age five/); assert.match(r.content,/21 to 24 months/); assert.match(r.content,/signed consent form/);
+});

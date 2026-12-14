@@ -2374,6 +2374,91 @@
         "The HSE states that two schedules apply based on the 1 October 2024 birth-date cutoff.",
         "The record deliberately avoids giving catch-up or individual medical advice; families should check the child's record with a GP, PHN or immunisation team."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "health-school-vaccination-programme-primary-secondary",
+      "domain": "healthcare-hse",
+      "topics": [
+        "school vaccines",
+        "school vaccination programme",
+        "junior infants vaccines",
+        "4 in 1 vaccine",
+        "MMR booster",
+        "HPV vaccine",
+        "Tdap",
+        "MenACWY",
+        "first year secondary school",
+        "home educated vaccine",
+        "independent school vaccination"
+      ],
+      "title": "HSE School Vaccination Programme: primary and secondary school",
+      "plainLanguageSummary": "The HSE offers vaccines in junior infants and first year of secondary school. The school programme also covers children of the same age who attend special schools or are home educated; check consent and local arrangements with the school vaccination team.",
+      "content": "The HSE School Vaccination Programme offers vaccines to children in junior infants in primary school and first year of secondary school. In junior infants, the HSE lists the 4-in-1 booster (diphtheria, tetanus, pertussis/whooping cough and polio) and a second MMR dose (measles, mumps and rubella). In first year of secondary school, the HSE lists HPV, Tdap (tetanus, diphtheria and pertussis) and MenACWY (meningococcal A, C, W and Y). The HSE says vaccinations are offered in public and independent schools, and to students in the same age group who attend special schools or are home educated. The HSE vaccination team provides information and consent arrangements for the programme. If a child is absent, misses a school visit, has an incomplete overseas record, or has a medical question, contact the local school vaccination team, GP or public health nurse to ask about the appropriate next step; this summary does not determine catch-up doses or individual suitability.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether an individual child needs a catch-up dose or can receive a vaccine on a particular date.",
+        "It does not replace the consent information, medical screening or instructions issued by the HSE school vaccination team.",
+        "It does not describe every local delivery arrangement or resolve incomplete overseas vaccination records."
+      ],
+      "source": {
+        "title": "School Vaccination Programme",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/screening-and-vaccinations/school-vaccination-programme/",
+        "pinpoint": "Junior infants and first-year secondary school vaccine offers; eligible school settings"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE School Vaccination Programme page on 2026-12-14.",
+        "The page states that the programme is available in public and independent schools and to same-age students in special schools or home education.",
+        "Individual catch-up and clinical suitability are referred to the school vaccination team, GP or PHN."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "health-child-health-development-checks-birth-to-five",
+      "domain": "healthcare-hse",
+      "topics": [
+        "child development checks",
+        "baby health checks",
+        "public health nurse checks",
+        "PHN developmental assessment",
+        "under 5 health checks",
+        "2 week baby check",
+        "6 week baby check",
+        "9 to 11 month check",
+        "21 to 24 month check",
+        "3 to 5 year check"
+      ],
+      "title": "HSE child health and development checks from birth to age five",
+      "plainLanguageSummary": "The HSE provides free health and development checks from birth to age five, with different checks at different ages. Keep contact details current with the local health centre so reminders can reach the family.",
+      "content": "The HSE says every child receives free health and development checks from birth to age five. Checks may be carried out by a public health nurse (PHN), GP practice nurse or GP, usually at home or in a local health centre. The HSE describes routine stages including checks up to 6 months, 6 to 12 months, 1 to 2 years and 3 to 5 years. Examples on the HSE pages include a GP baby check at 2 weeks, a PHN developmental check around 9 to 11 months, a PHN developmental check at 21 to 24 months, and a check around 46 to 48 months. At the 3-to-5-year stage, the HSE describes checks of growth, eyesight, movement, fine motor skills, speech and social development. A school health check in junior infants includes hearing and eyesight checks and requires a signed consent form. The exact appointment pathway and timing may vary with the child's age, circumstances and local service. Contact the local health centre or PHN if a reminder has not arrived, contact details have changed, or a child has missed a check. If a parent has a specific concern about development, discuss it with the PHN or GP rather than waiting for the next routine appointment.",
+      "whatThisDoesNotEstablish": [
+        "It does not diagnose a developmental condition or interpret an individual child's milestones.",
+        "It does not guarantee that every check will occur at exactly the same age or through the same provider in every area.",
+        "It does not replace contacting a GP or PHN when a parent is concerned about a child's health or development."
+      ],
+      "source": {
+        "title": "Your child’s health and development checks",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/babies-children/checks-milestones/health-checks/health-development-checks/",
+        "pinpoint": "Free checks from birth to age five; routine stages; keep address current"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE health and development checks overview and linked age-stage pages on 2026-12-14.",
+        "The overview states that checks are free and delivered by HSE healthcare professionals.",
+        "Age examples are summarised from the HSE's individual age-stage pages; local appointment arrangements may vary."
+      ]
     }
   ]
 }
