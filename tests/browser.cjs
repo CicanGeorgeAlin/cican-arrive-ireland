@@ -117,6 +117,12 @@ async function main() {
     const faultyGoodsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(faultyGoodsEvidence, /Competition and Consumer Protection Commission/);
     assert.match(faultyGoodsEvidence, /30 days/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("[data-ai-query*=personal-data]").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const accessEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(accessEvidence, /Data Protection Commission/);
+    assert.match(accessEvidence, /one month/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);

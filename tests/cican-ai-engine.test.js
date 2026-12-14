@@ -122,3 +122,16 @@ test("catalogue retrieves CCPC faulty-goods remedies without promising an automa
   assert.match(record.content, /first 12 months/);
   assert.match(record.whatThisDoesNotEstablish.join(" "), /six-year guarantee/);
 });
+
+
+test("catalogue retrieves DPC subject-access guidance with the qualified response deadline", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How can I request a copy of my personal data from an organisation?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "data-protection-subject-access-request"));
+  const record = catalogue.records.find(item => item.id === "data-protection-subject-access-request");
+  assert.match(record.content, /within one month/);
+  assert.match(record.content, /two further months/);
+  assert.match(record.content, /rights and freedoms/);
+});

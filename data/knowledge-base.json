@@ -459,6 +459,52 @@
         "The six-year period is not a blanket guarantee; the CCPC qualifies it by the durability reasonably expected of the product.",
         "The 30-day right requires the consumer to tell the business within the 30-day period."
       ]
+    },
+    {
+      "id": "data-protection-subject-access-request",
+      "domain": "data-protection-complaints",
+      "topics": [
+        "data protection",
+        "GDPR",
+        "subject access request",
+        "SAR",
+        "access request",
+        "right of access",
+        "personal data",
+        "copy of personal data",
+        "data controller",
+        "Data Protection Commission"
+      ],
+      "title": "Requesting a copy of your personal data",
+      "plainLanguageSummary": "Under GDPR Article 15, you can ask an organisation acting as a data controller whether it uses your personal data and request a copy, along with information about how it is used. The DPC recommends making the request in writing where practical.",
+      "content": "The Data Protection Commission explains that Article 15 of the GDPR gives an individual the right to ask a data controller to confirm whether it is processing personal data about them and, where it is, to obtain a copy of that data and specified information about the processing. This includes purposes, categories of data, recipients, retention period or criteria, information about other data rights, the right to complain to the Data Protection Commission, available information about the source of data not collected from the individual, and certain information about automated decision-making. The GDPR does not prescribe one mandatory method for making a valid request; it may be made verbally or in writing. The DPC recommends a written request where practical and suggests being as specific as possible. A controller may ask for evidence of identity where needed to prevent disclosure to the wrong person. In most cases the request is free; limited exceptions apply to manifestly unfounded or excessive requests and additional copies. The DPC says controllers must respond without undue delay and within one month; where complexity or the number of requests makes an extension necessary, the period may be extended by up to two further months, but the controller must notify the individual within the initial month and explain why. The right is subject to limits, including protection of other people's rights and freedoms.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean you are automatically entitled to every original document or to personal data about other people.",
+        "It does not remove all legal exemptions or restrictions that may apply under the GDPR or Irish law.",
+        "It does not determine whether an organisation has complied with the law in a particular case.",
+        "It does not guarantee disclosure of confidential opinions, privileged legal material or information restricted to protect others' rights."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "The Right of Access",
+        "publisher": "Data Protection Commission",
+        "sourceType": "regulator",
+        "url": "https://www.dataprotection.ie/en/individuals/know-your-rights/right-access-information",
+        "pinpoint": "Article 15 right; making a request; fees and limits"
+      },
+      "legalReferences": [
+        "General Data Protection Regulation (EU) 2016/679, Articles 12 and 15",
+        "Data Protection Act 2018"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the DPC's live Right of Access page and its current response-time guidance on 2026-12-14.",
+        "The DPC recommends written requests where practical but confirms that GDPR does not prescribe one mandatory method.",
+        "The one-month response period can be extended by up to two further months in qualifying cases, with notice and reasons given within the initial month."
+      ]
     }
   ]
 }
