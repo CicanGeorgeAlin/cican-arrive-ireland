@@ -523,3 +523,18 @@ test("catalogue retrieves free HSE child health and development checks up to age
  const r=catalogue.records.find(x=>x.id==="health-child-health-development-checks-birth-to-five");
  assert.match(r.content,/birth to age five/); assert.match(r.content,/21 to 24 months/); assert.match(r.content,/signed consent form/);
 });
+
+test("catalogue retrieves HSE child dental services and emergency pathway under 16", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("How can my child get free dental care or emergency treatment?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-child-dental-services-under-sixteen"));
+ const r=catalogue.records.find(x=>x.id==="health-child-dental-services-under-sixteen");
+ assert.match(r.content,/2nd, 4th and 6th classes/); assert.match(r.content,/children under 16/); assert.match(r.content,/local HSE dental clinic/);
+});
+test("catalogue retrieves PRSI Treatment Benefit dental supports and eligibility caveats", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Can PRSI help pay for my dental examination and cleaning?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="consumer-adult-dental-treatment-benefit-prsi"));
+ const r=catalogue.records.find(x=>x.id==="consumer-adult-dental-treatment-benefit-prsi");
+ assert.match(r.content,/€50 towards a scale and polish/); assert.match(r.content,/depends on age and circumstances/); assert.match(r.content,/before treatment/);
+});

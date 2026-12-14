@@ -2459,6 +2459,88 @@
         "The overview states that checks are free and delivered by HSE healthcare professionals.",
         "Age examples are summarised from the HSE's individual age-stage pages; local appointment arrangements may vary."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "health-child-dental-services-under-sixteen",
+      "domain": "healthcare-hse",
+      "topics": [
+        "child dentist",
+        "children dental care",
+        "free dental check-up",
+        "HSE dental clinic",
+        "school dental programme",
+        "baby teeth",
+        "toothache child",
+        "emergency dental child",
+        "orthodontics"
+      ],
+      "title": "HSE dental services for children under 16",
+      "plainLanguageSummary": "The HSE provides some free dental services to children under 16 through local HSE dental clinics. Routine free check-ups are offered to children in specified primary-school classes and children with special needs; emergency care is also available for children under 16.",
+      "content": "The HSE says some dental services are free for children up to age 16 and are provided through local HSE dental clinics. Routine free dental check-ups are offered to children in 2nd, 4th and 6th classes in primary school and to children with special needs. A follow-up appointment may be offered for preventative care or treatment. The HSE says emergency dental care is available to children under 16 for problems such as pain, infection or swelling, or injury to the mouth or teeth; parents should call their local HSE dental clinic for emergency treatment. The HSE also advises that a baby's first dental check should take place when the first teeth appear or by the first birthday. Routine school screening does not mean every child receives an appointment at the same time: contact the local HSE dental clinic or Local Health Office about local arrangements. Private dental care may be an option, but fees and availability should be confirmed directly with the provider.",
+      "whatThisDoesNotEstablish": [
+        "It does not confirm the appointment date, waiting time or service availability in a particular HSE area.",
+        "It does not establish that all routine dental treatment or orthodontic treatment is free for every child.",
+        "It does not assess a child's symptoms; urgent concerns should be discussed directly with a dentist or appropriate health service."
+      ],
+      "source": {
+        "title": "Visiting the dentist with your baby or child",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/babies-children/parenting-advice/caring-for-a-child/dental-treatment-for-your-baby-and-child/",
+        "pinpoint": "First dentist appointment; free services under 16; routine school classes and emergency care"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE child dental guidance on 2026-12-14.",
+        "The record distinguishes routine school-class check-ups from emergency dental care for children under 16.",
+        "Local clinic arrangements and appointment availability must be confirmed with the HSE."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "consumer-adult-dental-treatment-benefit-prsi",
+      "domain": "social-protection",
+      "topics": [
+        "adult dental treatment",
+        "PRSI dental benefit",
+        "Treatment Benefit Scheme",
+        "free dental examination",
+        "scale and polish",
+        "periodontal treatment",
+        "dentist PRSI contributions",
+        "dependent spouse dental benefit"
+      ],
+      "title": "Treatment Benefit: dental support through PRSI",
+      "plainLanguageSummary": "The Department of Social Protection's Treatment Benefit scheme may help eligible insured workers, self-employed people, retired people and qualifying dependent partners with dental costs. Eligibility depends on PRSI contribution conditions and should be checked before treatment.",
+      "content": "The Department of Social Protection says the Treatment Benefit scheme provides dental, optical, aural and certain hair-replacement supports to insured workers, self-employed people, retired people and qualifying dependent spouses, civil partners or cohabitants who meet the PRSI contribution conditions. For dental care, the December 2026 Department guide says the scheme pays the full cost of one oral examination each year. It also provides €50 towards a scale and polish, with any balance capped at €15, or €42 towards periodontal treatment where clinically necessary; there is no cap on the balance for periodontal treatment. These services must be obtained from a private dentist on the Department's approved panel. The number and type of PRSI contributions required depend on age and circumstances. The Department says eligibility can be checked with the treatment provider or through MyWelfare, and advises checking before treatment. A qualifying dependent spouse, civil partner or cohabitant may sometimes use the insured person's record if the dependency conditions are met. The guide also says a person who previously worked in an EU country or the UK may have another route using that social insurance record, but at least one Irish PRSI contribution in a specified class since returning to Ireland is required. This is a separate scheme from the HSE Medical Card dental service.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular person meets the PRSI contribution or dependent-person conditions.",
+        "It does not guarantee that a dentist participates in the scheme or that a treatment is fully covered.",
+        "It does not replace checking current scheme rules, contribution records and charges with the Department and dentist before treatment."
+      ],
+      "source": {
+        "title": "Your Guide to our Schemes and Services: Illness, Disability and Caring (December 2026)",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://assets.gov.ie/static/documents/09fe3ad4/YG_-_Illness_Disability_and_Caring_-_English_-_Dec_2026.pdf",
+        "pinpoint": "Treatment Benefit scheme; eligibility and PRSI conditions; Dental Benefit, printed pages 27–31"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the Department of Social Protection's December 2026 guide on 2026-12-14.",
+        "The dental amounts are dated to the December 2026 guide and should be rechecked before future publication.",
+        "The guide states that PRSI requirements vary by age and may include qualifying EU/UK insurance history in limited circumstances.",
+        "The scheme is not the same as the HSE Medical Card Dental Treatment Services Scheme."
+      ]
     }
   ]
 }
