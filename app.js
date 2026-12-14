@@ -13,7 +13,14 @@
   const soundToggle = $("sound-toggle");
   const SAVED_PLAN_KEY = "cican-arrive-plan-v1";
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, familyRelationship: null, children: null, childSituation: null, childUnder8: null, step: 0 };
+  function savedVisitorCharacter() {
+    try { return localStorage.getItem("cican-arrival-visitor-avatar-v1") === "man" ? "tourist-green" : "tourist-yellow"; }
+    catch (_) { return "tourist-yellow"; }
+  }
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, familyRelationship: null, children: null, childSituation: null, childUnder8: null, tourist: savedVisitorCharacter(), step: 0 };
+  window.addEventListener("cican:visitor-avatar-change", event => {
+    state.tourist = event.detail && event.detail.avatar === "man" ? "tourist-green" : "tourist-yellow";
+  });
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -37,6 +44,7 @@
     p.textContent = t(text);
     bubble.appendChild(p);
     const avatar = document.createElement("div");
+    if (character === "tourist-green" || character === "tourist-yellow") character = state.tourist || character;
     avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
     avatar.setAttribute("role", "img");
     avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVAL DUBLIN character");
@@ -119,7 +127,7 @@
 
   function startPathway(path) {
     state.pathway = path;
-    state.tourist = "tourist-green";
+    state.tourist = savedVisitorCharacter();
     $("entry-choices").remove();
     addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : path === "cta" ? "Irish or UK citizen 🇮🇪" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
