@@ -568,6 +568,38 @@ async function main() {
     const narrow = await page.evaluate(() => ({ width: document.documentElement.clientWidth, scrollWidth: document.documentElement.scrollWidth }));
     assert.ok(narrow.scrollWidth <= narrow.width + 1, "320px layout should not overflow horizontally: " + JSON.stringify(narrow));
 
+    // Ask CICAN AI must remain usable at narrow mobile width and Pixel 6 CSS width.
+    await page.locator("#ask-ai-mode-button").click();
+    assert.equal(await page.locator("#ask-ai-panel").isVisible(), true);
+    const narrowAi = await page.evaluate(() => {
+      const input = document.querySelector("#ai-chat-input");
+      const send = document.querySelector("#ai-send-button");
+      return {
+        width: document.documentElement.clientWidth,
+        scrollWidth: document.documentElement.scrollWidth,
+        inputWidth: Math.round(input.getBoundingClientRect().width),
+        sendWidth: Math.round(send.getBoundingClientRect().width),
+        sendVisible: !!(send.offsetWidth && send.offsetHeight)
+      };
+    });
+    assert.ok(narrowAi.scrollWidth <= narrowAi.width + 1,
+      "Ask CICAN AI must not overflow at 320px: " + JSON.stringify(narrowAi));
+    assert.ok(narrowAi.inputWidth >= 100, "Ask CICAN AI input must remain practical at 320px: " + JSON.stringify(narrowAi));
+    assert.ok(narrowAi.sendVisible && narrowAi.sendWidth >= 44,
+      "Ask CICAN AI send button must remain accessible at 320px: " + JSON.stringify(narrowAi));
+
+    await page.setViewportSize({ width: 412, height: 915 });
+    const pixelAi = await page.evaluate(() => ({
+      width: document.documentElement.clientWidth,
+      scrollWidth: document.documentElement.scrollWidth,
+      panelWidth: Math.round(document.querySelector("#ask-ai-panel").getBoundingClientRect().width),
+      inputVisible: !!(document.querySelector("#ai-chat-input").offsetWidth)
+    }));
+    assert.ok(pixelAi.scrollWidth <= pixelAi.width + 1,
+      "Ask CICAN AI must not overflow at Pixel 6 width: " + JSON.stringify(pixelAi));
+    assert.ok(pixelAi.panelWidth > 0 && pixelAi.inputVisible,
+      "Ask CICAN AI panel and input must be visible at Pixel 6 width: " + JSON.stringify(pixelAi));
+
     // Legal pages load and are available from the offline cache
     await page.goto(base + "privacy.html", { waitUntil: "domcontentloaded" });
     assert.match(await page.locator("h1").innerText(), /Privacy notice/);
