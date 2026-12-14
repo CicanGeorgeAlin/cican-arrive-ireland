@@ -8,9 +8,9 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
 test("all required application assets exist", () => {
   for (const file of [
-    "index.html", "styles.css", "app.js", "i18n.js",
+    "index.html", "styles.css", "app.js", "i18n.js", "cican-ai-chat.js", "cican-ai-chat.css", "cican-ai-engine.js",
     "manifest.webmanifest", "icon.svg", "sw.js",
-    "assets/cican.jpg", "assets/characters-hd.png", "assets/characters/arrival-man.svg", "assets/characters/arrival-woman.svg", "assets/characters/garda-guide.svg", "assets/characters/council-guide.svg", "assets/characters/work-money-guide.svg", "assets/characters/health-family-guide.svg", "assets/characters/rights-justice-guide.svg", "privacy.html", "sources.html"
+    "assets/cican.jpg", "assets/characters-hd.png", "assets/characters/arrival-man.svg", "assets/characters/arrival-woman.svg", "assets/characters/garda-guide.svg", "assets/characters/council-guide.svg", "assets/characters/work-money-guide.svg", "assets/characters/health-family-guide.svg", "assets/characters/rights-justice-guide.svg", "data/knowledge-base.json", "privacy.html", "sources.html"
   ]) {
     assert.ok(fs.existsSync(path.join(root, file)), file + " should exist");
   }
@@ -59,7 +59,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v51/);
+  assert.match(sw, /cican-arrive-v53/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -76,6 +76,21 @@ test("application external destinations use HTTPS", () => {
   assert.ok(urls.every((url) => url.startsWith("https://")), "all external links should use HTTPS");
 });
 
+
+test("Ask CICAN AI shares the existing chat shell and uses evidence-only routing", () => {
+  const html = read("index.html");
+  const chat = read("cican-ai-chat.js");
+  const engine = read("cican-ai-engine.js");
+  assert.match(html, /id="arrival-mode-button"/);
+  assert.match(html, /id="ask-ai-mode-button"/);
+  assert.match(html, /id="arrival-mode-panel"/);
+  assert.match(html, /id="ask-ai-panel"/);
+  assert.match(chat, /getSpecialistForTopic/);
+  assert.match(chat, /reviewed evidence library/);
+  assert.match(chat, /buildEvidenceReply/);
+  assert.match(engine, /record.status !== "reviewed"/);
+  assert.match(engine, /record.reviewDue < today/);
+});
 
 test("privacy and sources pages are linked from the main site", () => {
   const html = read("index.html");
@@ -291,7 +306,7 @@ test("always-visible emergency panel distinguishes emergency, urgent GP, injury 
   assert.match(sources, /when-to-call-112-or-999/);
   assert.match(sources, /when-to-go-to-a-gp-out-of-hours/);
   assert.match(sources, /preparing-for-an-emergency/);
-  assert.match(sw, /cican-arrive-v51/);
+  assert.match(sw, /cican-arrive-v53/);
 });
 
 
