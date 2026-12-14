@@ -1,5 +1,293 @@
 {
   "schemaVersion": 1,
-  "description": "Only records with status reviewed and an in-date reviewDue may be used by CICAN AI. Empty until each entry has been checked against its source.",
-  "records": []
+  "description": "Initial source-checked CICAN AI knowledge records. Each entry is limited to the cited official page and carries an explicit review date. Editorial source review is AI-assisted and is not legal-professional approval.",
+  "records": [
+    {
+      "id": "employment-annual-leave-basics",
+      "domain": "employment-work",
+      "topics": [
+        "annual leave",
+        "paid holidays",
+        "holiday entitlement",
+        "part time",
+        "temporary worker",
+        "casual worker",
+        "holiday pay",
+        "leave year"
+      ],
+      "title": "Annual leave: basic statutory entitlement",
+      "plainLanguageSummary": "Employees in Ireland begin accruing annual leave when they start work. Most employees are entitled to up to four of their normal working weeks of paid annual leave in a leave year, with the amount calculated under statutory methods based on hours worked.",
+      "content": "The Workplace Relations Commission says full-time, part-time, temporary and casual employees earn annual leave from the start of employment. Most employees are entitled to four weeks of paid annual leave per leave year. The WRC describes three calculation methods: four working weeks where at least 1,365 hours are worked in the leave year (subject to the stated change-of-employment qualification); one-third of a working week for each calendar month in which at least 117 hours are worked; or 8% of hours worked, capped at four normal working weeks. Where more than one method applies, the method giving the greater entitlement is used, subject to the statutory maximum. The employer determines the timing of annual leave, taking account of work and personal requirements and consulting the employee or union in advance. The WRC says annual leave pay must be given in advance and calculated at the employee's normal weekly rate.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate an individual's leave balance without their working pattern, hours, leave year and employment history.",
+        "It does not cover every special leave type or sector-specific arrangement.",
+        "It is not a decision on whether a particular employer has breached employment law."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Annual Leave",
+        "publisher": "Workplace Relations Commission",
+        "sourceType": "official_guidance",
+        "url": "https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/",
+        "pinpoint": "Annual Leave; calculation methods and timing of leave"
+      },
+      "legalReferences": [
+        "Organisation of Working Time Act 1997"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live WRC official guidance page on 2026-12-14.",
+        "This is a narrow summary of the WRC page, not independent legal advice."
+      ]
+    },
+    {
+      "id": "employment-public-holiday-entitlement",
+      "domain": "employment-work",
+      "topics": [
+        "public holiday",
+        "public holidays",
+        "bank holiday",
+        "part time",
+        "40 hours",
+        "holiday pay",
+        "public holiday benefit"
+      ],
+      "title": "Public holidays: employee benefit and eligibility overview",
+      "plainLanguageSummary": "Ireland has ten public holidays each year. Eligible employees receive a public-holiday benefit, but the form of that benefit and eligibility for part-time workers depend on the rules and work pattern.",
+      "content": "The Workplace Relations Commission lists ten public holidays each year. For a public holiday, the employer determines which statutory benefit is provided: a paid day off on the holiday, a paid day off within a month, an additional day of annual leave, or an additional day's pay. Full-time workers have immediate entitlement to public-holiday benefit. Part-time workers qualify where they have worked a total of 40 hours in the five weeks before the public holiday. The benefit for someone who works on the public holiday can depend on their work pattern. If a business is closed and the employee would normally have been due to work, the WRC says they receive their normal day's pay. Good Friday is not a public holiday under the WRC guidance.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate the amount due to a particular employee.",
+        "It does not determine entitlement without the employee's work pattern and hours in the relevant period.",
+        "It does not mean the next working day must be given off when a public holiday falls on a weekend."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Public Holidays",
+        "publisher": "Workplace Relations Commission",
+        "sourceType": "official_guidance",
+        "url": "https://www.workplacerelations.ie/en/what_you_should_know/public-holidays/",
+        "pinpoint": "Public Holidays; benefit options and part-time eligibility"
+      },
+      "legalReferences": [
+        "Organisation of Working Time Act 1997"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live WRC official guidance page on 2026-12-14.",
+        "The page also publishes calendar dates; this record intentionally avoids hard-coding future dates."
+      ]
+    },
+    {
+      "id": "employment-working-hours-breaks",
+      "domain": "employment-work",
+      "topics": [
+        "working hours",
+        "48 hour week",
+        "rest period",
+        "breaks",
+        "meal break",
+        "15 minute break",
+        "30 minute break",
+        "daily rest",
+        "weekly rest"
+      ],
+      "title": "Working hours, rest periods and breaks",
+      "plainLanguageSummary": "The WRC describes a general average maximum working week of 48 hours, daily and weekly rest periods, and minimum break entitlements after specified working periods. Exceptions and averaging rules can apply.",
+      "content": "The Workplace Relations Commission states that the general maximum working week is an average of 48 hours, normally calculated over four months. Different averaging periods of six or twelve months can apply in specified circumstances. The WRC lists a daily rest period of 11 consecutive hours in each 24-hour period and a weekly rest period of 24 consecutive hours per seven days, following a daily rest period. It also lists a 15-minute break after more than four and a half hours worked and a 30-minute break after more than six hours worked; the 30-minute break may include the first break. Payment for breaks is not a statutory entitlement under the WRC summary. Special rules apply to night work and some work patterns.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether an individual's roster complies with every exception or sector-specific rule.",
+        "It does not say that all breaks must be paid.",
+        "It does not cover all special rules for night workers, young workers or particular sectors."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Working Hours & Breaks",
+        "publisher": "Workplace Relations Commission",
+        "sourceType": "official_guidance",
+        "url": "https://www.workplacerelations.ie/what_you_should_know/hours-and-wages/working_hours/",
+        "pinpoint": "Working Hours & Breaks; averaging periods and rest/break entitlements"
+      },
+      "legalReferences": [
+        "Organisation of Working Time Act 1997"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live WRC official guidance page on 2026-12-14.",
+        "The 48-hour limit is an average, not an absolute cap on every individual week."
+      ]
+    },
+    {
+      "id": "housing-security-deposit-limit",
+      "domain": "housing-tenancy",
+      "topics": [
+        "rental deposit",
+        "security deposit",
+        "deposit limit",
+        "landlord",
+        "tenant",
+        "renting",
+        "deposit receipt",
+        "deposit return"
+      ],
+      "title": "Rental security deposits: amount, receipt and return",
+      "plainLanguageSummary": "The RTB says a landlord cannot ask for a security deposit greater than one month's rent. The amount should be recorded and both sides should receive a signed, dated receipt. Deductions at the end of a tenancy require a legal reason.",
+      "content": "The Residential Tenancies Board explains that a security deposit is paid before a tenancy begins and can provide protection for rent arrears, unpaid bills or damage beyond normal wear and tear. The RTB says a landlord cannot ask for a deposit greater than one month's rent. The agreed amount should be documented and both tenant and landlord should receive a signed and dated receipt. The RTB says the deposit should be returned as soon as possible when the tenancy ends unless the landlord has a legal reason to retain some or all of it. Examples listed include rent arrears, unpaid bills for which the tenant is responsible, damage beyond normal wear and tear, and certain notice or fixed-term tenancy issues. The RTB page is a plain-language summary and points readers to the Residential Tenancies Act 2004, as amended, for definitive law.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular deduction is lawful without the tenancy facts and evidence.",
+        "It does not explain every separate restriction on advance rent or payments to secure a tenancy.",
+        "It does not decide a deposit dispute."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Security deposits",
+        "publisher": "Residential Tenancies Board",
+        "sourceType": "official_guidance",
+        "url": "https://rtb.ie/renting/rights-responsibilities/security-deposits/",
+        "pinpoint": "Security deposits; deposit limit, receipt and reasons for deductions"
+      },
+      "legalReferences": [
+        "Residential Tenancies Act 2004, as amended"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live RTB official guidance page on 2026-12-14.",
+        "The RTB page itself states it is a simplified summary and directs readers to the Act, as amended.",
+        "Rental-law changes took effect on 1 March 2026; this record is limited to the deposit points stated on the current RTB page."
+      ]
+    },
+    {
+      "id": "immigration-eu-eea-swiss-general-entry",
+      "domain": "citizenship-cta-eu",
+      "topics": [
+        "EU citizen",
+        "EEA citizen",
+        "Swiss citizen",
+        "EU free movement",
+        "visa",
+        "permission to stay",
+        "European Union",
+        "Romania",
+        "move to Ireland"
+      ],
+      "title": "EU, EEA and Swiss citizens: general entry and stay position",
+      "plainLanguageSummary": "Immigration Service Delivery says that, in general, citizens of EU and EEA countries and Switzerland do not need a visa or other special permission to come to or stay in Ireland. Individual circumstances and the precise nationality or territory can matter.",
+      "content": "Immigration Service Delivery explains that EU and EEA countries participate in the single market and that Switzerland has an agreement extending the single market to it, although Switzerland is not part of the EEA. Its guidance says that, in general, citizens of countries in the single market do not need a visa or other special permission to come to or stay in Ireland. The EEA includes EU Member States plus Iceland, Liechtenstein and Norway. The page warns that citizens of some overseas territories, possessions and other regions governed by EU countries may not qualify for free movement within the single market. It also says some European states outside the single market may require permission to come to, enter or stay in Ireland.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide a person's right to reside in Ireland in every individual situation or after a particular period.",
+        "It does not cover family members who are not EU/EEA/Swiss citizens or every derived residence route.",
+        "It does not replace checking the exact nationality, territory, family relationship or relevant EU free-movement rules."
+      ],
+      "jurisdiction": "eu-law-as-applied-in-ireland",
+      "source": {
+        "title": "EU/EEA country or Switzerland",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/eu-eea-country-or-switzerland/",
+        "pinpoint": "Countries in EU, EEA & single market"
+      },
+      "legalReferences": [
+        "European Union free movement law as applicable in Ireland"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live Immigration Service Delivery page on 2026-12-14.",
+        "The source uses the qualifier 'in general'; the record preserves that qualification and does not infer a person's individual residence rights."
+      ]
+    },
+    {
+      "id": "health-medical-card-application-process",
+      "domain": "healthcare-hse",
+      "topics": [
+        "medical card",
+        "apply medical card",
+        "HSE",
+        "healthcare",
+        "PPS number",
+        "income",
+        "expenses",
+        "GP visit card application"
+      ],
+      "title": "Applying for a medical card: official application routes",
+      "plainLanguageSummary": "The HSE says the quickest way to apply for a medical card or GP visit card is online. Applicants need information including PPS numbers, dates of birth, income and expenses for the people included.",
+      "content": "The HSE says the quickest way to apply for a medical card or GP visit card is through its online application route. For people included in an application, the HSE lists PPS numbers, dates of birth, and income and expense details as information needed. The HSE also describes a paper application route: applicants can download the application form, complete it and send it with copies of supporting documents. The HSE page says it aims to process applications within 15 working days, while incomplete applications take longer. The HSE lists a phone number for questions about the form and provides HSE Live contact details. Do not enter PPS numbers, dates of birth or financial details into the CICAN chat; use the HSE's official application channel.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether an applicant qualifies for a medical card.",
+        "It does not guarantee that an application will be processed within 15 working days.",
+        "It does not replace the HSE's current eligibility rules, assessment guidelines or decision."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Apply for a medical card",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_service",
+        "url": "https://www.hse.ie/services/schemes-allowances/medical-cards/applying/apply/",
+        "pinpoint": "Apply for a medical card; online and paper application routes"
+      },
+      "legalReferences": [],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live HSE official application page on 2026-12-14.",
+        "Do not collect sensitive application details in CICAN; direct visitors to HSE's secure service."
+      ]
+    },
+    {
+      "id": "health-gp-visit-card-general-eligibility",
+      "domain": "healthcare-hse",
+      "topics": [
+        "GP visit card",
+        "free GP visit",
+        "GP doctor",
+        "medical card",
+        "means test",
+        "age 8 to 69",
+        "over 70",
+        "under 8",
+        "carers"
+      ],
+      "title": "GP visit cards: general eligibility groups and application route",
+      "plainLanguageSummary": "The HSE says people aged 8 to 69 who live in Ireland and plan to remain for at least a year can apply for a means-tested GP visit card. Some groups, including children under 8, people over 70 and certain carers, qualify through a separate registration route.",
+      "content": "The HSE says a person aged 8 to 69 can apply for a general GP visit card if they live in the Republic of Ireland and plan to live there for at least a year. For this age group, the card is means-tested: the HSE considers income, personal circumstances and allowable expenses. The HSE says the general application is online and asks applicants to provide a PPS number, date of birth, income and expense details, marital status and details of dependent children. The HSE may later ask for proof of income and expenses. The same HSE page says people living in Ireland who are over 70, under 8, or receiving Carer's Benefit or Carer's Allowance qualify through separate registration processes without an income test. A GP visit card means the holder does not pay to see their GP, but medicines and other services may still have charges.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide an individual's eligibility or calculate their qualifying financial threshold.",
+        "It does not mean every service or medicine is free.",
+        "It does not replace checking the current HSE rules for the applicant's age and circumstances."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "GP visit card - age 8 to 69",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/gp-visit-card-8-to-69/",
+        "pinpoint": "General GP visit card; age, residence, means test and registration groups"
+      },
+      "legalReferences": [],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live HSE official guidance page on 2026-12-14.",
+        "HSE financial thresholds and assessment details can change; this record intentionally avoids hard-coding monetary rates.",
+        "Do not enter PPS numbers, dates of birth or financial details into the CICAN chat."
+      ]
+    }
+  ]
 }
