@@ -326,3 +326,18 @@ button,a,select{ -webkit-tap-highlight-color:transparent }
 .emergency-critical h3{color:#9b2c1f}
 .emergency-note{margin:16px 0 0;padding-top:14px;border-top:1px solid #e5e9ef;font-size:13px;line-height:1.65;color:#58657a}
 @media(max-width:700px){.emergency-panel{margin:20px auto 25px;padding:18px 15px;border-radius:20px}.emergency-heading{gap:11px;margin-bottom:13px}.emergency-icon{width:46px;height:46px;flex-basis:46px;font-size:24px}.emergency-heading h2{font-size:21px}.emergency-grid{grid-template-columns:1fr;gap:9px}.emergency-item{padding:14px}.emergency-item h3{font-size:15px}.emergency-item p{font-size:13px}.emergency-item a{font-size:13px}.emergency-note{font-size:12px}}
+
+
+/* V1.23 — preserve readable text sizes on narrow mobile screens. */
+@media(max-width:700px){
+  .message{font-size:16px}
+  .choice-card small{font-size:13px}
+  .option-button{font-size:14px}
+  .task small,.task a{font-size:14px}
+  .task-source{font-size:12px}
+  .task-completion{font-size:14px}
+  .disclaimer{font-size:13px!important}
+  .voice-status{font-size:12px}
+  .emergency-item p{font-size:14px}
+  .cast-card small{font-size:11px}
+}
