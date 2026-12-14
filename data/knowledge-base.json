@@ -2047,6 +2047,129 @@
         "PSI qualifies substitution as applying in many cases, not universally.",
         "Patients can ask the pharmacist about the substitution and related pricing."
       ]
+    },
+    {
+      "id": "health-maternity-infant-care-scheme-public-care",
+      "domain": "healthcare-hse",
+      "topics": [
+        "Maternity and Infant Care Scheme",
+        "free maternity care",
+        "pregnancy care",
+        "antenatal care",
+        "postnatal care",
+        "public maternity care",
+        "no medical card pregnancy",
+        "GP pregnancy appointments"
+      ],
+      "title": "Maternity and Infant Care Scheme: free public maternity care",
+      "plainLanguageSummary": "The HSE says pregnant women living in Ireland or intending to live here for at least one year can receive free maternity care through the Maternity and Infant Care Scheme. A medical card or GP visit card is not required.",
+      "content": "The HSE says every pregnant woman can get free maternity care through the Maternity and Infant Care Scheme. A medical card or GP visit card is not required. The HSE's public-care page describes five free GP appointments during pregnancy and one after birth, care from midwives or an obstetrician during pregnancy, care during labour and birth, a public hospital ward bed, an ultrasound scan (timing depends on the hospital), pregnancy blood tests, a GP check-up for the mother at six weeks after birth, and GP check-ups for the baby at two and six weeks. The HSE says a person living in Ireland or intending to live here for at least one year can access the scheme. To register, contact a GP who participates in the scheme; the GP helps register the patient. The HSE says a PPS number is needed. If unable to register with a GP, contact the nearest maternity hospital directly. The scheme covers pregnancy-related care; the HSE says it does not cover appointments for illnesses unrelated to pregnancy, such as a urinary or chest infection. Ask the GP or maternity unit about the care route and local arrangements.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every illness or GP appointment during pregnancy is free; HSE distinguishes pregnancy-related care from unrelated illness.",
+        "It does not establish entitlement for a person who does not meet the HSE residence-intention wording.",
+        "It does not guarantee a particular scan date, hospital, consultant or birth setting.",
+        "It does not mean a medical card is required; the HSE explicitly says it is not."
+      ],
+      "source": {
+        "title": "Going public for maternity care; Antenatal and maternity care options; Antenatal and maternity care appointments",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/pregnancy-birth/pregnancy-care/public-care/",
+        "pinpoint": "Free care and no medical card requirement; GP appointments; maternity hospital care; PPSN and GP registration; one-year residence intention; unrelated illness exclusions"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE public maternity-care guidance and antenatal appointment guidance on 2026-12-14.",
+        "The HSE's public-care page describes five GP appointments during pregnancy and one after birth; appointment numbers and hospital arrangements may depend on clinical need.",
+        "The HSE says if a person cannot register with a GP, they should contact the nearest maternity hospital directly."
+      ]
+    },
+    {
+      "id": "health-maternity-care-options-public-semi-private-private",
+      "domain": "healthcare-hse",
+      "topics": [
+        "public maternity care",
+        "semi private maternity care",
+        "private maternity care",
+        "maternity care options",
+        "Dublin maternity hospital",
+        "consultant obstetrician",
+        "maternity insurance"
+      ],
+      "title": "Maternity care options: public, semi-private and private",
+      "plainLanguageSummary": "The HSE describes three maternity-care options: free public care, semi-private care (available only in Dublin maternity hospitals) and private care. Private and semi-private options may involve additional charges.",
+      "content": "The HSE describes three types of maternity care in Ireland: free public care, semi-private care and private care. Public care is available through the Maternity and Infant Care Scheme for people living in Ireland or intending to live here for at least one year. Semi-private care is available only in Dublin maternity hospitals; the HSE describes it as a combination of public and private care, where some care is free but additional services are charged. A consultant obstetrician oversees semi-private care, and a semi-private ward may be provided after birth if available. Private antenatal and maternity care is available in all maternity hospitals and involves a consultant obstetrician. The HSE says additional scans or tests needed during pregnancy are covered under private care, and a private room after birth may be available. Private care usually involves a consultant's fee as well as a hospital fee. Private health insurance may cover much of the hospital fee but may not cover the consultant's fee. Check costs, insurance exclusions, consultant arrangements and availability directly with the hospital and insurer before choosing. The HSE says the GP visits remain covered by the Maternity and Infant Care Scheme when a person chooses private or semi-private care.",
+      "whatThisDoesNotEstablish": [
+        "It does not quote current prices or guarantee private insurance reimbursement.",
+        "It does not guarantee a private or semi-private room will be available after birth.",
+        "It does not mean semi-private care is available outside Dublin maternity hospitals.",
+        "It does not recommend one care option for an individual pregnancy; clinical needs and local availability matter."
+      ],
+      "source": {
+        "title": "Antenatal and maternity care options",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/pregnancy-birth/pregnancy-care/care-options/",
+        "pinpoint": "Public, semi-private and private care; Dublin-only semi-private availability; consultant arrangements; fees and insurance caveats"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE antenatal and maternity care options page on 2026-12-14.",
+        "The HSE says semi-private care is only available in Dublin maternity hospitals.",
+        "Costs and insurance coverage are not quantified; visitors should confirm current details with the provider and insurer."
+      ]
+    },
+    {
+      "id": "health-maternity-emergency-assessment-and-early-pregnancy",
+      "domain": "healthcare-hse",
+      "topics": [
+        "maternity emergency",
+        "pregnancy bleeding",
+        "baby movements changed",
+        "waters broken before 37 weeks",
+        "early pregnancy assessment unit",
+        "EPAU appointment",
+        "pregnancy emergency",
+        "pregnant urgent care",
+        "labour before 37 weeks"
+      ],
+      "title": "Maternity emergency services and early pregnancy assessment",
+      "plainLanguageSummary": "The HSE directs people to their booked maternity unit for pregnancy emergencies. Changed baby movements, vaginal bleeding, or waters breaking/signs of labour before 37 weeks require urgent assessment; early pregnancy assessment units usually require referral and an appointment.",
+      "content": "The HSE says to go to the maternity unit where the pregnancy is booked. In an emergency, go to the nearest maternity emergency service. No appointment is needed for an Emergency and Assessment Unit. The HSE says to attend urgently if concerned that the baby's normal movements have changed, if there is any vaginal bleeding, or if waters have broken or signs of labour occur before 37 weeks. Emergency and Assessment Units also assess labour, pregnancy complications, postnatal complications and acute gynaecological emergencies. A midwife or nurse assesses symptoms and urgency; people most in need are seen first. Tell staff if symptoms change while waiting. An Early Pregnancy Assessment Unit (EPAU) deals with problems in early pregnancy, commonly bleeding or pain, but the HSE says an appointment is required. Referral may come from a GP or Emergency and Assessment Unit. The HSE says to go to a GP or hospital immediately if bleeding is heavy, abdominal pain is worsening, or there is shoulder-tip pain. If a pregnant person is seriously ill or injured and life is at risk, call 112 or 999 for an ambulance. Follow the HSE's urgent directions and do not wait for an online response.",
+      "whatThisDoesNotEstablish": [
+        "It does not diagnose a pregnancy complication or replace a midwife, obstetrician or emergency assessment.",
+        "It does not mean an EPAU is a walk-in service; HSE says an appointment is required.",
+        "It does not identify which maternity unit a person is booked into or confirm local opening arrangements.",
+        "It does not replace calling 112 or 999 when a life is at risk."
+      ],
+      "source": {
+        "title": "When to go to maternity emergency services",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_urgent_care_guidance",
+        "url": "https://www2.hse.ie/emergencies/maternity/",
+        "pinpoint": "Emergency and Assessment Unit urgent symptoms; booked maternity unit; no appointment; EPAU appointment and referral; heavy bleeding, worsening abdominal pain, shoulder-tip pain; 112/999"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE maternity emergency guidance on 2026-12-14.",
+        "This record is deliberately a safety signpost and not a diagnostic tool.",
+        "HSE distinguishes walk-in Emergency and Assessment Units from appointment-based Early Pregnancy Assessment Units."
+      ]
     }
   ]
 }

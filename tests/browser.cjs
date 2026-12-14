@@ -282,6 +282,18 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const commonConditionsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(commonConditionsEvidence, /Frequently Asked Questions for the Public/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("Can I get free pregnancy care without a medical card?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const maternityEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(maternityEvidence, /Going public for maternity care/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("I am pregnant and have bleeding. Where do I go?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const maternityEmergencyEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(maternityEmergencyEvidence, /When to go to maternity emergency services/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);

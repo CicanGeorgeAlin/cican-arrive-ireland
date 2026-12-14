@@ -455,3 +455,22 @@ test("catalogue retrieves generic substitution safeguards and patient choice inf
  assert.ok(results.some(x=>x.id==="health-pharmacy-generic-medicine-substitution"));
  const r=catalogue.records.find(x=>x.id==="health-pharmacy-generic-medicine-substitution"); assert.match(r.content,/HPRA Interchangeable List/); assert.match(r.content,/Do Not Substitute/);
 });
+
+test("catalogue retrieves free Maternity and Infant Care Scheme and no medical card requirement", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Can I get free pregnancy care without a medical card?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-maternity-infant-care-scheme-public-care"));
+ const r=catalogue.records.find(x=>x.id==="health-maternity-infant-care-scheme-public-care"); assert.match(r.content,/medical card or GP visit card is not required/); assert.match(r.content,/at least one year/);
+});
+test("catalogue retrieves maternity care types and Dublin-only semi-private option", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("What are public, semi-private and private maternity care options?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-maternity-care-options-public-semi-private-private"));
+ const r=catalogue.records.find(x=>x.id==="health-maternity-care-options-public-semi-private-private"); assert.match(r.content,/only in Dublin maternity hospitals/); assert.match(r.content,/consultant's fee/);
+});
+test("catalogue retrieves maternity emergency warning signs and EPAU appointment requirement", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("I am pregnant and have bleeding. Where do I go?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-maternity-emergency-assessment-and-early-pregnancy"));
+ const r=catalogue.records.find(x=>x.id==="health-maternity-emergency-assessment-and-early-pregnancy"); assert.match(r.content,/any vaginal bleeding/); assert.match(r.content,/appointment is required/);
+});
