@@ -167,3 +167,13 @@ test("child arrival guidance covers evidence-based vaccine catch-up and Child Be
   assert.match(app, /EU\/EEA worker and cross-border family-benefit rules can differ/);
   assert.match(app, /centre of interest and future intentions/);
 });
+
+
+test("source directory links directly to current family, school and accessibility authorities", () => {
+  const sources = read("sources.html");
+  assert.match(sources, /vaccines-your-child/);
+  assert.match(sources, /operational-guidelines-child-benefit/);
+  assert.match(sources, /tusla\.ie\/tess\/information-for-parents-and-guardians-tess/);
+  assert.match(sources, /transportforireland\.ie\/accessibility/);
+  assert.match(sources, /Source directory reviewed: 14 December 2026/);
+});
