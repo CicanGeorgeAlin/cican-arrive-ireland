@@ -140,6 +140,53 @@ async function main() {
     assert.match(result, /cannot assess eligibility/);
     assert.match(await page.locator("#conversation").innerText(), /This helps us find official guidance; it does not decide eligibility/);
 
+    // Child arrival question is conditional and distinguishes who is travelling.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("We're arriving together");
+    await answer("Yes, children are involved");
+    await answer("The child is arriving with me");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Find schools and contact them about enrolment/);
+    assert.match(result, /Prepare the child's travel and care documents/);
+    assert.match(result, /Check your child's vaccination record/);
+    assert.doesNotMatch(result, /Check the correct parent-and-child residence route/);
+
+    // A parent joining a child already in Ireland gets a route-specific caution.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("We're arriving together");
+    await answer("Yes, children are involved");
+    await answer("I'm joining a child already in Ireland");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check the correct parent-and-child residence route/);
+    assert.match(result, /does not automatically give permission to enter/);
+
+    // No children means no child-arrival follow-up or child-specific tasks.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("We're arriving together");
+    await answer("No children");
+    assert.doesNotMatch(await page.locator("#conversation").innerText(), /Which best describes the child's arrival situation/);
+    result = await page.locator(".result-card").innerText();
+    assert.doesNotMatch(result, /Find schools and contact them about enrolment/);
+    assert.doesNotMatch(result, /Check your child's vaccination record/);
+
     // Other relatives are not treated as automatically eligible under the Irish-national route.
     await restart("non-eu");
     await answer("Join family");
@@ -274,7 +321,7 @@ async function main() {
     await context.setOffline(false);
 
     assert.deepEqual(pageErrors, [], "browser should not report uncaught JavaScript errors");
-    process.stdout.write("Browser smoke tests passed: CTA, EU, non-EU, conditional permissions, accommodation, language reset, save/restore, mobile layout, legal pages and offline cache.\n");
+    process.stdout.write("Browser smoke tests passed: CTA, EU, non-EU, family routes, conditional child-arrival situations, accommodation, language reset, save/restore, mobile layout, legal pages and offline cache.\n");
   } finally {
     await browser.close();
     await new Promise((resolve) => server.close(resolve));
