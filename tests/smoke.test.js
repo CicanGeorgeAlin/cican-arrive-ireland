@@ -106,6 +106,14 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
 });
 
 
+test("School and transport guidance covers admissions and accessibility", () => {
+  const app = read("app.js");
+  assert.match(app, /published admissions policy and annual admissions notice/);
+  assert.match(app, /apply to more than one school, but accept only one place/);
+  assert.match(app, /Tusla.s Education Welfare Service \(TESS\)/);
+  assert.match(app, /wheelchair-accessible travel/);
+});
+
 test("Student checklist distinguishes Stamp 2 and Stamp 2A work conditions", () => {
   const app = read("app.js");
   assert.match(app, /eligible non-EEA students with valid Stamp 2/);
