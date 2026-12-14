@@ -167,10 +167,10 @@ test("child arrival guidance covers evidence-based vaccine catch-up and Child Be
   assert.match(app, /compare it with the Irish schedule/);
   assert.match(app, /catch-up plan depends on the child's date of birth and documented previous doses/);
   assert.match(app, /Local Immunisation Office can help with vaccination records and certificates/);
-  assert.match(app, /aged 16 to 18 and in full-time education or training/);
+  assert.match(app, /qualifying-child age and education\/disability rules apply/);
   assert.match(app, /Habitual Residence Condition \(HRC\)/);
-  assert.match(app, /EU\/EEA worker and cross-border family-benefit rules can differ/);
-  assert.match(app, /centre of interest and future intentions/);
+  assert.match(app, /EU\/EEA worker and cross-border family-benefit coordination rules can change which country is responsible/);
+  assert.match(app, /nationality alone does not decide entitlement/);
 });
 
 
