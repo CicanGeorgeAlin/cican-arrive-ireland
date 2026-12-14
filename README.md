@@ -157,3 +157,8 @@ CICAN now remains the host and asks every guided intake question in the friendly
 ## V1.16 — Clear three-character conversation
 
 Simplified the arrival conversation to three distinct roles: CICAN hosts and asks the intake questions; one newcomer companion voices practical questions and reactions; and the fictional Garda information character appears selectively when an official procedural, work-permission, residence or family-route checkpoint is useful. The second newcomer no longer appears as a duplicate speaker or separate cast card. The Garda character remains clearly fictional and does not provide legal advice or make decisions. The service-worker cache is version 42.
+
+
+## V1.17 — Readability and mobile layout refinement
+
+Increased the type scale throughout the landing page, guided conversation, answer controls, and personalised checklist. Enlarged the three character portraits and improved the cast strip spacing. Reworked the mobile pathway choices into larger, easier-to-tap rows, increased chat and checklist readability, strengthened layout spacing and touch targets, and corrected the three-character heading. Existing content, pathway logic and visual identity are preserved. The service-worker cache is version 43.
