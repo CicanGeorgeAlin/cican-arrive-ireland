@@ -382,7 +382,7 @@ test("catalogue retrieves LTI specified-condition scope and application evidence
   const results = engine.search("Can I get free medicine for epilepsy through the Long-Term Illness Scheme?", catalogue.records, { today: "2026-12-14" });
   assert.ok(results.some(item => item.id === "health-long-term-illness-scheme-conditions-and-application"));
   const record = catalogue.records.find(item => item.id === "health-long-term-illness-scheme-conditions-and-application");
-  assert.match(record.content, /Epilepsy/); assert.match(record.content, /no means test/); assert.match(record.content, /unrelated conditions/);
+  assert.match(record.content, /epilepsy/i); assert.match(record.content, /no means test/); assert.match(record.content, /unrelated conditions/);
 });
 
 test("catalogue retrieves HSE consent rules and does not assign authority to next of kin", () => {
