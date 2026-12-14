@@ -836,6 +836,199 @@
         "The cited page is a scheme-specific operational guideline but describes the standard Deciding Officer appeal route and deadline; verify the exact appeal rights stated in the person's own decision letter.",
         "Do not generalise this deadline to other departments, immigration decisions or non-social-welfare complaints."
       ]
+    },
+    {
+      "id": "housing-rental-minimum-standards-and-repairs",
+      "domain": "housing-tenancy",
+      "topics": [
+        "rental repairs",
+        "landlord repairs",
+        "minimum standards",
+        "damp",
+        "heating",
+        "hot water",
+        "fire safety",
+        "electrical safety",
+        "local authority inspection",
+        "repair dispute"
+      ],
+      "title": "Rental home minimum standards and what to do when repairs are not made",
+      "plainLanguageSummary": "Landlords must provide a safe rental home meeting legal minimum standards. Report repair problems to the landlord in writing, allow reasonable time to investigate, and consider an RTB dispute or local-authority inspection if the problem is not addressed.",
+      "content": "The Residential Tenancies Board says landlords must ensure rental properties provide a safe and healthy environment and meet legal minimum standards. Examples include a structurally sound building without damp, hot and cold running water, suitable controllable heating and ventilation, lighting, required fire and carbon-monoxide safety measures, safe gas and electrical installations, suitable windows, bins and working appliances. Tenants must keep the property in good condition, report damage or repairs as soon as possible and allow access needed for repairs. If a tenant believes the property does not meet minimum standards, the RTB recommends telling the landlord in writing and allowing reasonable time to investigate and repair. If the landlord does not address the issue, the tenant can request RTB dispute resolution and can also contact the local authority to request an inspection. Local authorities enforce minimum standards and may issue an Improvement Notice or Prohibition Notice where appropriate. Keep dated photographs, written repair requests, replies and records of any inspection. Do not assume that every repair problem automatically permits rent withholding or that a tenant can safely arrange costly works and deduct them without following the applicable process.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a specific defect breaches the legal standards or whether a landlord is liable in an individual case.",
+        "It does not guarantee a local-authority inspection date or a particular enforcement outcome.",
+        "It does not give a blanket right to withhold rent, arrange repairs at any cost or deduct expenses from rent.",
+        "It does not cover every special tenancy or licence arrangement."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Minimum standards for rental properties",
+        "publisher": "Residential Tenancies Board",
+        "sourceType": "official_guidance",
+        "url": "https://rtb.ie/renting/rights-responsibilities/minimum-standards-for-rental-properties/",
+        "pinpoint": "Landlord and tenant responsibilities; standards; written notification; RTB dispute resolution; local-authority inspection and enforcement"
+      },
+      "legalReferences": [
+        "Residential Tenancies Act 2004, as amended",
+        "Housing (Standards for Rented Houses) Regulations, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-rtb-disputing-notice-and-illegal-eviction"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against current RTB minimum-standards guidance on 2026-12-14.",
+        "RTB describes this page as a simplified summary; the full legislation and current regulations govern.",
+        "Do not advise a tenant to stop paying rent based solely on a repair complaint."
+      ]
+    },
+    {
+      "id": "housing-private-rent-review-rules-2026",
+      "domain": "housing-tenancy",
+      "topics": [
+        "rent increase",
+        "rent review",
+        "rent cap",
+        "2 percent",
+        "CPI",
+        "market rent",
+        "rent review notice",
+        "90 days",
+        "1 March 2026",
+        "14 September 2026",
+        "RTB Rent Calculator",
+        "RTB Rent Register"
+      ],
+      "title": "Private rent reviews under Ireland's national rent-control rules from 2026",
+      "plainLanguageSummary": "For most private tenancies, annual rent increases are limited to 2% or CPI inflation, whichever is lower. The rules for resetting to market rent depend on when the tenancy began, property type and specific exceptions. A valid rent review notice and RTB submission requirements matter.",
+      "content": "The RTB says a national rent-control system has applied from 1 March 2026 to private tenancies and student-specific accommodation. For most private tenancies, rent can generally be increased only once every 12 months by 2% or CPI inflation, whichever is lower. For an ongoing private tenancy created before 1 March 2026, rent cannot be reset to market rent every six years. For private tenancies created from 1 March 2026, market-rent resetting may be permitted at the start of a new tenancy only in specified circumstances, and at the end of a six-year Tenancy of Minimum Duration. A landlord cannot automatically reset rent to market rent after a no-fault termination; the RTB lists specific exceptions and qualifying circumstances. Newly built apartments and student-specific accommodation meeting construction-start conditions from 10 June 2025 may have an inflation-only cap without the 2% limit. Approved Housing Body and cost-rental tenancies have different rules. The landlord must use the RTB Rent Calculator where applicable and provide the required rent information and comparable properties from the RTB Rent Register. The RTB says rent review notices must be served at least 90 days before the new rent takes effect. From 14 September 2026, a copy of the rent review notice must also be sent to the RTB within 7 days after service on the tenant; the date of service is when the tenant receives it. If the landlord fails to submit the notice to the RTB within the required period, the notice is invalid. The exact route depends on tenancy start date, accommodation type, qualifying building works and any statutory exception; do not calculate an individual permitted rent from this summary.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate the maximum lawful rent for a particular property or tenancy.",
+        "It does not determine whether a property qualifies for a new-apartment or other exemption.",
+        "It does not apply the private-tenancy rules to Approved Housing Body, cost-rental or every student-specific accommodation tenancy.",
+        "It does not decide whether a specific notice was validly served or whether a dispute deadline has passed."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Setting and reviewing private rents; Important changes to rental law from 14 September 2026; Guide to rent review notices",
+        "publisher": "Residential Tenancies Board",
+        "sourceType": "official_guidance",
+        "url": "https://rtb.ie/renting/setting-and-reviewing-private-rents/",
+        "pinpoint": "National rent control; pre- and post-1 March 2026 tenancy rules; special apartment/SSA rules; rent review notice requirements; 90-day notice and RTB copy within 7 days"
+      },
+      "legalReferences": [
+        "Residential Tenancies Act 2004, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-landlord-notice-of-termination-2026"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against RTB rent review guidance and its 14 September 2026 service update on 2026-12-14.",
+        "The RTB page distinguishes pre-1 March 2026 and post-1 March 2026 tenancies; this distinction must remain explicit in any answer.",
+        "Special rules apply to qualifying new apartments, student-specific accommodation, Approved Housing Bodies and cost rental."
+      ]
+    },
+    {
+      "id": "housing-hap-eligibility-and-tenant-responsibilities",
+      "domain": "housing-tenancy",
+      "topics": [
+        "HAP",
+        "Housing Assistance Payment",
+        "social housing support",
+        "housing list",
+        "rent contribution",
+        "rent limits",
+        "private rental",
+        "landlord agreement",
+        "local authority housing"
+      ],
+      "title": "Housing Assistance Payment: qualification, rent limits and tenant responsibilities",
+      "plainLanguageSummary": "HAP is a local-authority social housing support. A household must first qualify for social housing support; the tenant generally finds a private rental home and the landlord must agree. Rent limits, household contributions and application conditions apply.",
+      "content": "The official Housing Assistance Payments service says a household must be qualified for social housing support by its local authority, meaning it qualifies to join the local authority housing waiting list. If the household is already on the housing list and is not currently receiving another form of social housing, it may be eligible for HAP. The household generally finds its own accommodation in the private rented market and the landlord must agree to rent to a HAP tenant. The local authority pays the landlord monthly after receiving a complete and valid application from both tenant and landlord. If the tenant moves in before the valid application is received, the tenant remains responsible for rent due before the payment start date. HAP rent limits depend on household size and local rental-market conditions; local authorities have limited flexibility to exceed limits in individual cases. If agreed rent is above the applicable limit, the tenant may have to pay the difference directly to the landlord, but local authorities must consider whether the tenancy is sustainable. The tenant also pays a weekly rent contribution to the local authority based on household income. Failure to pay the contribution can result in HAP payments being suspended or stopped, leaving the tenant responsible for the full rent. Contact the relevant local authority to check social-housing qualification, current local limits and the application process; CICAN cannot determine eligibility.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a particular household qualifies for social housing support or HAP.",
+        "It does not state the current rent limit for a particular household or local authority.",
+        "It does not guarantee that a landlord will accept HAP or that a property will pass inspection.",
+        "It does not replace the local authority's assessment or its current HAP terms and conditions."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "How to qualify; Finding your accommodation; Your payments; Your landlord and tenancy agreement",
+        "publisher": "Housing Assistance Payments service / local authorities",
+        "sourceType": "official_service",
+        "url": "https://www.hap.ie/tenants/howtoqualify/",
+        "pinpoint": "Social-housing qualification; finding accommodation; landlord agreement; rent limits; rent contribution; valid application and payment start date"
+      },
+      "legalReferences": [
+        "Housing Assistance Payment (HAP) Scheme Regulations, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-dublin-homelessness-emergency-support"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against official HAP tenant and local-authority service pages on 2026-12-14.",
+        "HAP qualification is linked to social-housing support assessment by the local authority; do not imply that employment or EU citizenship alone establishes qualification.",
+        "Rent limits and any discretion vary by local authority and household circumstances; direct the user to the relevant council."
+      ]
+    },
+    {
+      "id": "housing-homeless-hap-placefinder-dublin",
+      "domain": "housing-tenancy",
+      "topics": [
+        "Homeless HAP",
+        "Place Finder",
+        "Dublin homelessness",
+        "deposit assistance",
+        "rent in advance",
+        "HAP rent limit flexibility",
+        "homeless rental support",
+        "local authority"
+      ],
+      "title": "Homeless HAP and Place Finder support, including Dublin rent-limit flexibility",
+      "plainLanguageSummary": "A local authority may approve Homeless HAP where it assesses that a person is homeless, has no other accommodation options and needs extra help securing a suitable rental home. Place Finder support may include help finding a property, deposit or rent in advance, and limited flexibility above standard rent limits.",
+      "content": "The official HAP service says Homeless HAP is available only where the local authority decides that the person is homeless, has no other accommodation choices and needs extra support to obtain a suitable rental home. A local authority Place Finder Service may help identify a suitable rental property and may pay a deposit or rent in advance to the landlord or agent. The HAP service states that Place Finder may allow rent above the ordinary HAP limit by up to 50% in the Dublin area and up to 35% outside Dublin. These are maximum discretionary limits described by the scheme, not automatic entitlements or guarantees that a council will approve a higher rent. To apply, contact the local authority; the local authority makes the homelessness and support assessment. A person should not assume that ordinary HAP or Homeless HAP can be secured before the council confirms the relevant assessment and process. If there is an immediate homelessness risk, use the local authority homelessness service as well as asking about Homeless HAP.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether an individual meets the local authority's homelessness assessment or Homeless HAP criteria.",
+        "It does not guarantee a Place Finder worker, a property, deposit assistance, rent in advance or a rent-limit increase.",
+        "It does not mean every Dublin applicant automatically receives a 50% increase above standard HAP limits.",
+        "It does not replace the local authority's current policies, assessment or available resources."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Information for tenants — Homeless HAP; Place Finder supports",
+        "publisher": "Housing Assistance Payments service / local authorities",
+        "sourceType": "official_service",
+        "url": "https://www.hap.ie/homeless-hap/homelesshaptenants/",
+        "pinpoint": "Homeless HAP qualification assessment; Place Finder assistance; potential rent-limit flexibility of up to 50% in Dublin and 35% elsewhere"
+      },
+      "legalReferences": [
+        "Housing Assistance Payment (HAP) Scheme Regulations, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-dublin-homelessness-emergency-support",
+        "housing-hap-eligibility-and-tenant-responsibilities"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against official Homeless HAP tenant guidance on 2026-12-14.",
+        "The phrase 'up to' describes discretion, not a guaranteed payment or entitlement.",
+        "Always route the person to the local authority for an individual assessment."
+      ]
     }
   ]
 }

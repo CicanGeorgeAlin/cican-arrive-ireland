@@ -213,3 +213,44 @@ test("catalogue retrieves social welfare appeal guidance with qualified 60-day d
   assert.match(record.content, /within 60 days/); assert.match(record.content, /completion of that review/);
   assert.match(record.content, /verified MyGovID/); assert.match(record.whatThisDoesNotEstablish.join(" "), /does not apply to every decision/);
 });
+
+
+test("catalogue retrieves rental minimum standards and repair escalation steps", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My landlord will not fix damp and heating in my rented home", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-rental-minimum-standards-and-repairs"));
+  const record = catalogue.records.find(item => item.id === "housing-rental-minimum-standards-and-repairs");
+  assert.match(record.content, /in writing/); assert.match(record.content, /local authority to request an inspection/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /blanket right to withhold rent/);
+});
+
+test("catalogue retrieves national rent review rules and 2026 service changes", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My landlord wants to increase my rent, is the increase legal?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-private-rent-review-rules-2026"));
+  const record = catalogue.records.find(item => item.id === "housing-private-rent-review-rules-2026");
+  assert.match(record.content, /1 March 2026/); assert.match(record.content, /2% or CPI/);
+  assert.match(record.content, /within 7 days/); assert.match(record.content, /90 days/);
+});
+
+test("catalogue explains HAP social-housing qualification and rent contribution", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I qualify for HAP and what rent do I pay?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-hap-eligibility-and-tenant-responsibilities"));
+  const record = catalogue.records.find(item => item.id === "housing-hap-eligibility-and-tenant-responsibilities");
+  assert.match(record.content, /housing waiting list/); assert.match(record.content, /weekly rent contribution/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not decide/);
+});
+
+test("catalogue retrieves Homeless HAP Dublin Place Finder support without guaranteeing uplift", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I am homeless in Dublin, can Homeless HAP help with a deposit?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-homeless-hap-placefinder-dublin"));
+  const record = catalogue.records.find(item => item.id === "housing-homeless-hap-placefinder-dublin");
+  assert.match(record.content, /50% in the Dublin area/); assert.match(record.content, /deposit or rent in advance/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /not a guaranteed/);
+});
