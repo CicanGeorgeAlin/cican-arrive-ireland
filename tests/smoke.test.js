@@ -225,7 +225,9 @@ test("family journey distinguishes sponsor routes without deciding eligibility",
   assert.match(app, /whether lawfully or unlawfully/);
   assert.match(app, /within 12 months of the sponsor.s grant/);
   assert.match(app, /Section 205 provides permission to enter and reside for eligible family members not covered by section 204/);
+  assert.match(app, /Both sections define family members by reference to relationships that existed before the sponsor arrived in Ireland/);
   assert.match(app, /two years after the sponsor.s grant/);
+  assert.match(app, /spouse, civil or de facto partner, unmarried minor child, qualifying dependent adult child or parent/);
   assert.match(app, /ISD.s public overview currently highlights the two-year rule but does not explain the section 204 in-country route/);
 });
 
