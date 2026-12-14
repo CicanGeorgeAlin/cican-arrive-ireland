@@ -16,7 +16,6 @@
   const engine = window.CICAN_AI_ENGINE;
   const characters = window.CICAN_CHARACTER_SYSTEM;
   let records = [];
-  let knowledgeReady = false;
   const portrait = {
     cican: "./assets/cican.jpg",
     arrival: visitorPortrait(),
@@ -78,7 +77,7 @@
       source.rel = "noopener noreferrer";
       source.textContent = "Open " + result.source.title + " ↗";
       const metadata = document.createElement("small");
-      metadata.textContent = result.source.publisher + " · " + result.source.sourceType.replace(/_/g, " ") + " · Checked " + result.checkedAt + " · Review due " + result.reviewDue;
+      metadata.textContent = result.source.publisher + " · " + result.source.sourceType.replace(/_/g, " ") + " · Checked " + result.checkedAt + " · Review due " + result.reviewDue + " · Editorial check: " + result.reviewedBy + " (not legal-professional approval)";
       card.append(heading, summary, source, metadata);
       conversation.append(card);
     });
@@ -145,13 +144,11 @@
     })
     .then(data => {
       records = Array.isArray(data.records) ? data.records : [];
-      knowledgeReady = true;
       status.textContent = records.filter(record => record.status === "reviewed").length
         ? "Evidence search · reviewed records only."
         : "Evidence search preview · the reviewed evidence library is still being built. No legal answer will be guessed.";
     })
     .catch(() => {
-      knowledgeReady = false;
       status.textContent = "The evidence catalogue could not be loaded. No answer will be generated.";
     });
 })();

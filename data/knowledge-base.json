@@ -288,6 +288,132 @@
         "HSE financial thresholds and assessment details can change; this record intentionally avoids hard-coding monetary rates.",
         "Do not enter PPS numbers, dates of birth or financial details into the CICAN chat."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "employment-first-job-revenue-registration",
+      "domain": "employment-work",
+      "topics": [
+        "first job",
+        "first employment",
+        "register first job",
+        "Revenue",
+        "PAYE",
+        "myAccount",
+        "emergency tax",
+        "new employee",
+        "tax registration"
+      ],
+      "title": "Registering your first job with Revenue",
+      "plainLanguageSummary": "Revenue says you should register your first job in Ireland as soon as possible through myAccount to help avoid Emergency Tax. You need your employer's tax registration number, job start date and pay frequency.",
+      "content": "Revenue instructs people starting their first job in Ireland to register with Revenue as soon as possible, including where the job is part-time or temporary. If the person does not already have a Personal Public Service Number (PPSN), they should apply for one through the Department of Social Protection. They should register for Revenue myAccount, then use the PAYE Services section and the 'Add Job or Pension Details' service to register the first job. Revenue lists the employer's Tax Registration Number (TRN), the job start date and pay frequency as information needed. Revenue says failure to register the first job can result in Emergency Tax. Revenue's guidance says a Tax Credit Certificate should be available within two working days after registration. Revenue says subsequent jobs are normally registered by the employer, not by the employee through the first-job service.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate the person's tax, tax credits or final take-home pay.",
+        "It does not determine whether an individual has a PPSN or myAccount access already.",
+        "It does not cover every exception or non-standard employment arrangement; check Revenue's current instructions."
+      ],
+      "source": {
+        "title": "Starting your first job: What you should do",
+        "publisher": "Revenue — Irish Tax and Customs",
+        "sourceType": "official_guidance",
+        "url": "https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/what-you-should-do.aspx",
+        "pinpoint": "Registering for Income Tax; registering your new job; first-job steps",
+        "publishedAt": "2026-08-31"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the live Revenue page on 2026-12-14.",
+        "This record gives procedural guidance only; Revenue determines the tax treatment.",
+        "Do not enter PPS numbers, myAccount passwords or other sensitive credentials into CICAN chat."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "tax-credit-certificate-understanding",
+      "domain": "tax-pps-revenue",
+      "topics": [
+        "tax credit certificate",
+        "TCC",
+        "tax credits",
+        "tax reliefs",
+        "tax rate band",
+        "USC",
+        "universal social charge",
+        "Revenue myAccount",
+        "PAYE"
+      ],
+      "title": "Understanding your Revenue Tax Credit Certificate",
+      "plainLanguageSummary": "A Revenue Tax Credit Certificate shows the tax credits, reliefs and tax and USC rate bands recorded for the tax year, together with an employment identifier. You can view it in myAccount.",
+      "content": "Revenue explains that a Tax Credit Certificate (TCC) sets out the tax credits, reliefs and rate band applying for the tax year, the Universal Social Charge (USC) rates and rate band, and an Employment Identifier set by the employer. A person can view, print or download the certificate in the My Documents area of Revenue myAccount by selecting the relevant tax-year folder. Revenue says a new certificate can be requested through MyEnquiries. The separate Revenue Payroll Notification (RPN) is made available to the employer on request and shows the total tax credits and tax and USC rate bands used for payroll deductions. Revenue says the employer receives totals, not a breakdown of the employee's claimed credits.",
+      "whatThisDoesNotEstablish": [
+        "It does not verify that every tax credit or relief the person may qualify for has been claimed.",
+        "It does not calculate a person's final annual tax liability or refund.",
+        "It does not replace checking the current certificate and Revenue account for the relevant tax year."
+      ],
+      "source": {
+        "title": "What is a Tax Credit Certificate?",
+        "publisher": "Revenue — Irish Tax and Customs",
+        "sourceType": "official_guidance",
+        "url": "https://www.revenue.ie/en/jobs-and-pensions/calculating-your-income-tax/tax-credit-certificate.aspx",
+        "pinpoint": "Tax Credit Certificate contents; My Documents access; Revenue Payroll Notification",
+        "publishedAt": "2026-12-10"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the live Revenue page on 2026-12-14.",
+        "The TCC and RPN are distinct documents with different audiences and functions.",
+        "Do not share myAccount passwords or security details with CICAN."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "employment-national-minimum-wage-2026",
+      "domain": "employment-work",
+      "topics": [
+        "minimum wage",
+        "national minimum wage",
+        "hourly pay",
+        "minimum hourly rate",
+        "age-related minimum wage",
+        "2026 wage rates",
+        "low pay"
+      ],
+      "title": "National Minimum Wage rates from 1 January 2026",
+      "plainLanguageSummary": "The WRC poster lists the 2026 national minimum hourly rates as €14.15 for workers aged 20 or over, with lower age-related rates for workers aged 19, 18 and under 18. Some workers and sectors have different rules.",
+      "content": "The Workplace Relations Commission's National Minimum Wage poster states that from 1 January 2026 the national minimum hourly rate is €14.15 for workers aged 20 or over. The age-related rates listed are €12.74 for a 19-year-old, €11.32 for an 18-year-old and €9.91 for a worker under 18. The poster says the majority of employees are covered, including part-time, temporary, casual, agency, seasonal and domestic workers. It identifies registered apprentices and employees who are close relatives of an employer such as a sole trader as categories to whom the national minimum wage does not apply. The poster also explains that some pay components are included and others, such as overtime and weekend premiums and tips, are not included in the calculation. Certain sectors may have Employment Regulation Orders or Sectoral Employment Orders with higher or additional entitlements. The poster is a brief outline, not a legal interpretation.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine the correct rate for a person without checking their age, employment status and any applicable sectoral order.",
+        "It does not establish that every worker is covered by the same rate or rules.",
+        "It does not calculate the minimum-wage value of a particular pay package or resolve a complaint."
+      ],
+      "source": {
+        "title": "National Minimum Wage (NMW) poster",
+        "publisher": "Workplace Relations Commission",
+        "sourceType": "official_guidance",
+        "url": "https://www.workplacerelations.ie/media/334fojsq/national-minimum-wage-poster.pdf",
+        "pinpoint": "Rates effective 1 January 2026; age bands; exclusions; included and excluded pay components",
+        "effectiveFrom": "2026-01-01"
+      },
+      "legalReferences": [
+        "National Minimum Wage Act 2000"
+      ],
+      "notes": [
+        "Checked against the WRC's official poster on 2026-12-14.",
+        "Rates are time-sensitive and this record is due for review on 2027-01-14.",
+        "Sectoral Employment Orders and Employment Regulation Orders may set additional or higher terms."
+      ]
     }
   ]
 }

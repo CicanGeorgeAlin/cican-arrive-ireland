@@ -105,6 +105,7 @@
         },
         checkedAt: result.record.checkedAt,
         reviewDue: result.record.reviewDue,
+        reviewedBy: result.record.reviewedBy,
         matchedTerms: result.matchedTerms,
         relevanceScore: result.score
       }));

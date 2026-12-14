@@ -32,6 +32,7 @@ test("retrieval returns reviewed and in-date records with source details", () =>
   assert.equal(results.length, 1);
   assert.equal(results[0].id, "housing-deposit-basics");
   assert.equal(results[0].source.url, "https://www.rtb.ie/");
+  assert.equal(results[0].reviewedBy, "content-review");
   assert.ok(results[0].matchedTerms.includes("rental"));
 });
 
@@ -90,4 +91,20 @@ test("initial reviewed catalogue retrieves real WRC, RTB, HSE and immigration so
   assert.ok(medical.some(item => item.id === "health-medical-card-application-process"));
   const eu = engine.search("EU citizen visa permission to stay", catalogue.records, options);
   assert.ok(eu.some(item => item.id === "immigration-eu-eea-swiss-general-entry"));
+});
+
+
+test("expanded catalogue retrieves Revenue first-job, tax-certificate and 2026 minimum-wage guidance", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const options = { today: "2026-12-14" };
+  const firstJob = engine.search("How do I register my first job with Revenue?", catalogue.records, options);
+  assert.ok(firstJob.some(item => item.id === "employment-first-job-revenue-registration"));
+  assert.equal(firstJob[0].source.publisher, "Revenue — Irish Tax and Customs");
+  const tcc = engine.search("What does my Tax Credit Certificate show?", catalogue.records, options);
+  assert.ok(tcc.some(item => item.id === "tax-credit-certificate-understanding"));
+  const minimum = engine.search("What is the national minimum wage in Ireland in 2026?", catalogue.records, options);
+  assert.ok(minimum.some(item => item.id === "employment-national-minimum-wage-2026"));
+  assert.equal(minimum[0].reviewedBy, "CICAN editorial source check (AI-assisted)");
 });
