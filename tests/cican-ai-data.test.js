@@ -39,3 +39,21 @@ test("CICAN AI plan preserves retrieval-first and no-unreviewed-answer rules", (
   assert.match(plan, /Never place API credentials in public JavaScript/);
   assert.match(plan, /existing arrival guide/i);
 });
+
+test("published knowledge records are unique, attributed and traceable", () => {
+  const registry = readJson("data/knowledge-domains.json");
+  const catalogue = readJson("data/knowledge-base.json");
+  assert.ok(catalogue.records.length >= 7);
+  const domainIds = new Set(registry.domains.map(domain => domain.id));
+  const recordIds = catalogue.records.map(record => record.id);
+  assert.equal(recordIds.length, new Set(recordIds).size, "record IDs must be unique");
+  for (const record of catalogue.records) {
+    assert.ok(domainIds.has(record.domain), record.id + " must use a registered domain");
+    assert.equal(record.status, "reviewed", record.id + " must have an explicit publication state");
+    assert.match(record.source.url, /^https:\/\//);
+    assert.ok(record.source.title && record.source.publisher && record.source.sourceType);
+    assert.ok(record.reviewedBy.includes("AI-assisted"), record.id + " must disclose AI-assisted source review");
+    assert.ok(record.checkedAt && record.reviewDue > record.checkedAt);
+    assert.ok(record.plainLanguageSummary.length >= 20 && record.content.length >= 20);
+  }
+});

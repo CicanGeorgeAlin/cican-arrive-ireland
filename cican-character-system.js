@@ -17,10 +17,10 @@
   ];
   const specialists = [
     { id: "garda", patterns: /garda|police|policing|crime|emergency|safety|report a crime/ },
-    { id: "council", patterns: /council|local authority|housing|homeless|planning|waste|bin collection|library|community/ },
-    { id: "work", patterns: /work|job|employment|salary|wage|payslip|revenue|tax|paye|social welfare|benefit|pps/ },
+    { id: "council", patterns: /council|local authority|housing|homeless|rent|tenan|deposit|landlord|tenant|notice of termination|eviction|planning|waste|bin collection|library|community/ },
+    { id: "work", patterns: /work|job|employment|salary|wage|payslip|annual leave|holiday pay|public holiday|working hours|breaks|rest period|revenue|tax|paye|social welfare|benefit|pps/ },
     { id: "health", patterns: /health|doctor|gp|hospital|medical card|child|children|school|education|family|guardian/ },
-    { id: "rights", patterns: /court|solicitor|law|legal|immigration|visa|residence|rights|complaint|consumer|data protection|privacy|appeal/ }
+    { id: "rights", patterns: /court|solicitor|law|legal|immigration|visa|residence|rights|complaint|consumer|data protection|privacy|appeal|eu|eea|swiss|free movement/ }
   ];
   function getSpecialistForTopic(topic) {
     const value = String(topic || "").toLocaleLowerCase();

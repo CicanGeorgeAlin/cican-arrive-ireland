@@ -54,7 +54,7 @@ The initial catalogue is organised into these domains:
 12. Justice, policing, courts, legal aid and dispute resolution.
 13. Data protection, privacy, access requests and public-service complaints.
 
-This is a scope map, not a claim that every rule in these domains has already been researched or verified. The domain registry deliberately marks source starting points as requiring review. No record may be presented as reviewed until its exact source, legal effect, dates and wording have been checked.
+This is a scope map, not a claim that every rule in these domains has already been researched or verified. The domain registry deliberately marks unresearched source starting points as requiring review. The first seven catalogue entries have been checked against the exact live official pages and are marked reviewed for CICAN editorial retrieval only; each record discloses that the source review was AI-assisted and is not legal-professional approval. No record may be presented as reviewed until its exact source, legal effect, dates and wording have been checked.
 
 ## 4. Evidence and publication rules
 

@@ -75,3 +75,19 @@ test("retrieval is deterministic and honours a safe result limit", () => {
   assert.equal(first.length, 3);
   assert.deepEqual(first.map(item => item.id), second.map(item => item.id));
 });
+
+test("initial reviewed catalogue retrieves real WRC, RTB, HSE and immigration sources", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const options = { today: "2026-12-14" };
+  const annualLeave = engine.search("How much annual leave do employees get?", catalogue.records, options);
+  assert.ok(annualLeave.some(item => item.id === "employment-annual-leave-basics"));
+  assert.equal(annualLeave[0].source.publisher, "Workplace Relations Commission");
+  const deposit = engine.search("rental security deposit limit", catalogue.records, options);
+  assert.ok(deposit.some(item => item.id === "housing-security-deposit-limit"));
+  const medical = engine.search("apply for a medical card", catalogue.records, options);
+  assert.ok(medical.some(item => item.id === "health-medical-card-application-process"));
+  const eu = engine.search("EU citizen visa permission to stay", catalogue.records, options);
+  assert.ok(eu.some(item => item.id === "immigration-eu-eea-swiss-general-entry"));
+});
