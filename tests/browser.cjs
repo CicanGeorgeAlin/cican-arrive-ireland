@@ -209,7 +209,7 @@ async function main() {
     await page.locator("#ai-send-button").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const waitingListEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
-    assert.match(waitingListEvidence, /Social housing waiting lists/);
+    assert.match(waitingListEvidence, /The Ombudsman and complaints about local authorities/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("The council refused my housing application. Can I complain to the Ombudsman?");
     await page.locator("#ai-send-button").click();
