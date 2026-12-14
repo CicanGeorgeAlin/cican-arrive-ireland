@@ -15,6 +15,7 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./cican-character-system.css">
 </head>
 <body>
   <div class="app-shell">
@@ -64,14 +65,15 @@
         </div>
       </section>
 
-      <section class="cast-strip" aria-label="Meet the CICAN ARRIVAL DUBLIN characters">
-        <div class="cast-heading"><span><span data-i18n="THE ARRIVAL CREW">THE ARRIVAL CREW</span></span><strong><span data-i18n="Three characters. One big welcome. ☘️">Three characters. One big welcome. ☘️</span></strong></div>
-        <div class="cast-grid">
-          <article class="cast-card"><div class="character-avatar cican" role="img" aria-label="CICAN avatar"></div><strong>CICAN</strong><small><span data-i18n="Your friendly guide">Your friendly guide</span></small></article>
-          <article class="cast-card"><div class="character-avatar tourist-green" role="img" aria-label="New arrival avatar"></div><strong data-i18n="New arrival">New arrival</strong><small><span data-i18n="Curious and prepared">Practical questions from a newcomer</span></small></article>
-          <article class="cast-card"><div class="character-avatar garda" role="img" aria-label="Illustrated Garda character avatar"></div><strong><span data-i18n="Garda guide">Garda guide</span></strong><small><span data-i18n="Public-safety signposting">Public-safety signposting</span></small></article>
+      <section class="cast-strip" aria-label="Meet the CICAN ARRIVAL DUBLIN character team">
+        <div class="cast-heading"><span>THE CICAN ARRIVAL TEAM</span><strong>One welcome. The right specialist when you need one. ☘️</strong></div>
+        <div class="cast-grid" id="cast-grid" aria-live="polite"></div>
+        <div class="visitor-avatar-choice" id="visitor-avatar-choice" aria-label="Choose your visitor character">
+          <span>Choose your visitor character (optional):</span>
+          <button type="button" data-visitor-avatar="woman" aria-pressed="true">Female visitor</button>
+          <button type="button" data-visitor-avatar="man" aria-pressed="false">Male visitor</button>
         </div>
-        <p class="cast-note"><span data-i18n="The Garda character is fictional and educational, not an official representative of An Garda Síochána.">The Garda character is fictional and educational, not an official representative of An Garda Síochána.</span></p>
+        <p class="character-disclaimer">CICAN is the host. Specialists join only when relevant. All specialist characters are fictional educational guides, not actual public officials or department employees. Your visitor-avatar choice stays on this device.</p>
       </section>
 
       <section class="chat-card" aria-labelledby="chat-title">
@@ -154,5 +156,6 @@
   </div>
   <script src="./i18n.js" defer></script>
   <script src="./app.js" defer></script>
+  <script src="./cican-character-system.js" defer></script>
 </body>
 </html>
