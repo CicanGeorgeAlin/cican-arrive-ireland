@@ -2170,6 +2170,122 @@
         "This record is deliberately a safety signpost and not a diagnostic tool.",
         "HSE distinguishes walk-in Emergency and Assessment Units from appointment-based Early Pregnancy Assessment Units."
       ]
+    },
+    {
+      "id": "health-newborn-checks-first-six-weeks",
+      "domain": "healthcare-hse",
+      "topics": [
+        "newborn checks",
+        "baby health checks",
+        "public health nurse",
+        "PHN home visit",
+        "newborn examination",
+        "hearing screening",
+        "2 week baby check",
+        "6 week baby check",
+        "new baby after birth"
+      ],
+      "title": "Newborn health checks during the first six weeks",
+      "plainLanguageSummary": "The HSE describes checks after birth, a newborn clinical examination within 72 hours, a public health nurse visit during the first days at home, and GP checks at 2 and 6 weeks.",
+      "content": "The HSE says a baby should have a full newborn clinical examination within 72 hours of birth. This checks, among other things, the eyes, heart, hips and (for boys) testicles, and includes a hearing screening test. During a hospital stay, a midwife usually examines the baby daily and checks feeding, nappies, jaundice and the umbilical cord. During the first days at home, a public health nurse (PHN) will usually visit, weigh and examine the baby, assess the mother's health, and provide feeding, safe-sleep and child-safety advice. The HSE says the baby should have a GP check at 2 weeks and another check at 6 weeks; the 6-week appointment can include a check for both mother and baby. If a baby was born at home, arrangements for the newborn examination and hearing screen may differ; contact the midwife, PHN or GP to confirm the plan.",
+      "whatThisDoesNotEstablish": [
+        "It does not replace the baby's individual discharge plan or instructions from the maternity team.",
+        "It does not diagnose a health problem or say that every baby will have identical follow-up arrangements.",
+        "It does not establish local PHN availability or appointment arrangements in a particular area."
+      ],
+      "source": {
+        "title": "Your child’s health and development checks: 0 to 6 months",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/babies-children/checks-milestones/health-checks/until-6-months/",
+        "pinpoint": "Newborn clinical examination within 72 hours; first-week PHN visit; 2-week and 6-week checks"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE newborn health-check guidance on 2026-12-14.",
+        "The HSE page describes usual care pathways; the maternity team or PHN should confirm an individual baby's appointments."
+      ]
+    },
+    {
+      "id": "health-newborn-heel-prick-bloodspot-screening",
+      "domain": "healthcare-hse",
+      "topics": [
+        "heel prick",
+        "heel-prick test",
+        "newborn bloodspot screening",
+        "newborn screening",
+        "baby blood test",
+        "rare conditions",
+        "PHN screening"
+      ],
+      "title": "Newborn bloodspot screening (heel prick test)",
+      "plainLanguageSummary": "The HSE offers newborn bloodspot screening, usually 3 to 5 days after birth, to identify babies who may be at increased risk of 11 rare but serious conditions. A parent or guardian is asked for consent.",
+      "content": "The HSE says newborn bloodspot screening, commonly called the heel prick test, is usually carried out 3 to 5 days after birth by a midwife or public health nurse, in hospital or at home. A few drops of blood are collected from the baby's heel onto a special screening card. The HSE says the screen checks whether the baby may be at increased risk of 11 rare but serious conditions, allowing early referral and treatment where needed. Parents are given information and asked for consent. Most babies will not have one of the conditions. If a sample is unclear, a repeat sample may be needed. The HSE advises contacting the PHN for information about the result; being referred after screening is not, by itself, a confirmed diagnosis.",
+      "whatThisDoesNotEstablish": [
+        "A screening result is not a diagnosis; further assessment may be required.",
+        "It does not list the full clinical details or treatment for each screened condition.",
+        "It does not establish the result or follow-up for an individual baby."
+      ],
+      "source": {
+        "title": "Getting the heel prick screen",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/conditions/heel-prick-screening/getting-heel-prick-screen/",
+        "pinpoint": "Timing, sample collection, 11 conditions, consent and follow-up"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE newborn bloodspot screening guidance on 2026-12-14.",
+        "The HSE states the test is usually done 3 to 5 days after birth; local arrangements may determine whether it is taken in hospital or at home."
+      ]
+    },
+    {
+      "id": "health-postnatal-check-mother-six-weeks",
+      "domain": "healthcare-hse",
+      "topics": [
+        "postnatal check",
+        "six week check mother",
+        "6 week check after birth",
+        "maternal recovery",
+        "after giving birth",
+        "postpartum GP appointment",
+        "obstetrician postnatal"
+      ],
+      "title": "Mother's postnatal check-up at about six weeks",
+      "plainLanguageSummary": "The HSE recommends arranging a postnatal check with a GP or obstetrician at about 6 weeks after birth to review recovery and wellbeing. The baby's 6-week check may be arranged at the same appointment.",
+      "content": "The HSE describes the postnatal check as an important appointment at about 6 weeks after birth. The mother should make an appointment with her GP or obstetrician so they can review recovery from birth and how she is feeling. The discussion may cover worries, the type of birth, complications and recovery, contraception, and other questions. The HSE says the baby also needs a 6-week check, which may be carried out by the GP or a paediatrician; a GP may be able to check both mother and baby during the same appointment. If the mother has concerns before the scheduled check, the HSE advises contacting the GP, midwife or PHN rather than waiting. This is general appointment guidance and does not replace urgent assessment when symptoms are severe or rapidly worsening.",
+      "whatThisDoesNotEstablish": [
+        "It does not diagnose postnatal depression or another physical or mental health condition.",
+        "It does not determine the correct follow-up for complications, caesarean wounds or individual medical risks.",
+        "It does not mean a person should wait until six weeks if they are worried or unwell."
+      ],
+      "source": {
+        "title": "Postnatal check-up",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/babies-children/parenting-advice/health-mental-wellbeing/postnatal-check-up/",
+        "pinpoint": "Timing and purpose of the maternal postnatal check; GP or obstetrician; baby's 6-week check"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE postnatal check-up guidance on 2026-12-14.",
+        "The HSE recommends arranging the appointment at about six weeks; concerns arising earlier should be discussed with a healthcare professional."
+      ]
     }
   ]
 }

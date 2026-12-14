@@ -474,3 +474,22 @@ test("catalogue retrieves maternity emergency warning signs and EPAU appointment
  assert.ok(results.some(x=>x.id==="health-maternity-emergency-assessment-and-early-pregnancy"));
  const r=catalogue.records.find(x=>x.id==="health-maternity-emergency-assessment-and-early-pregnancy"); assert.match(r.content,/any vaginal bleeding/); assert.match(r.content,/appointment is required/);
 });
+
+test("catalogue retrieves newborn examination, PHN visit and early baby checks", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("When will my newborn get checked by a doctor and public health nurse?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-newborn-checks-first-six-weeks"));
+ const r=catalogue.records.find(x=>x.id==="health-newborn-checks-first-six-weeks"); assert.match(r.content,/within 72 hours/); assert.match(r.content,/public health nurse/);
+});
+test("catalogue retrieves newborn heel prick screening timing and consent", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("What is the heel prick test and when is it done?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-newborn-heel-prick-bloodspot-screening"));
+ const r=catalogue.records.find(x=>x.id==="health-newborn-heel-prick-bloodspot-screening"); assert.match(r.content,/3 to 5 days/); assert.match(r.content,/asked for consent/);
+});
+test("catalogue retrieves mother's six-week postnatal check and earlier-support caveat", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("When do I have my postnatal check after giving birth?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-postnatal-check-mother-six-weeks"));
+ const r=catalogue.records.find(x=>x.id==="health-postnatal-check-mother-six-weeks"); assert.match(r.content,/about 6 weeks/); assert.match(r.content,/rather than waiting/);
+});
