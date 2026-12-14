@@ -99,6 +99,18 @@ async function main() {
     assert.match(aiReply, /Residential Tenancies Board/);
     assert.ok(await page.locator("#ai-conversation .ai-evidence-card").count() >= 1);
     assert.match(aiReply, /Challenging a notice of termination/);
+    await page.locator("#ai-chat-input").fill("What about the deadline?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const followUpEvidence = (await page.locator("#ai-conversation .ai-evidence-card").allInnerTexts()).join("\\n");
+    assert.match(followUpEvidence, /90 days/);
+    assert.match(followUpEvidence, /28 days/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("What about the deadline?");
+    await page.locator("#ai-send-button").click();
+    assert.equal(await page.locator("#ai-conversation .ai-evidence-card").count(), 0,
+      "clearing the conversation must also clear follow-up context");
+    assert.match(await page.locator("#ai-conversation").innerText(), /Is your question mainly about/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("How much annual leave do employees get in Ireland?");
     await page.locator("#ai-send-button").click();
