@@ -172,3 +172,44 @@ test("catalogue retrieves the five-factor Habitual Residence Condition overview"
   assert.match(record.content, /five factors/);
   assert.match(record.content, /right to live in the State/);
 });
+
+
+test("catalogue retrieves current 2026 RTB notice rules and preserves tenancy-date caveats", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My landlord gave me a notice of termination and I need to check the notice period", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-landlord-notice-of-termination-2026"));
+  const record = catalogue.records.find(item => item.id === "housing-landlord-notice-of-termination-2026");
+  assert.match(record.content, /1 March 2026/); assert.match(record.content, /14 September 2026/);
+  assert.match(record.content, /within 7 days/); assert.match(record.content, /28 days/);
+});
+
+test("catalogue distinguishes RTB dispute resolution from landlord enforcement reports", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I think my eviction notice is invalid and I want to challenge it", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-rtb-disputing-notice-and-illegal-eviction"));
+  const record = catalogue.records.find(item => item.id === "housing-rtb-disputing-notice-and-illegal-eviction");
+  assert.match(record.content, /90 days/); assert.match(record.content, /28 days/);
+  assert.match(record.content, /will not take effect until the dispute is resolved/);
+});
+
+test("catalogue retrieves Dublin homelessness services without promising accommodation", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I am homeless in Dublin and need emergency accommodation", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-dublin-homelessness-emergency-support"));
+  const record = catalogue.records.find(item => item.id === "housing-dublin-homelessness-emergency-support");
+  assert.match(record.content, /1800 707 707/); assert.match(record.content, /10am to 10pm, seven days a week/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not guarantee/);
+});
+
+test("catalogue retrieves social welfare appeal guidance with qualified 60-day deadline", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I appeal a social welfare decision?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "social-protection-appealing-decision-60-days"));
+  const record = catalogue.records.find(item => item.id === "social-protection-appealing-decision-60-days");
+  assert.match(record.content, /within 60 days/); assert.match(record.content, /completion of that review/);
+  assert.match(record.content, /verified MyGovID/); assert.match(record.whatThisDoesNotEstablish.join(" "), /does not apply to every decision/);
+});

@@ -648,6 +648,194 @@
         "The HRC is a legal and factual assessment, not a calculator or automatic nationality-based result.",
         "High-stakes or disputed residence decisions should be referred to the Department, an appropriate advice service or a qualified adviser."
       ]
+    },
+    {
+      "id": "housing-landlord-notice-of-termination-2026",
+      "domain": "housing-tenancy",
+      "topics": [
+        "notice of termination",
+        "eviction notice",
+        "landlord notice",
+        "tenancy start date",
+        "1 March 2026",
+        "14 September 2026",
+        "notice period",
+        "90 days",
+        "152 days",
+        "180 days",
+        "196 days",
+        "224 days",
+        "small landlord",
+        "large landlord"
+      ],
+      "title": "Landlord notices of termination: current RTB guidance and 2026 changes",
+      "plainLanguageSummary": "A landlord's right to end a tenancy, required notice period and notice formalities depend on the tenancy's start date, the reason for termination and, for some tenancies created from 1 March 2026, the landlord's size or company status. A notice should be checked against the current RTB guide before anyone acts.",
+      "content": "The Residential Tenancies Board (RTB) says the rules for ending a tenancy depend on when the tenancy was created. Its current guidance distinguishes tenancies created before 1 March 2026 from those created from 1 March 2026, and for the latter distinguishes small landlords with 1–3 tenancies from landlords with 4 or more tenancies and company landlords. The grounds available to end a tenancy can differ between these categories; some reasons may only be available at the end of a six-year Tenancy of Minimum Duration or in specified hardship circumstances. The RTB's standard landlord notice periods shown in its current guide are 90 days for a tenancy under 6 months, 152 days for 6 months to under 1 year, 180 days for 1 year to under 7 years, 196 days for 7 years to under 8 years, and 224 days for more than 8 years. Shorter periods can apply in specified breach or serious anti-social behaviour cases, subject to required warning procedures. A valid notice must meet formal requirements, including signature, service date, termination date, reason and the correct dispute information. From 14 September 2026, the RTB says a landlord must send a copy of the notice to the RTB within 7 days after serving it on the tenant; the date of service is the date the tenant receives it. A tenant disputing a notice should act quickly: the RTB guide states a 90-day referral period in general, but 28 days where the notice relates to a breach of tenant obligations. The applicable rules are technical and depend on the facts; use the current RTB guide and seek advice promptly rather than relying on a generic calculation.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a particular landlord has a legally valid ground to end a specific tenancy.",
+        "It does not calculate an individual notice end date or determine whether a notice was served correctly.",
+        "It does not cover every special tenancy type, licence arrangement, rent-a-room arrangement or court outcome.",
+        "It is not a substitute for the Residential Tenancies Act 2004, as amended, or individual legal advice."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Notice of Termination guide; How a landlord can end a tenancy; rental-law service changes from 14 September 2026",
+        "publisher": "Residential Tenancies Board",
+        "sourceType": "official_guidance",
+        "url": "https://rtb.ie/renting/ending-a-tenancy/notice-of-termination-guides/",
+        "pinpoint": "Tenancy start date and landlord category; standard notice periods; validity requirements; dispute period; service to RTB within 7 days from 14 September 2026"
+      },
+      "legalReferences": [
+        "Residential Tenancies Act 2004, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-security-deposit-limit"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against current RTB pages on 2026-12-14, including the RTB notice-service update effective 14 September 2026.",
+        "The RTB guide is a plain-language summary. Do not apply a pre-1 March 2026 rule automatically to a tenancy created after that date.",
+        "For an actual notice, preserve the complete notice and proof of when it was received; refer time-sensitive disputes to RTB or a qualified adviser promptly."
+      ]
+    },
+    {
+      "id": "housing-rtb-disputing-notice-and-illegal-eviction",
+      "domain": "housing-tenancy",
+      "topics": [
+        "dispute notice of termination",
+        "invalid notice",
+        "illegal eviction",
+        "RTB dispute resolution",
+        "mediation",
+        "adjudication",
+        "tenant eviction",
+        "notice dispute deadline"
+      ],
+      "title": "Challenging a notice of termination and reporting an illegal eviction",
+      "plainLanguageSummary": "The RTB distinguishes a tenancy dispute from a report about a landlord's conduct. A tenant who believes a notice is invalid or has experienced an illegal eviction should use the RTB dispute-resolution route and pay close attention to strict referral deadlines.",
+      "content": "The Residential Tenancies Board says its Dispute Resolution Service is the route for a tenant or other directly involved party who received a notice of termination they believe is invalid, left because of a notice they believe was invalid, experienced an illegal eviction, or needs a binding order about a tenancy dispute. A notice-of-termination dispute has strict time limits. The RTB's current notice guidance says a tenant generally has 90 days from receipt to refer a dispute about validity, but only 28 days where the notice relates to a breach of tenant obligations. The RTB says a disputed notice will not take effect until the dispute is resolved. The dispute service may offer mediation; if the matter is not resolved, adjudication can decide the dispute based on the evidence and law. The RTB says the report-a-landlord process is different: it is for specified breaches within the RTB's investigation and enforcement powers, including reports by people who may not be directly involved. A person should choose the correct process and should not delay while trying to decide between them.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a notice is invalid or whether an eviction was unlawful in an individual case.",
+        "It does not guarantee a particular outcome, hearing date or remedy.",
+        "It does not extend a statutory or RTB referral deadline.",
+        "It does not replace urgent legal advice where a person is being locked out, threatened or faces an imminent loss of their home."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Should I report a landlord or bring a dispute?; Notice of Termination guide",
+        "publisher": "Residential Tenancies Board",
+        "sourceType": "official_guidance",
+        "url": "https://rtb.ie/compliance/report-a-landlord/should-i-report-a-landlord-or-bring-a-dispute/",
+        "pinpoint": "Dispute Resolution Service; invalid notices; illegal eviction; strict time limits; mediation and adjudication"
+      },
+      "legalReferences": [
+        "Residential Tenancies Act 2004, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-landlord-notice-of-termination-2026"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the current RTB dispute and notice guidance on 2026-12-14.",
+        "The RTB notice guide contains the specific 90-day and 28-day referral periods; the applicable deadline depends on the reason stated in the notice.",
+        "This is procedural signposting, not a finding about the user's tenancy."
+      ]
+    },
+    {
+      "id": "housing-dublin-homelessness-emergency-support",
+      "domain": "housing-tenancy",
+      "topics": [
+        "homeless",
+        "homelessness",
+        "emergency accommodation",
+        "Dublin homeless services",
+        "rough sleeping",
+        "housing assessment",
+        "homeless freephone",
+        "1800 707 707",
+        "family homelessness",
+        "homeless prevention"
+      ],
+      "title": "Dublin homelessness support: local authority assessment and emergency contact",
+      "plainLanguageSummary": "In Dublin, homelessness support is coordinated regionally through the Dublin Region Homeless Executive and local authorities. The official Homeless Dublin service lists 1800 707 707 for access to emergency accommodation support, 10am–10pm, seven days a week. Assessment is required and accommodation is not guaranteed.",
+      "content": "Homeless Dublin explains that the Dublin Region Homeless Executive is provided by Dublin City Council as lead statutory local authority and works through a shared service approach with Dublin City Council, Fingal County Council, South Dublin County Council and Dún Laoghaire-Rathdown County Council. For people in the Dublin region who need access to emergency accommodation, the official contact page lists the Homeless Freephone 1800 707 707, available 10am to 10pm, seven days a week. For a first presentation as homeless, the relevant local authority carries out an assessment and advises on available options. The page lists separate Central Placement Service contacts for singles/couples and families during weekday office hours. People who are renting and worried about losing their home are advised by Homeless Dublin to contact Threshold on 1800 454 454, Monday to Friday, 9am to 9pm, for tenancy advice and prevention support. The local authority assesses the circumstances; contacting a service does not guarantee acceptance as homeless or the provision of a particular accommodation placement. If the person is outside the Dublin region, they should contact the local authority for the area where they need help and use the relevant local homelessness service.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a person meets the statutory definition of homelessness or will be accepted by a local authority.",
+        "It does not guarantee emergency accommodation, a particular location or a time for placement.",
+        "It does not replace contacting the local authority responsible for the person's area.",
+        "It is not an emergency response number for immediate danger to life; call 112 or 999 in an emergency."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Contact us; I am Homeless; I am at Risk of Becoming Homeless",
+        "publisher": "Dublin Region Homeless Executive / Homeless Dublin",
+        "sourceType": "official_service",
+        "url": "https://www.homelessdublin.ie/contact",
+        "pinpoint": "Homeless Freephone hours; Central Placement Service; shared Dublin local-authority service; prevention referral"
+      },
+      "legalReferences": [
+        "Housing Act 1988, section 2",
+        "Housing Act 1988, section 10"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the official Homeless Dublin service pages on 2026-12-14.",
+        "Phone numbers and service hours can change; confirm them on the linked official page before travel.",
+        "The emergency accommodation route is subject to local-authority assessment and capacity; never promise placement."
+      ]
+    },
+    {
+      "id": "social-protection-appealing-decision-60-days",
+      "domain": "social-protection",
+      "topics": [
+        "social welfare appeal",
+        "appeal decision",
+        "deciding officer",
+        "Social Welfare Appeals Office",
+        "60 days",
+        "MyWelfare",
+        "MyGovID",
+        "review decision",
+        "appeal grounds"
+      ],
+      "title": "Appealing a social welfare decision: route and 60-day deadline",
+      "plainLanguageSummary": "For a decision by a Department of Social Protection Deciding Officer, official guidance says an appeal should generally be lodged within 60 days of the decision letter. If the person first asks the Deciding Officer to review the decision, the 60-day period runs from completion of that review.",
+      "content": "Department of Social Protection operational guidance says a person who is dissatisfied with a Deciding Officer's decision may appeal to the Social Welfare Appeals Office and should outline the grounds of appeal. The guidance says the appeal should be submitted within 60 days of the date of the decision letter. If the person first seeks a review by the Deciding Officer, the 60-day period runs from completion of that review. The Department identifies the online 'Make an Appeal' route through MyWelfare as the easiest and quickest option when the person has a verified MyGovID account; an alternative written route is also described. A decision letter should be read carefully for the decision, reasons, appeal rights and any scheme-specific instructions. The person should preserve the decision letter and relevant supporting documents and should not assume that asking questions or making an informal complaint pauses the appeal deadline. This record concerns decisions that are appealable to the Social Welfare Appeals Office; other public-service, immigration, housing or tax decisions may have different review and appeal routes and deadlines. If the deadline is close or has passed, contact the Appeals Office or a qualified adviser immediately to ask what options remain.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular decision is appealable to the Social Welfare Appeals Office.",
+        "It does not establish entitlement to a payment or predict the result of an appeal.",
+        "It does not describe every scheme-specific exception, late-appeal issue or alternative review route.",
+        "It does not apply to every decision made by an Irish public body."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Operational Guidelines: Domiciliary Care Allowance — Decisions, review and right of appeal",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://www.gov.ie/en/department-of-social-protection/publications/operational-guidelines-domiciliary-care-allowance/",
+        "pinpoint": "Decisions/Review and the right of Appeal; 60-day deadline; MyWelfare and written routes"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the Department of Social Protection operational guidance on 2026-12-14.",
+        "The cited page is a scheme-specific operational guideline but describes the standard Deciding Officer appeal route and deadline; verify the exact appeal rights stated in the person's own decision letter.",
+        "Do not generalise this deadline to other departments, immigration decisions or non-social-welfare complaints."
+      ]
     }
   ]
 }
