@@ -215,7 +215,10 @@ test("family journey distinguishes sponsor routes without deciding eligibility",
   assert.match(app, /A non-EU citizen with Irish residence permission/);
   assert.match(app, /A person granted international protection/);
   assert.match(app, /this guide cannot assess eligibility/);
-  assert.match(app, /family-reunification-of-international-protection-holders/);\n  assert.match(app, /section 204 provides a separate process for qualifying family members already in Ireland/);\n  assert.match(app, /section 205 covers eligible family members outside Ireland/);\n  assert.match(app, /12 months from the sponsor.s grant of protection/);
+  assert.match(app, /family-reunification-of-international-protection-holders/);
+  assert.match(app, /section 204 provides a separate process for qualifying family members already in Ireland/);
+  assert.match(app, /section 205 covers eligible family members outside Ireland/);
+  assert.match(app, /12 months from the sponsor.s grant of protection/);
 });
 
 
