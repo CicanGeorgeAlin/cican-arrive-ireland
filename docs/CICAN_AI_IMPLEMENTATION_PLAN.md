@@ -106,9 +106,12 @@ Where sources conflict, the assistant must not choose silently. It should identi
 ## 6. User experience
 
 - Preserve the current CICAN ARRIVAL DUBLIN landing page, character artwork, questionnaire and visual identity.
-- Add a clearly labelled **Ask CICAN AI** entry point and a separate assistant screen.
+- Add a clearly labelled **Arrival Journey / Ask CICAN AI** mode switch inside the existing chat experience. Keep the same character identity, conversation history and visual language; do not replace the arrival journey with a separate chatbot page.
 - Mobile-first, accessible keyboard navigation, readable text and visible focus.
-- Natural-language input, suggested questions, follow-up context and a clear-new-chat action.
+- Natural-language input, suggested questions, follow-up context and a clear-new-chat action in the shared chat shell.
+- Seven-character team: CICAN host, visitor, and five specialists for policing/public safety, council/community, work/money, health/family, and rights/justice. Specialists join only when relevant; CICAN explains each handover and remains the host.
+- Optional male/female illustrated visitor avatar, stored locally on the device; do not infer identity or eligibility from the selection.
+- All specialist personas are fictional educational guides, not actual public officials or department employees.
 - Answers display source title, publisher, source type, checked date and direct link.
 - Provide an explicit "I could not verify this" response instead of a confident guess.
 - English and Romanian are the first target languages; further languages are added only after the underlying legal meaning and translation are checked.
