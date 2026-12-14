@@ -118,7 +118,7 @@ async function main() {
     assert.match(faultyGoodsEvidence, /Competition and Consumer Protection Commission/);
     assert.match(faultyGoodsEvidence, /30 days/);
     await page.locator("#ai-clear-button").click();
-    await page.locator("[data-ai-query*=personal-data]").click();
+    await page.locator("[data-ai-query*=personal]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const accessEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(accessEvidence, /Data Protection Commission/);
