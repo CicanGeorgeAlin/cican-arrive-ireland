@@ -75,6 +75,18 @@ async function main() {
     assert.notEqual(focusStyle.outlineStyle, "none", "keyboard focus must be visible");
     assert.notEqual(focusStyle.outlineWidth, "0px", "keyboard focus must have a visible outline");
 
+    // The seven-character roster is visible; visitor-avatar choice is optional and device-local.
+    assert.equal(await page.locator("#cast-grid .cast-card").count(), 7);
+    assert.ok(await page.locator("#cast-grid .cast-card").filter({ hasText: "CICAN" }).count());
+    assert.ok(await page.locator("#cast-grid .cast-card").filter({ hasText: "Council & Community Guide" }).count());
+    assert.ok(await page.locator("#cast-grid .cast-card").filter({ hasText: "Rights & Justice Guide" }).count());
+    assert.equal(await page.locator('[data-visitor-avatar="man"]').getAttribute("aria-pressed"), "true");
+    await page.locator('[data-visitor-avatar="woman"]').click();
+    assert.equal(await page.locator('[data-visitor-avatar="woman"]').getAttribute("aria-pressed"), "true");
+    assert.equal(await page.evaluate(() => localStorage.getItem("cican-arrival-visitor-avatar-v1")), "woman");
+    await page.locator('[data-visitor-avatar="man"]').click();
+    assert.equal(await page.locator('[data-visitor-avatar="man"]').getAttribute("aria-pressed"), "true");
+
     // Common Travel Area route
     await page.locator('[data-path="cta"]').click();
     await answer("Work");
