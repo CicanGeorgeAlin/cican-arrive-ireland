@@ -151,6 +151,7 @@ async function main() {
     await answer("We're arriving together");
     await answer("Yes, children are involved");
     await answer("The child is arriving with me");
+    await answer("Yes, a child is under 8");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Find schools and contact them about enrolment/);
     assert.match(result, /Prepare the child's travel and care documents/);
@@ -168,6 +169,7 @@ async function main() {
     await answer("We're arriving together");
     await answer("Yes, children are involved");
     await answer("I'm joining a child already in Ireland");
+    await answer("No, all children are 8 or older");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Check the correct parent-and-child residence route/);
     assert.match(result, /does not automatically give permission to enter/);
