@@ -30,3 +30,11 @@ test("visitor avatar preference is safe, optional and stored locally", () => {
   assert.equal(characters.saveAvatar("other", storage), "woman");
   assert.equal(characters.getSavedAvatar(storage), "woman");
 });
+
+
+test("medicine schemes and patient consent route to Health & Family", () => {
+  assert.equal(getSpecialistForTopic("Drugs Payment Scheme monthly cap").id, "health");
+  assert.equal(getSpecialistForTopic("Long-Term Illness Scheme medicines").id, "health");
+  assert.equal(getSpecialistForTopic("medical card prescription charges").id, "health");
+  assert.equal(getSpecialistForTopic("Can my next of kin consent to treatment?").id, "health");
+});
