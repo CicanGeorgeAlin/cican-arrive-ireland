@@ -2286,6 +2286,94 @@
         "Checked against HSE postnatal check-up guidance on 2026-12-14.",
         "The HSE recommends arranging the appointment at about six weeks; concerns arising earlier should be discussed with a healthcare professional."
       ]
+    },
+    {
+      "domain": "family-children-education",
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "family-registering-a-birth-in-ireland",
+      "topics": [
+        "register a birth",
+        "birth registration",
+        "new baby registration",
+        "civil registration service",
+        "birth certificate",
+        "register newborn",
+        "birth appointment",
+        "father details birth registration"
+      ],
+      "title": "Registering a baby's birth in Ireland",
+      "plainLanguageSummary": "The HSE says birth registration is free, but a birth certificate costs money. Book a civil registration appointment; for a hospital birth, wait 3 weeks after the birth before booking, and register within 12 months.",
+      "content": "The HSE says you must book an appointment with a civil registration service to register a birth; online or phone booking is available, and walk-ins are available in some offices at certain times. Registering the birth is free, but you pay for a birth certificate. Bring a completed birth registration form and the documents requested by the service; without the required documents the birth cannot be registered at the appointment. For a hospital birth, the HSE says to wait 3 weeks after the birth before booking the appointment. A birth must be registered within 12 months; if more than 12 months have passed, contact the Civil Registration Service for advice. The HSE says details of the father as well as the mother are normally required, with exceptions where there is a compelling reason such as safety, protection or legal reasons. The HSE says this father-details rule does not apply to a child born before 10 December 2025. Contact the registration service for advice about previous marriages, multiple births, a person registering who is not a parent, or other unusual circumstances.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine the documents needed for every family circumstance or registration office.",
+        "It does not provide legal advice on parentage, guardianship, surname disputes or exceptions to recording a parent's details.",
+        "It does not mean a birth certificate is free; the registration itself is free, but a certificate has a fee."
+      ],
+      "source": {
+        "title": "Register a birth",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_service",
+        "url": "https://www.hse.ie/services/births-deaths-and-marriages/register/birth/",
+        "pinpoint": "Appointment and documents; fee; timing; father details and exceptions"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE Civil Registration Service page on 2026-12-14.",
+        "The HSE page states a 12-month registration deadline and advises waiting 3 weeks after a hospital birth before booking.",
+        "For complex parentage or safety circumstances, the record directs users to the Civil Registration Service rather than attempting to decide the legal position."
+      ]
+    },
+    {
+      "domain": "healthcare-hse",
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "health-childhood-immunisation-schedule-birthdate-cohorts",
+      "topics": [
+        "baby vaccines",
+        "childhood immunisation schedule",
+        "baby vaccination dates",
+        "2 month vaccines",
+        "4 month vaccines",
+        "6 month vaccines",
+        "12 month vaccines",
+        "13 month vaccines",
+        "chickenpox vaccine",
+        "varicella",
+        "MMR",
+        "6 in 1",
+        "MenB",
+        "PCV",
+        "rotavirus",
+        "MenC"
+      ],
+      "title": "Childhood vaccination schedule: check the baby's date-of-birth group",
+      "plainLanguageSummary": "The HSE uses different childhood vaccine schedules depending on whether a child was born before 1 October 2024 or on/after that date. For babies born on/after the cutoff, routine GP visits are scheduled at 2, 4, 6, 12 and 13 months.",
+      "content": "The HSE says the childhood vaccine schedule depends on the child's date of birth. For children born on or after 1 October 2024, the HSE lists routine vaccines at 2 months (6-in-1, PCV, MenB and oral rotavirus), 4 months (6-in-1, MenB and oral rotavirus), 6 months (6-in-1 and PCV), 12 months (MMR, MenB and chickenpox/varicella), and 13 months (6-in-1, MenC and PCV). For children born before 1 October 2024, the HSE publishes a different schedule: at 6 months it includes MenC, and at 13 months it lists Hib/MenC and PCV; chickenpox is not part of that routine schedule. The HSE says children born on or after 1 October 2024 are offered the chickenpox vaccine free through their GP. If a child was born before that date, a parent can ask the GP about chickenpox vaccination, but the HSE says it is not part of that child's routine schedule and the parent will have to pay. The HSE advises parents with questions to contact their GP, public health nurse or local immunisation team. Use the HSE's current schedule and the child's vaccination record to confirm what is due; do not infer missed doses or catch-up timing from this summary.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate an individual child's catch-up schedule or decide which doses are due after missed or overseas vaccinations.",
+        "It does not replace the child's vaccination record, GP advice or current HSE National Immunisation Office guidance.",
+        "It does not establish a medical exemption or assess an adverse reaction."
+      ],
+      "source": {
+        "title": "Vaccines for your child",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/babies-children/vaccines-your-child/",
+        "pinpoint": "Two schedules by date of birth; 2, 4, 6, 12 and 13 month appointments; varicella change from 1 October 2024"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE childhood vaccination schedule on 2026-12-14.",
+        "The HSE states that two schedules apply based on the 1 October 2024 birth-date cutoff.",
+        "The record deliberately avoids giving catch-up or individual medical advice; families should check the child's record with a GP, PHN or immunisation team."
+      ]
     }
   ]
 }

@@ -493,3 +493,18 @@ test("catalogue retrieves mother's six-week postnatal check and earlier-support 
  assert.ok(results.some(x=>x.id==="health-postnatal-check-mother-six-weeks"));
  const r=catalogue.records.find(x=>x.id==="health-postnatal-check-mother-six-weeks"); assert.match(r.content,/about 6 weeks/); assert.match(r.content,/rather than waiting/);
 });
+
+test("catalogue retrieves HSE birth registration deadline, appointment timing and exceptions", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("How do I register my newborn baby's birth in Ireland?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="family-registering-a-birth-in-ireland"));
+ const r=catalogue.records.find(x=>x.id==="family-registering-a-birth-in-ireland");
+ assert.match(r.content,/within 12 months/); assert.match(r.content,/wait 3 weeks/); assert.match(r.content,/compelling reason/);
+});
+test("catalogue retrieves the correct HSE childhood vaccine schedule by birth-date cohort", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Which vaccines does my baby get at 12 months and 13 months?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-childhood-immunisation-schedule-birthdate-cohorts"));
+ const r=catalogue.records.find(x=>x.id==="health-childhood-immunisation-schedule-birthdate-cohorts");
+ assert.match(r.content,/1 October 2024/); assert.match(r.content,/chickenpox\/varicella/); assert.match(r.content,/catch-up schedule/);
+});
