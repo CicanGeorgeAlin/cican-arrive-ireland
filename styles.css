@@ -309,3 +309,20 @@ button,a,select{ -webkit-tap-highlight-color:transparent }
   .cast-card strong{font-size:11px}
   .cast-card small{font-size:10px}
 }
+
+
+/* V1.22 — always-visible emergency and out-of-hours signposting. */
+.emergency-panel{max-width:920px;margin:28px auto 34px;padding:24px 26px;background:#fff;border:1px solid #e3e8ee;border-radius:24px;box-shadow:0 12px 35px #1720330b}
+.emergency-heading{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.emergency-icon{display:grid;place-items:center;width:54px;height:54px;flex:0 0 54px;border-radius:17px;background:#fff1e9;font-size:28px}
+.emergency-kicker{margin:0;color:#9a4c24;font-size:11px;font-weight:900;letter-spacing:1.2px}
+.emergency-heading h2{margin:2px 0 0;font-size:25px;line-height:1.2;color:#172033}
+.emergency-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.emergency-item{padding:17px;border:1px solid #e5e9ef;border-radius:17px;background:#fbfcfd}
+.emergency-item h3{margin:0 0 8px;font-size:16px;line-height:1.4;color:#172033}
+.emergency-item p{margin:0 0 10px;font-size:14px;line-height:1.65;color:#475569}
+.emergency-item a{font-size:13px;font-weight:800;line-height:1.5;color:#17633e;text-decoration:underline;text-underline-offset:3px}
+.emergency-critical{background:#fff7f4;border-color:#f2c9bd}
+.emergency-critical h3{color:#9b2c1f}
+.emergency-note{margin:16px 0 0;padding-top:14px;border-top:1px solid #e5e9ef;font-size:13px;line-height:1.65;color:#58657a}
+@media(max-width:700px){.emergency-panel{margin:20px auto 25px;padding:18px 15px;border-radius:20px}.emergency-heading{gap:11px;margin-bottom:13px}.emergency-icon{width:46px;height:46px;flex-basis:46px;font-size:24px}.emergency-heading h2{font-size:21px}.emergency-grid{grid-template-columns:1fr;gap:9px}.emergency-item{padding:14px}.emergency-item h3{font-size:15px}.emergency-item p{font-size:13px}.emergency-item a{font-size:13px}.emergency-note{font-size:12px}}
