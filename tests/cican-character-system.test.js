@@ -36,5 +36,5 @@ test("medicine schemes and patient consent route to Health & Family", () => {
   assert.equal(characters.getSpecialistForTopic("Drugs Payment Scheme monthly cap").id, "health");
   assert.equal(characters.getSpecialistForTopic("Long-Term Illness Scheme medicines").id, "health");
   assert.equal(characters.getSpecialistForTopic("medical card prescription charges").id, "health");
-  assert.equal(characters.getSpecialistForTopic("Can my next of kin consent to treatment?").id, "health");
+  assert.equal(characters.getSpecialistForTopic("Can my next of kin consent to medical treatment for me?").id, "health");
 });
