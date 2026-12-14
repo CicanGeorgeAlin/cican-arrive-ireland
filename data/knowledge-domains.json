@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "title": "CICAN AI initial knowledge scope",
+  "description": "Domain coverage and official source discovery starting points. Every source below requires individual verification before any knowledge record can be marked reviewed.",
+  "publicationRule": "No domain entry is itself legal advice. Only reviewed, in-date knowledge records may be used to answer substantive legal questions.",
+  "domains": [
+    {
+      "id": "immigration-residence",
+      "name": "Immigration, visas and residence",
+      "topics": [
+        "entry visas",
+        "border entry",
+        "immigration permission",
+        "registration",
+        "renewals",
+        "family routes",
+        "international protection"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Immigration Service Delivery",
+          "url": "https://www.irishimmigration.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Irish Statute Book",
+          "url": "https://www.irishstatutebook.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "citizenship-cta-eu",
+      "name": "Citizenship, nationality, CTA and EU free movement",
+      "topics": [
+        "citizenship",
+        "naturalisation",
+        "Common Travel Area",
+        "EU Treaty Rights",
+        "residence rights"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Immigration Service Delivery",
+          "url": "https://www.irishimmigration.ie/at-the-border/common-travel-area/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Irish Statute Book",
+          "url": "https://www.irishstatutebook.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Citizens Information",
+          "url": "https://www.citizensinformation.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "employment-work",
+      "name": "Employment rights and work permits",
+      "topics": [
+        "employment permits",
+        "contracts",
+        "minimum wage",
+        "working time",
+        "leave",
+        "dismissal",
+        "workplace complaints"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Workplace Relations Commission",
+          "url": "https://www.workplacerelations.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Department of Enterprise, Tourism and Employment",
+          "url": "https://enterprise.gov.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "housing-tenancy",
+      "name": "Housing, renting and homelessness",
+      "topics": [
+        "tenancy rights",
+        "deposits",
+        "rent reviews",
+        "notices of termination",
+        "repairs",
+        "disputes",
+        "homeless services"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Residential Tenancies Board",
+          "url": "https://www.rtb.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Department of Housing, Local Government and Heritage",
+          "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "social-protection",
+      "name": "Social protection and benefits",
+      "topics": [
+        "Jobseeker payments",
+        "working-age supports",
+        "family payments",
+        "means tests",
+        "habitual residence",
+        "appeals"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Department of Social Protection",
+          "url": "https://www.gov.ie/en/department-of-social-protection/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Citizens Information",
+          "url": "https://www.citizensinformation.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "tax-pps-revenue",
+      "name": "Tax, Revenue and PPS services",
+      "topics": [
+        "PPS number",
+        "PAYE",
+        "tax credits",
+        "tax returns",
+        "self-assessment",
+        "tax residence"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Department of Social Protection",
+          "url": "https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "healthcare-hse",
+      "name": "Healthcare and public health services",
+      "topics": [
+        "access to healthcare",
+        "medical cards",
+        "GP visit cards",
+        "prescriptions",
+        "emergency care",
+        "public health"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Health Service Executive",
+          "url": "https://www2.hse.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Department of Health",
+          "url": "https://www.gov.ie/en/department-of-health/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "family-children-education",
+      "name": "Family, children and education",
+      "topics": [
+        "family reunification",
+        "guardianship",
+        "child protection",
+        "school admissions",
+        "early learning",
+        "child and family supports"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Tusla",
+          "url": "https://www.tusla.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Department of Education",
+          "url": "https://www.gov.ie/en/department-of-education/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Immigration Service Delivery",
+          "url": "https://www.irishimmigration.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "consumer-banking-debt",
+      "name": "Consumer rights, banking and debt",
+      "topics": [
+        "consumer complaints",
+        "bank accounts",
+        "credit",
+        "debt",
+        "financial services complaints",
+        "scams"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Competition and Consumer Protection Commission",
+          "url": "https://www.ccpc.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Central Bank of Ireland",
+          "url": "https://www.centralbank.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Financial Services and Pensions Ombudsman",
+          "url": "https://www.fspo.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "transport-driving",
+      "name": "Driving, vehicles and transport",
+      "topics": [
+        "driving licences",
+        "vehicle registration",
+        "insurance",
+        "road rules",
+        "public transport"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Road Safety Authority",
+          "url": "https://www.rsa.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "National Driver Licence Service",
+          "url": "https://www.ndls.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Transport for Ireland",
+          "url": "https://www.transportforireland.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "business-self-employment",
+      "name": "Business and self-employment",
+      "topics": [
+        "sole traders",
+        "company formation",
+        "tax registration",
+        "employment of staff",
+        "licensing",
+        "business supports"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Companies Registration Office",
+          "url": "https://www.cro.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Revenue",
+          "url": "https://www.revenue.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Local Enterprise Offices",
+          "url": "https://www.localenterprise.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "justice-policing-courts",
+      "name": "Justice, policing and courts",
+      "topics": [
+        "Garda contacts",
+        "criminal process",
+        "courts",
+        "legal aid",
+        "civil disputes",
+        "victims support"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Courts Service",
+          "url": "https://www.courts.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "An Garda Síochána",
+          "url": "https://www.garda.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Legal Aid Board",
+          "url": "https://www.legalaidboard.ie/",
+          "status": "needs-review"
+        }
+      ]
+    },
+    {
+      "id": "data-protection-complaints",
+      "name": "Data protection, privacy and public complaints",
+      "topics": [
+        "GDPR rights",
+        "access requests",
+        "data complaints",
+        "ombudsman complaints",
+        "public-service reviews"
+      ],
+      "sourceStartingPoints": [
+        {
+          "publisher": "Data Protection Commission",
+          "url": "https://www.dataprotection.ie/",
+          "status": "needs-review"
+        },
+        {
+          "publisher": "Office of the Ombudsman",
+          "url": "https://www.ombudsman.ie/",
+          "status": "needs-review"
+        }
+      ]
+    }
+  ]
+}
