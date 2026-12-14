@@ -16,7 +16,7 @@
   "🧭 Clear next steps": "🧭 Pași clari",
   "🔗 Official links": "🔗 Linkuri oficiale",
   "THE ARRIVAL CREW": "ECHIPA DE BUN VENIT",
-  "Four characters. One big welcome. ☘️": "Patru personaje. O primire călduroasă. ☘️",
+  "Three characters. One big welcome. ☘️": "Trei personaje. O primire călduroasă. ☘️",
   "Your friendly guide": "Ghidul tău prietenos",
   "New arrival": "Nou-venit",
   "Curious and prepared": "Curioasă și pregătită",
