@@ -401,7 +401,7 @@ test("catalogue retrieves GP out-of-hours urgent care and excludes routine repea
   const results = engine.search("My GP is closed and I need an urgent doctor tonight", catalogue.records, { today: "2026-12-14" });
   assert.ok(results.some(item => item.id === "health-gp-out-of-hours-urgent-care"));
   const record = catalogue.records.find(item => item.id === "health-gp-out-of-hours-urgent-care");
-  assert.match(record.content, /appointment-only/); assert.match(record.content, /repeat prescriptions/);
+  assert.match(record.content, /not a walk-in service/); assert.match(record.content, /repeat prescriptions/);
 });
 
 test("catalogue retrieves emergency department triage and emergency call guidance", () => {
