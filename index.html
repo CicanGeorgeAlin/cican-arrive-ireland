@@ -82,6 +82,11 @@
           <div><h2 id="chat-title"><span data-i18n="Let's get you started">Let's get you started</span></h2><p><span class="online-dot"></span> <span data-i18n="Your Ireland arrival buddy">Your Ireland arrival buddy</span></p></div>
           <span class="chat-tag"><span data-i18n="NO ACCOUNT NEEDED">NO ACCOUNT NEEDED</span></span>
         </div>
+        <div class="chat-mode-switch" role="group" aria-label="Choose a conversation mode">
+          <button id="arrival-mode-button" type="button" aria-pressed="true">Arrival Journey</button>
+          <button id="ask-ai-mode-button" type="button" aria-pressed="false">Ask CICAN AI</button>
+        </div>
+        <div id="arrival-mode-panel">
         <div id="progress-wrap" class="progress-wrap" hidden>
           <div class="progress-meta"><span id="progress-label">Your journey</span><span id="progress-count">1 / 5</span></div>
           <div class="progress-track"><div id="progress-bar"></div></div>
@@ -107,6 +112,33 @@
           <button id="send-button" class="send-button" type="submit" disabled><span data-i18n="Send ↗">Send ↗</span></button>
         </form>
         <p id="voice-status" class="voice-status" role="status" data-i18n="You can use the buttons, type, or try the microphone.">You can use the buttons, type, or try the microphone.</p>
+        </div>
+        <section id="ask-ai-panel" class="ask-ai-panel" hidden aria-label="Ask CICAN AI">
+          <div id="ai-conversation" class="ai-conversation" aria-live="polite">
+            <div class="ai-message-row">
+              <div class="ai-portrait ai-portrait-cican" role="img" aria-label="CICAN founder portrait"></div>
+              <div class="ai-message">
+                <strong>CICAN</strong>
+                <p>Ask me a question about Irish law or public services. I'll look for reviewed evidence and introduce the relevant specialist when I can.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ai-suggestions" aria-label="Suggested questions">
+            <button type="button" data-ai-query="I have a question about Dublin City Council housing services">Council & housing</button>
+            <button type="button" data-ai-query="What are my employment rights in Ireland?">Employment rights</button>
+            <button type="button" data-ai-query="How do I access a GP and medical card?">Health services</button>
+            <button type="button" data-ai-query="I need information about Garda procedures">Garda procedures</button>
+          </div>
+          <form id="ai-chat-input-form" class="ai-chat-input-row" autocomplete="off">
+            <label class="sr-only" for="ai-chat-input">Ask CICAN AI a question</label>
+            <input id="ai-chat-input" type="text" maxlength="600" placeholder="Ask a question about Ireland…">
+            <button id="ai-send-button" type="submit" disabled>Ask ↗</button>
+          </form>
+          <div class="ai-panel-footer">
+            <p id="ai-chat-status" role="status">Evidence search preview · Only reviewed, in-date sources can support an answer.</p>
+            <button id="ai-clear-button" type="button">Clear conversation</button>
+          </div>
+        </section>
       </section>
 
 
@@ -157,5 +189,8 @@
   <script src="./i18n.js" defer></script>
   <script src="./app.js" defer></script>
   <script src="./cican-character-system.js" defer></script>
+  <script src="./cican-ai-engine.js" defer></script>
+  <script src="./cican-ai-chat.js" defer></script>
+  <link rel="stylesheet" href="./cican-ai-chat.css">
 </body>
 </html>
