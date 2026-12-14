@@ -131,6 +131,7 @@ test("catalogue retrieves DPC subject-access guidance with the qualified respons
   const results = engine.search("How can I request a copy of my personal data from an organisation?", catalogue.records, { today: "2026-12-14" });
   assert.ok(results.some(item => item.id === "data-protection-subject-access-request"));
   const record = catalogue.records.find(item => item.id === "data-protection-subject-access-request");
+  assert.match(record.plainLanguageSummary, /within one month/);
   assert.match(record.content, /within one month/);
   assert.match(record.content, /two further months/);
   assert.match(record.content, /rights and freedoms/);
