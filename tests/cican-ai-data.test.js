@@ -43,7 +43,7 @@ test("CICAN AI plan preserves retrieval-first and no-unreviewed-answer rules", (
 test("published knowledge records are unique, attributed and traceable", () => {
   const registry = readJson("data/knowledge-domains.json");
   const catalogue = readJson("data/knowledge-base.json");
-  assert.ok(catalogue.records.length >= 37);
+  assert.ok(catalogue.records.length >= 41);
   const domainIds = new Set(registry.domains.map(domain => domain.id));
   const recordIds = catalogue.records.map(record => record.id);
   assert.equal(recordIds.length, new Set(recordIds).size, "record IDs must be unique");

@@ -1697,6 +1697,186 @@
         "The policy states the adult is presumed to have capacity and decision support should be provided where needed.",
         "The HSE distinguishes nominated contact and ICE roles from legal decision-making authority."
       ]
+    },
+    {
+      "id": "health-gp-out-of-hours-urgent-care",
+      "domain": "healthcare-hse",
+      "topics": [
+        "GP out of hours",
+        "out of hours doctor",
+        "urgent GP appointment",
+        "GP surgery closed",
+        "after hours medical help",
+        "repeat prescription out of hours",
+        "triage nurse",
+        "out of hours cost"
+      ],
+      "title": "GP out-of-hours services: urgent care when your surgery is closed",
+      "plainLanguageSummary": "Contact a GP out-of-hours service when your GP surgery is closed and you urgently need a GP. The service is appointment-only after telephone triage and is not for routine repeat prescriptions, test results or medical certificates.",
+      "content": "The HSE says a GP out-of-hours service is for urgent GP care when the person's own GP surgery is closed. It is available for all ages, but it is not a walk-in service: people should phone the local service and a triage nurse will call back to assess the issue and advise what to do. The next step may be telephone advice, an appointment, a direction to an emergency department or injury unit, or an ambulance or home visit. If unsure which local service to contact, the HSE advises phoning the person's own GP surgery outside opening hours; its recorded message should provide the local service details. GP out-of-hours is not for routine care such as repeat prescriptions, test results, medical certificates or employment medicals. The HSE says the service is free when a valid medical card or GP visit card is shown; otherwise a fee is charged. For a serious injury or life-threatening emergency, use the emergency department or call 112/999 as appropriate rather than waiting for routine out-of-hours triage.",
+      "whatThisDoesNotEstablish": [
+        "It does not identify the correct local provider, opening hours or current fee for a particular address.",
+        "It does not replace emergency services when a life is at risk or urgent medical attention is needed immediately.",
+        "It does not guarantee an appointment; the triage nurse decides the appropriate next step.",
+        "It does not provide routine repeat prescriptions or test results."
+      ],
+      "source": {
+        "title": "When to go to a GP out of hours",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/emergencies/when-to-go-to-a-gp-out-of-hours/",
+        "pinpoint": "Urgent care when GP surgery closed; telephone triage; appointment-only; routine services excluded; medical-card and GP-visit-card fee rule"
+      },
+      "legalReferences": [],
+      "relatedRecordIds": [
+        "health-under-eight-gp-visit-card-registration",
+        "health-gp-cannot-find-accepting-doctor"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE GP out-of-hours guidance on 2026-12-14; page last reviewed 27 September 2024.",
+        "The HSE states the service is appointment-only and not for routine repeat prescriptions, test results, medical certificates or employment medicals.",
+        "Emergency advice is separated from routine out-of-hours GP triage."
+      ]
+    },
+    {
+      "id": "health-emergency-department-triage-and-when-to-attend",
+      "domain": "healthcare-hse",
+      "topics": [
+        "emergency department",
+        "ED",
+        "A&E",
+        "hospital emergency",
+        "triage",
+        "call 112 999",
+        "serious illness",
+        "life threatening",
+        "waiting time ED"
+      ],
+      "title": "Hospital emergency departments: when to attend and how triage works",
+      "plainLanguageSummary": "HSE emergency departments are open 24/7 for serious illness and injury. Patients are prioritised by clinical urgency, not arrival order; call 112 or 999 when a life is at risk.",
+      "content": "The HSE says emergency departments are open 24 hours a day, 365 days a year and deal with life-threatening emergencies. Call 112 or 999 for an ambulance if someone is seriously ill or injured and their life is at risk. On arrival, register at reception and a triage nurse assesses how urgently the person needs care. People with the most urgent needs are seen first, so arrival order does not determine the queue and less urgent patients may wait a long time. Tell staff immediately if the condition changes or gets worse while waiting. The HSE advises bringing, if possible, the GP's name and address, referral letter, current medicines, allergy and medical-condition list, and glasses or hearing aids. If the person has difficulty speaking or communicating, bring someone who can help if possible; an interpreter can be arranged but there may be a wait. Some Dublin emergency departments see adults only and some see children only; outside Dublin, children can attend any ED according to the HSE page. For less serious injuries, an injury unit may be appropriate; for less urgent illness, contact a GP or GP out-of-hours service. Ambulance arrival does not guarantee faster treatment; clinical urgency determines priority.",
+      "whatThisDoesNotEstablish": [
+        "It does not diagnose a condition or decide whether a specific person should attend a particular hospital.",
+        "It does not provide live waiting times or guarantee a time to be assessed.",
+        "It does not mean all Dublin EDs treat every age group; check the hospital's age limits before travel where safe to do so.",
+        "It does not replace calling 112/999 when a life is at risk."
+      ],
+      "source": {
+        "title": "The emergency department (ED)",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/emergencies/the-emergency-department-ed/",
+        "pinpoint": "24/7 opening; emergency symptoms; triage priority; waiting based on urgency and workload; Dublin adult/child ED distinctions; what to bring; alternatives for less serious conditions"
+      },
+      "legalReferences": [],
+      "relatedRecordIds": [
+        "health-gp-out-of-hours-urgent-care",
+        "health-injury-unit-eligibility-and-limits"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE Emergency Department guidance on 2026-12-14.",
+        "The HSE page gives examples of emergency symptoms and explains that triage priority depends on clinical urgency.",
+        "Dublin age limits vary by hospital; check the HSE emergency-care finder or the hospital before travel if it is safe to do so."
+      ]
+    },
+    {
+      "id": "health-injury-unit-eligibility-and-limits",
+      "domain": "healthcare-hse",
+      "topics": [
+        "injury unit",
+        "minor injury",
+        "broken bone",
+        "dislocation",
+        "minor burn",
+        "x ray injury unit",
+        "injury unit children age",
+        "ED alternative"
+      ],
+      "title": "Injury units: suitable injuries, age limits and when to use an ED",
+      "plainLanguageSummary": "HSE injury units treat recent, non-life-threatening injuries unlikely to need hospital admission, such as many broken bones, dislocations and minor burns. They do not replace an ED for serious head, spine, chest, abdominal or pelvic injuries.",
+      "content": "The HSE says injury units treat recent injuries that are not life-threatening and are unlikely to require hospital admission. Examples include many broken bones, dislocations and minor burns; services may include X-rays, plaster casts and wound care. No appointment is needed. A GP referral or transfer from an emergency department may be possible, and the HSE says a person referred by a GP does not pay a fee. If an injury unit cannot treat the problem, staff will direct the person to the appropriate service and can refer directly to an ED when necessary. The HSE says to attend an emergency department rather than an injury unit for injuries to the chest, abdomen or pelvis and serious head or spine injuries. Most injury units treat people aged over five, but some have higher age limits and some may not treat children under five; check the specific unit's age limit before attending. Injury units do not treat medical illnesses such as fever, seizures or respiratory symptoms in children, or several other categories listed by the HSE. If urgent medical attention is needed or a life is at risk, call 112 or 999 for an ambulance.",
+      "whatThisDoesNotEstablish": [
+        "It does not confirm that a particular injury unit is open, accepts a particular age or can treat a specific injury at a given time.",
+        "It does not provide a diagnosis or substitute for emergency assessment of a serious injury.",
+        "It does not mean all broken bones or burns are appropriate for an injury unit; severity and injury type matter.",
+        "It does not guarantee that every service at every injury unit is identical."
+      ],
+      "source": {
+        "title": "When to visit an injury unit",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/emergencies/when-to-visit-an-injury-unit/",
+        "pinpoint": "Recent non-life-threatening injuries; no appointment; examples of treatment; injuries that require ED; children's age limits and exclusions"
+      },
+      "legalReferences": [],
+      "relatedRecordIds": [
+        "health-emergency-department-triage-and-when-to-attend",
+        "health-gp-out-of-hours-urgent-care"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE injury-unit guidance on 2026-12-14.",
+        "Age limits vary between units; HSE says most treat people over five and some have higher limits.",
+        "The HSE identifies chest, abdominal, pelvic and serious head or spine injuries as ED cases rather than injury-unit cases."
+      ]
+    },
+    {
+      "id": "health-hospital-appointment-cancellation-and-waiting-list",
+      "domain": "healthcare-hse",
+      "topics": [
+        "hospital appointment cancellation",
+        "missed hospital appointment",
+        "cancel appointment",
+        "reschedule clinic",
+        "waiting list removal",
+        "cannot attend appointment",
+        "outpatient appointment"
+      ],
+      "title": "If you cannot attend a hospital appointment: contact the clinic",
+      "plainLanguageSummary": "If you cannot attend a hospital appointment, contact the clinic using the number on your appointment letter before the appointment. Depending on hospital policy, failing to cancel may result in removal from the waiting list.",
+      "content": "The HSE advises patients who cannot attend an appointment to contact the clinic before the appointment, using the phone number on the appointment letter. The clinic will do its best to offer a new appointment. The HSE warns that if a patient does not contact the clinic to cancel, it can waste staff time and increase waiting times for other patients. For a hospital appointment, depending on the hospital's policy, the patient may be removed from the waiting list if they do not cancel; the patient's GP will be informed if this happens. The HSE Health App may display appointment information for participating services, and appointment changes can update in the app if notifications are enabled. However, the HSE says the app cannot be used to cancel or reschedule an appointment; patients must phone the service. This guidance is about notifying the clinic and does not establish a universal national re-referral or reinstatement process if someone has already been removed from a waiting list. Contact the hospital and GP promptly if this has happened.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee a replacement appointment or a particular waiting-list position.",
+        "It does not say every hospital uses the same cancellation or removal policy.",
+        "It does not provide a universal process or deadline for reinstatement after removal from a waiting list.",
+        "It does not allow cancellation or rescheduling through the HSE Health App."
+      ],
+      "source": {
+        "title": "Preparing for a healthcare appointment; About your HSE Health App",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/services/prepare-appointment/",
+        "pinpoint": "Contact clinic before appointment; clinic will try to reschedule; depending on hospital policy a patient may be removed from waiting list if they do not cancel; GP informed"
+      },
+      "legalReferences": [],
+      "relatedRecordIds": [
+        "health-hse-your-service-your-say-complaints",
+        "health-emergency-department-triage-and-when-to-attend"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE appointment-preparation and HSE Health App guidance on 2026-12-14.",
+        "The HSE qualifies waiting-list removal as dependent on the hospital's policy; the record does not state it is automatic.",
+        "The HSE Health App can display appointment information for participating services but cannot cancel or reschedule appointments."
+      ]
     }
   ]
 }

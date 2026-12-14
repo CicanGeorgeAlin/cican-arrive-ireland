@@ -393,3 +393,40 @@ test("catalogue retrieves HSE consent rules and does not assign authority to nex
   const record = catalogue.records.find(item => item.id === "health-consent-to-treatment-and-decision-making");
   assert.match(record.content, /no one can give or refuse consent/); assert.match(record.content, /nominated contact person/);
 });
+
+
+test("catalogue retrieves GP out-of-hours urgent care and excludes routine repeat prescriptions", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My GP is closed and I need an urgent doctor tonight", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-gp-out-of-hours-urgent-care"));
+  const record = catalogue.records.find(item => item.id === "health-gp-out-of-hours-urgent-care");
+  assert.match(record.content, /appointment-only/); assert.match(record.content, /repeat prescriptions/);
+});
+
+test("catalogue retrieves emergency department triage and emergency call guidance", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How does triage work in an emergency department?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-emergency-department-triage-and-when-to-attend"));
+  const record = catalogue.records.find(item => item.id === "health-emergency-department-triage-and-when-to-attend");
+  assert.match(record.content, /112 or 999/); assert.match(record.content, /seen first/);
+});
+
+test("catalogue retrieves injury-unit limits and serious-injury ED exclusions", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Can I go to an injury unit for a broken bone?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-injury-unit-eligibility-and-limits"));
+  const record = catalogue.records.find(item => item.id === "health-injury-unit-eligibility-and-limits");
+  assert.match(record.content, /serious head or spine injuries/); assert.match(record.content, /age limit/);
+});
+
+test("catalogue retrieves hospital appointment cancellation and waiting-list caveat", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I cannot attend my hospital appointment. How do I cancel?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-hospital-appointment-cancellation-and-waiting-list"));
+  const record = catalogue.records.find(item => item.id === "health-hospital-appointment-cancellation-and-waiting-list");
+  assert.match(record.content, /depending on the hospital's policy/); assert.match(record.content, /cannot be used to cancel/);
+});

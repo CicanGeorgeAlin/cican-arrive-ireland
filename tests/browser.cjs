@@ -258,6 +258,18 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const consentEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(consentEvidence, /HSE Consent Policy/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("My GP is closed and I need an urgent doctor tonight");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const outOfHoursEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(outOfHoursEvidence, /When to go to a GP out of hours/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("How does triage work in an emergency department?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const triageEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(triageEvidence, /The emergency department/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);
