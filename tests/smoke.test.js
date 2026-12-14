@@ -106,6 +106,15 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
 });
 
 
+test("Student checklist distinguishes Stamp 2 and Stamp 2A work conditions", () => {
+  const app = read("app.js");
+  assert.match(app, /eligible non-EEA students with valid Stamp 2/);
+  assert.match(app, /20 hours per week during term and 40 hours during the specified holiday periods/);
+  assert.match(app, /Stamp 2A does not permit work/);
+  assert.match(app, /generally not permitted to bring family members as dependants/);
+  assert.match(app, /frequently-asked-questions-for-students/);
+});
+
 test("HSE checklist distinguishes GP Visit Cards and Medical Cards", () => {
   const app = read("app.js");
   assert.match(app, /A GP Visit Card covers GP visits, but you still pay for medicines/);
