@@ -145,17 +145,21 @@ test("Revenue first-job registration responsibilities are accurately explained",
   assert.match(app, /Your employer registers later jobs/);
 });
 
-test("CICAN hosts the conversation and newcomers interject before the official checkpoint", () => {
+test("CICAN hosts a three-character conversation with one newcomer and selective Garda checkpoints", () => {
   const app = read("app.js");
+  const index = read("index.html");
   assert.match(app, /const speaker = "cican"/);
-  assert.match(app, /newcomerDialogue/);
+  assert.match(app, /arrivalDialogue/);
+  assert.match(app, /gardaCheckpoint/);
   assert.match(app, /official information checkpoint/);
   assert.match(app, /fictional Garda information character, not a real officer/);
   assert.match(app, /"tourist-green"/);
-  assert.match(app, /"tourist-yellow"/);
-  assert.match(app, /addMessage\(newcomerDialogue\[1\], "bot", newcomerDialogue\[0\]\)/);
+  assert.doesNotMatch(app, /newcomerDialogue/);
+  assert.doesNotMatch(app, /"tourist-yellow"/);
+  assert.match(index, /Three characters/);
+  assert.equal((index.match(/class="cast-card"/g) || []).length, 3);
+  assert.equal((index.match(/class="character-avatar tourist-green"/g) || []).length, 1);
 });
-
 
 test("child arrival guidance covers evidence-based vaccine catch-up and Child Benefit conditions", () => {
   const app = read("app.js");
