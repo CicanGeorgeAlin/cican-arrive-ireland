@@ -265,11 +265,23 @@ async function main() {
     await answer("Arriving soon");
     await answer("I have a place");
     await answer("I have a job");
+    const firstTask = page.locator('.task input[data-plan-check]').first();
+    await firstTask.check();
+    const mobileType = await page.evaluate(() => ({
+      message: parseFloat(getComputedStyle(document.querySelector(".message")).fontSize),
+      taskDescription: parseFloat(getComputedStyle(document.querySelector(".task small")).fontSize),
+      taskLink: parseFloat(getComputedStyle(document.querySelector(".task a")).fontSize)
+    }));
+    assert.ok(mobileType.message >= 16, "mobile chat text should be at least 16px");
+    assert.ok(mobileType.taskDescription >= 14, "mobile checklist descriptions should be at least 14px");
+    assert.ok(mobileType.taskLink >= 14, "mobile checklist links should be at least 14px");
     await page.locator(".save-plan-button").click();
     assert.match(await page.locator(".progress-dashboard-status").innerText(), /Last saved on this device/);
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.locator(".result-card").waitFor({ state: "visible" });
     assert.match(await page.locator("#conversation").innerText(), /Your saved plan has been restored/);
+    assert.equal(await page.locator('.task input[data-plan-check]').first().isChecked(), true,
+      "checked checklist tasks should survive reload");
     await page.locator(".clear-plan-button").click();
     assert.match(await page.locator(".progress-dashboard-status").innerText(), /Saved plan cleared/);
 
@@ -317,6 +329,9 @@ async function main() {
     });
     assert.ok(dimensions.scrollWidth <= dimensions.width + 1,
       "mobile page should not overflow horizontally: " + JSON.stringify(dimensions));
+    await page.setViewportSize({ width: 320, height: 740 });
+    const narrow = await page.evaluate(() => ({ width: document.documentElement.clientWidth, scrollWidth: document.documentElement.scrollWidth }));
+    assert.ok(narrow.scrollWidth <= narrow.width + 1, "320px layout should not overflow horizontally: " + JSON.stringify(narrow));
 
     // Legal pages load and are available from the offline cache
     await page.goto(base + "privacy.html", { waitUntil: "domcontentloaded" });
