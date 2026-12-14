@@ -136,3 +136,39 @@ test("catalogue retrieves DPC subject-access guidance with the qualified respons
   assert.match(record.content, /two further months/);
   assert.match(record.content, /rights and freedoms/);
 });
+
+
+test("catalogue retrieves PPS application guidance and prevents duplicate/jobseeker misconceptions", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Do I need a PPS Number if I am only looking for work?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "pps-number-when-and-how-to-apply"));
+  const record = catalogue.records.find(item => item.id === "pps-number-when-and-how-to-apply");
+  assert.match(record.content, /only looking for work/);
+  assert.match(record.content, /Returning to Ireland/);
+  assert.match(record.content, /in-person PPS Number appointment/);
+});
+
+test("catalogue retrieves Child Benefit and distinguishes it from automatic eligibility", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I apply for Child Benefit after moving to Ireland with my children?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "family-child-benefit-overview-and-application"));
+  const record = catalogue.records.find(item => item.id === "family-child-benefit-overview-and-application");
+  assert.match(record.content, /verified MyGovID/);
+  assert.match(record.content, /Habitual Residence Condition/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not determine/);
+});
+
+test("catalogue retrieves the five-factor Habitual Residence Condition overview", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("What is the Habitual Residence Condition for social welfare?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "social-protection-habitual-residence-condition-overview"));
+  const record = catalogue.records.find(item => item.id === "social-protection-habitual-residence-condition-overview");
+  assert.match(record.content, /five factors/);
+  assert.match(record.content, /right to live in the State/);
+});

@@ -505,6 +505,149 @@
         "The DPC recommends written requests where practical but confirms that GDPR does not prescribe one mandatory method.",
         "The one-month response period can be extended by up to two further months in qualifying cases, with notice and reasons given within the initial month."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "pps-number-when-and-how-to-apply",
+      "domain": "tax-pps-revenue",
+      "topics": [
+        "PPS number",
+        "PPSN",
+        "Personal Public Service Number",
+        "apply for PPS",
+        "need a PPS number",
+        "returning to Ireland",
+        "existing PPS number",
+        "looking for work",
+        "starting a job",
+        "child PPS number",
+        "MyWelfare",
+        "MyGovID"
+      ],
+      "title": "PPS Numbers: when an application is needed and how to apply",
+      "plainLanguageSummary": "MyWelfare says you can apply for a PPS Number only if you need one for access to a public service, have not been issued one before and can give a valid reason. Looking for work alone is not a valid reason. Returning residents should check for an existing number before applying.",
+      "content": "The Department of Social Protection's MyWelfare PPS Number service says a PPS Number is a unique reference used to access social welfare benefits, public services and information in Ireland. An applicant must not have been issued a PPS Number before and must have a valid reason for needing one to access a public service. The page gives starting a job and paying tax as an example; it explicitly says a person does not need a PPS Number if they are only looking for work. A parent may apply for a child where the child needs a PPS Number for a public-service reason, for example to start school. A person returning to Ireland may already have a PPS Number and should check existing records before applying again. MyWelfare lists documents where an existing number may appear, including a Public Services Card, medical or GP visit card, European Health Insurance Card, Department or Revenue letters and Irish payslips. If the number cannot be found, the page directs people to their local Intreo Centre or Social Welfare Branch Office. The online application requires a basic MyGovID account. Residents must attend an in-person PPS Number appointment; a child for whom an application is made must also attend. The applicant books the appointment during the online process and receives a list of documents to bring. The application is not processed immediately at the appointment; further checks follow and, if successful, the number is posted later.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a particular person needs a PPS Number for a specific service; the relevant public body should confirm its requirement.",
+        "It does not provide a route for obtaining a second PPS Number where a person already has one.",
+        "It does not promise that an application will be approved or give a fixed processing time.",
+        "It does not replace the live MyWelfare document checklist or the instructions in an appointment notification."
+      ],
+      "source": {
+        "title": "Personal Public Service (PPS) Number",
+        "publisher": "Department of Social Protection — MyWelfare",
+        "sourceType": "official_service",
+        "url": "https://services.mywelfare.ie/en/topics/identity-services/personal-public-service-pps-number/",
+        "pinpoint": "Who can apply; existing PPS Numbers; MyGovID; in-person appointment and post-appointment checks"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the live MyWelfare service page on 2026-12-14.",
+        "Do not tell a jobseeker to apply solely because they are looking for work; the service page explicitly excludes this as a reason.",
+        "Returning residents should check for an existing number before any new application.",
+        "Do not collect PPS numbers or identity documents in CICAN chat; use the official MyWelfare service."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "family-child-benefit-overview-and-application",
+      "domain": "family-children-education",
+      "topics": [
+        "Child Benefit",
+        "child benefit application",
+        "family payment",
+        "parent",
+        "guardian",
+        "children",
+        "child born abroad",
+        "child joined family",
+        "move to Ireland with children",
+        "MyWelfare",
+        "verified MyGovID",
+        "habitual residence",
+        "EEA family benefit"
+      ],
+      "title": "Child Benefit: basic scope, residency checks and application route",
+      "plainLanguageSummary": "Child Benefit is a monthly payment for qualifying children. The Department's MyWelfare service says applicants need a verified MyGovID account. Eligibility is not automatic: the Department applies the relevant residence and social-security rules, which can differ according to the applicant's circumstances.",
+      "content": "The Department of Social Protection's MyWelfare service describes Child Benefit as a monthly payment for parents or guardians of children aged 16 and under. It says payment can continue until a child turns 19 where the child is in full-time education or training, or has a disability and cannot support themselves financially. The service lists parents or guardians as applicants and says non-EU citizens who are legally working in the State may qualify where their child is also resident here. The service page says a verified MyGovID account is required to apply online and that the application asks about the applicant's details, address, children, relationship status, bank details and residency status. The Department's operational guidelines state that the applicant must satisfy the applicable qualifying-person and Habitual Residence Condition rules, subject to the interaction with EU social-security coordination rules for relevant EEA workers. Those guidelines also explain that children ordinarily resident in the State may qualify regardless of citizenship where the non-EEA applicant satisfies the relevant conditions. The MyWelfare service page says Child Benefit is started automatically only for subsequent children where the Department has invited the applicant to apply for their first child born in Ireland; the invitation condition matters. Families arriving with a child born abroad should not assume that birth registration or a PPS Number automatically creates a Child Benefit claim. Check the Department's current claim route and submit the application through the official service.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular newcomer satisfies the Habitual Residence Condition, right-to-reside rules or EU social-security coordination rules.",
+        "It does not guarantee payment merely because a child lives in Ireland or has a PPS Number.",
+        "It does not decide which parent or guardian should receive payment in a particular custody or cross-border family situation.",
+        "It does not give a current payment rate; rates and qualifying rules can change.",
+        "It does not replace the Department's decision or current application instructions."
+      ],
+      "source": {
+        "title": "Child Benefit",
+        "publisher": "Department of Social Protection — MyWelfare",
+        "sourceType": "official_service",
+        "url": "https://services.mywelfare.ie/en/topics/parents-children-family/child-benefit/",
+        "pinpoint": "Who can apply; age scope; verified MyGovID; information requested and first-child invitation route"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended",
+        "EU social-security coordination rules where applicable"
+      ],
+      "notes": [
+        "Checked against the live MyWelfare Child Benefit service page on 2026-12-14 and the Department's Operational Guidelines: Child Benefit, last updated 2025-09-03.",
+        "Eligibility for non-Irish citizens and cross-border families can involve residence, right-to-reside and EU coordination rules; this record intentionally does not decide an individual's eligibility.",
+        "Do not assume the first-child invitation process applies to a child born abroad or to every family moving to Ireland.",
+        "Do not collect bank details, PPS numbers or identity documents in CICAN chat."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "social-protection-habitual-residence-condition-overview",
+      "domain": "social-protection",
+      "topics": [
+        "Habitual Residence Condition",
+        "HRC",
+        "habitually resident",
+        "social welfare eligibility",
+        "Child Benefit HRC",
+        "Jobseeker's Allowance HRC",
+        "Carer's Allowance HRC",
+        "right to reside",
+        "centre of interest",
+        "five factors"
+      ],
+      "title": "Habitual Residence Condition: the five factors and right-to-reside check",
+      "plainLanguageSummary": "For certain social welfare payments, the Department considers both whether the applicant has the right to reside with permission to access social welfare services and whether Ireland is their habitual residence. The assessment is fact-specific and considers five statutory factors.",
+      "content": "The Department of Social Protection's operational guidance explains that the Habitual Residence Condition (HRC) is a test applied to specified social welfare payments. The Department says an applicant must have the right to live in the State with permission to access social welfare services and must also show that they are habitually resident. Its guidance lists five factors: (1) the length and continuity of residence in Ireland or another country; (2) the length and purpose of absences from Ireland; (3) the nature and pattern of employment; (4) the applicant's main centre of interest; and (5) the applicant's future intentions as they appear from all the circumstances. The Department describes habitual residence as involving a degree of permanence, regular physical presence and a close association with the country, assessed on the facts. The Child Benefit operational guidelines specifically identify the HRC as relevant to Child Benefit, while explaining that EU social-security coordination rules may affect the assessment for certain EEA workers. The HRC is not a simple minimum-residence-period rule: the Department's guidance describes a multi-factor assessment and does not set a universal number of months that automatically qualifies someone.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether an individual has a right to reside or permission to access a particular payment.",
+        "It does not mean every social welfare payment uses the HRC; it applies to specified schemes and must be checked for the payment concerned.",
+        "It does not establish that a person qualifies or fails based on nationality, employment status or time in Ireland alone.",
+        "It does not replace the Department's current scheme-specific rules, EU coordination rules or a formal decision."
+      ],
+      "source": {
+        "title": "Operational Guidelines: Domiciliary Care Allowance — Habitual Residency Condition",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://www.gov.ie/en/department-of-social-protection/publications/operational-guidelines-domiciliary-care-allowance/",
+        "pinpoint": "Habitual Residency Condition; right to reside and five factors; page last updated 2026-01-30"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "notes": [
+        "Checked against the Department's operational guidance on 2026-12-14; the page was last updated 2026-01-30.",
+        "The Child Benefit Operational Guidelines were also checked; they were last updated 2025-09-03.",
+        "The HRC is a legal and factual assessment, not a calculator or automatic nationality-based result.",
+        "High-stakes or disputed residence decisions should be referred to the Department, an appropriate advice service or a qualified adviser."
+      ]
     }
   ]
 }
