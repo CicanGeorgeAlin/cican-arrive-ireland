@@ -89,7 +89,7 @@ async function main() {
     // Verify the host, newcomer interjections and official information checkpoint.
     const ctaConversation = await page.locator("#conversation").innerText();
     assert.match(ctaConversation, /I'll be your host/);
-    assert.match(ctaConversation, /first payslip and what I need before starting work/);
+    assert.match(ctaConversation, /A job is exciting — but I had questions about PPS Numbers and starting work/);
     assert.match(ctaConversation, /official information checkpoint/);
     assert.match(ctaConversation, /fictional Garda information character, not a real officer/);
     assert.ok(await page.locator("#conversation .character-avatar.tourist-green").count() > 0);
