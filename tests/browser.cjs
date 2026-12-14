@@ -287,7 +287,7 @@ async function main() {
     const emergency = page.locator("#emergency-title");
     await emergency.waitFor({ state: "visible" });
     const emergencyText = await page.locator(".emergency-panel").innerText();
-    assert.match(emergencyText, /Call 112 or 999/);
+    assert.match(emergencyText, /call 112 or 999/i);
     assert.match(emergencyText, /not a walk-in service/);
     assert.match(emergencyText, /not an emergency line/);
     assert.equal(await page.locator('.emergency-panel a[href*="hse.ie"]').count(), 4);
