@@ -25,7 +25,7 @@
   function getSpecialistForTopic(topic) {
     const value = String(topic || "").toLocaleLowerCase();
     const match = specialists.find(item => item.patterns.test(value));
-    return roster.find(item => item.id === (match ? match.id : "rights"));
+    return match ? roster.find(item => item.id === match.id) : null;
   }
   function getSavedAvatar(storage) {
     try {
