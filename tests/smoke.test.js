@@ -106,6 +106,14 @@ test("accommodation guidance distinguishes temporary stays from renting", () => 
 });
 
 
+test("HSE checklist distinguishes GP Visit Cards and Medical Cards", () => {
+  const app = read("app.js");
+  assert.match(app, /A GP Visit Card covers GP visits, but you still pay for medicines/);
+  assert.match(app, /children under 8, people aged 8 to 69, people aged 70 or over/);
+  assert.match(app, /arrival in Ireland does not automatically mean you qualify/);
+  assert.match(app, /medical-cards\/applying\/apply/);
+});
+
 test("Rental checklist explains the deposit cap and written receipt", () => {
   const app = read("app.js");
   assert.match(app, /security deposit of more than one month’s rent/);
