@@ -111,6 +111,12 @@ async function main() {
     const minimumWageEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(minimumWageEvidence, /Workplace Relations Commission/);
     assert.match(minimumWageEvidence, /14\.15|€14\.15/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("[data-ai-query*=faulty]").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const faultyGoodsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(faultyGoodsEvidence, /Competition and Consumer Protection Commission/);
+    assert.match(faultyGoodsEvidence, /30 days/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);

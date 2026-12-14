@@ -108,3 +108,17 @@ test("expanded catalogue retrieves Revenue first-job, tax-certificate and 2026 m
   assert.ok(minimum.some(item => item.id === "employment-national-minimum-wage-2026"));
   assert.equal(minimum[0].reviewedBy, "CICAN editorial source check (AI-assisted)");
 });
+
+
+test("catalogue retrieves CCPC faulty-goods remedies without promising an automatic refund", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Can I get a refund for faulty goods within 30 days?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "consumer-faulty-goods-remedies"));
+  const record = catalogue.records.find(item => item.id === "consumer-faulty-goods-remedies");
+  assert.match(record.content, /within 30 days/);
+  assert.match(record.content, /After 30 days/);
+  assert.match(record.content, /first 12 months/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /six-year guarantee/);
+});

@@ -414,6 +414,51 @@
         "Rates are time-sensitive and this record is due for review on 2027-01-14.",
         "Sectoral Employment Orders and Employment Regulation Orders may set additional or higher terms."
       ]
+    },
+    {
+      "id": "consumer-faulty-goods-remedies",
+      "domain": "consumer-banking-debt",
+      "topics": [
+        "consumer rights",
+        "faulty goods",
+        "faulty product",
+        "refund",
+        "repair",
+        "replacement",
+        "30 day refund",
+        "Consumer Rights Act 2022",
+        "retailer",
+        "proof of purchase"
+      ],
+      "title": "Consumer remedies for faulty goods",
+      "plainLanguageSummary": "The CCPC says that for faulty goods bought from a business, consumers may have a short-term right to a refund within 30 days. After that, repair or replacement is generally the starting remedy, with refunds possible in serious cases or where a remedy cannot be provided.",
+      "content": "The Competition and Consumer Protection Commission (CCPC) explains that consumer rights for faulty goods apply where a product is bought from a business. If a fault arises within 30 days after purchase or delivery, the consumer has a short-term right to terminate the sales contract and receive a full refund, provided they notify the business within that 30-day period. After 30 days, the consumer can generally choose between repair and replacement; a refund may be available if the fault is serious or cannot be repaired, or if repair or replacement cannot be provided in a reasonable time and without significant inconvenience. The CCPC says that where a fault becomes apparent during the first 12 months after purchase or delivery, it is presumed to have existed at the time of delivery, and the business must show otherwise. After the first 12 months, the consumer must prove that the fault existed when the goods were bought or delivered. The CCPC describes remedies as potentially available for up to six years where the product might reasonably be expected to last that long. The seller business, not simply the manufacturer, is the consumer's first point of contact. Different rules apply to goods bought before 29 November 2022.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a specific product is legally faulty or whether a particular remedy is proportionate.",
+        "It does not cover private sales between individuals, services, digital content or every type of consumer contract.",
+        "It does not mean every product automatically has a six-year guarantee; expected durability and the circumstances matter.",
+        "It does not replace checking the Consumer Rights Act 2022 or getting advice about a disputed individual case."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Faulty goods and products — consumer rights",
+        "publisher": "Competition and Consumer Protection Commission",
+        "sourceType": "regulator",
+        "url": "https://www.ccpc.ie/consumer-advice/faulty-products-and-goods",
+        "pinpoint": "30-day short-term right to terminate; repair and replacement; 12-month presumption; six-year durability period"
+      },
+      "legalReferences": [
+        "Consumer Rights Act 2022"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live CCPC guidance page on 2026-12-14.",
+        "The six-year period is not a blanket guarantee; the CCPC qualifies it by the durability reasonably expected of the product.",
+        "The 30-day right requires the consumer to tell the business within the 30-day period."
+      ]
     }
   ]
 }
