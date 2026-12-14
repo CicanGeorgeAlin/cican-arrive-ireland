@@ -87,7 +87,7 @@ async function main() {
     await page.locator('[data-visitor-avatar="man"]').click();
     assert.equal(await page.locator('[data-visitor-avatar="man"]').getAttribute("aria-pressed"), "true");
 
-    // Ask CICAN AI is a second mode inside the same chat card and fails safely without reviewed records.
+    // Ask CICAN AI is a second mode inside the same chat card; it safely returns reviewed RTB evidence when available.
     await page.locator("#ask-ai-mode-button").click();
     await page.locator("#ask-ai-panel").waitFor({ state: "visible" });
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), false);
@@ -95,8 +95,10 @@ async function main() {
     await page.locator("#ai-send-button").click();
     await page.locator("#ai-conversation").getByText("Council & Community Guide", { exact: true }).waitFor({ state: "visible" });
     const aiReply = await page.locator("#ai-conversation").innerText();
-    assert.match(aiReply, /reviewed evidence library for this area is still being built/);
-    assert.equal(await page.locator(".ai-evidence-card").count(), 0);
+    assert.match(aiReply, /I found reviewed CICAN information/);
+    assert.match(aiReply, /Residential Tenancies Board/);
+    assert.ok(await page.locator("#ai-conversation .ai-evidence-card").count() >= 1);
+    assert.match(aiReply, /28 days/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("How much annual leave do employees get in Ireland?");
     await page.locator("#ai-send-button").click();
