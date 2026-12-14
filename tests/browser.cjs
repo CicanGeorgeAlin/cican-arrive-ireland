@@ -246,6 +246,18 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const gpAccessEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(gpAccessEvidence, /GPs who accept medical cards or GP visit cards/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("How much do I pay for medicines under the Drugs Payment Scheme?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const dpsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(dpsEvidence, /Drugs Payment Scheme card/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("Can my next of kin consent to medical treatment for me?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const consentEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(consentEvidence, /HSE Consent Policy/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);

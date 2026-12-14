@@ -356,3 +356,40 @@ test("catalogue retrieves HSE support after three medical-card GP refusals", () 
   const record = catalogue.records.find(item => item.id === "health-gp-cannot-find-accepting-doctor");
   assert.match(record.content, /three GPs/); assert.match(record.content, /will assign a GP/);
 });
+
+
+test("catalogue retrieves DPS cap and residence eligibility without a means test", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How much do I pay for medicines under the Drugs Payment Scheme?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-drugs-payment-scheme-eligibility-and-cap"));
+  const record = catalogue.records.find(item => item.id === "health-drugs-payment-scheme-eligibility-and-cap");
+  assert.match(record.content, /€80/); assert.match(record.content, /no means test/); assert.match(record.content, /at least one year/);
+});
+
+test("catalogue retrieves medical card prescription charges and family cap", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("What are the prescription charges on a medical card?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-medical-card-prescription-charges"));
+  const record = catalogue.records.find(item => item.id === "health-medical-card-prescription-charges");
+  assert.match(record.content, /€1.50/); assert.match(record.content, /€15 per month/); assert.match(record.content, /family certificate/);
+});
+
+test("catalogue retrieves LTI specified-condition scope and application evidence", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Can I get free medicine for epilepsy through the Long-Term Illness Scheme?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-long-term-illness-scheme-conditions-and-application"));
+  const record = catalogue.records.find(item => item.id === "health-long-term-illness-scheme-conditions-and-application");
+  assert.match(record.content, /Epilepsy/); assert.match(record.content, /no means test/); assert.match(record.content, /unrelated conditions/);
+});
+
+test("catalogue retrieves HSE consent rules and does not assign authority to next of kin", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Can my next of kin consent to medical treatment for me?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-consent-to-treatment-and-decision-making"));
+  const record = catalogue.records.find(item => item.id === "health-consent-to-treatment-and-decision-making");
+  assert.match(record.content, /no one can give or refuse consent/); assert.match(record.content, /nominated contact person/);
+});

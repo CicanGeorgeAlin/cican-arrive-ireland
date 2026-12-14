@@ -1511,6 +1511,192 @@
         "Checked against HSE GP participation guidance and Under 8s GP visit card guidance on 2026-12-14.",
         "The three-refusal assignment statement is explicitly about a person applying for a medical card; avoid extending it beyond the HSE wording."
       ]
+    },
+    {
+      "id": "health-drugs-payment-scheme-eligibility-and-cap",
+      "domain": "healthcare-hse",
+      "topics": [
+        "Drugs Payment Scheme",
+        "DPS card",
+        "€80 monthly cap",
+        "prescription costs",
+        "family DPS",
+        "no medical card",
+        "one year residence"
+      ],
+      "title": "Drugs Payment Scheme: monthly cap and who can apply",
+      "plainLanguageSummary": "The HSE Drugs Payment Scheme limits a registered person's or eligible family's cost of approved prescribed medicines and specified items to €80 per calendar month. There is no means test; applicants must live in Ireland and intend to stay at least one year.",
+      "content": "The HSE says anyone living in the Republic of Ireland who intends to live here for at least one year can apply for a Drugs Payment Scheme card. There is no means test. A registered individual or eligible family pays no more than €80 in a calendar month for approved prescribed drugs and medicines and specified items, including rental costs for CPAP machines and oxygen. The HSE recommends applying for all eligible family members if the household wants the shared family cap. The HSE defines a family as an adult, their partner, children under 18, and children aged 18 to 23 in full-time education; it also includes certain adult children unable to maintain themselves because of a physical disability, intellectual disability or mental health difficulty, with a medical report. Anyone over 18 who is not in full-time education must apply for their own card. The HSE says a DPS card is also needed to receive free prescribed HRT if the person does not have a medical card. Apply online for the quickest route. If a cardholder paid more than €80 in a calendar month, they may be entitled to a refund. This is a cap on approved scheme items, not a promise that every medicine or over-the-counter product is covered.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every medicine, over-the-counter product or pharmacy purchase is included in the scheme.",
+        "It does not provide a means-tested benefit; the HSE says there is no means test for DPS.",
+        "It does not determine whether a particular family member meets the HSE definition or whether an item is approved.",
+        "It does not mean a person with a medical card should automatically use DPS instead of medical-card prescription arrangements."
+      ],
+      "source": {
+        "title": "Drugs Payment Scheme card",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/services/schemes-allowances/drugs-payment-scheme/card/",
+        "pinpoint": "€80 monthly cap; approved items; residence intention of at least one year; no means test; HSE family definition; adult child exception; refunds; HRT provision"
+      },
+      "legalReferences": [
+        "Health Act 1970, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-medical-card-application-process",
+        "health-medical-card-reassessment-and-appeal"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE Drugs Payment Scheme card page on 2026-12-14.",
+        "The HSE page lists approved prescribed drugs and medicines and certain rental costs; the record deliberately does not imply all products are covered.",
+        "The €80 cap is monthly and applies to eligible registered members under the HSE scheme rules."
+      ]
+    },
+    {
+      "id": "health-medical-card-prescription-charges",
+      "domain": "healthcare-hse",
+      "topics": [
+        "medical card prescription charge",
+        "€1.50 prescription",
+        "over 70 prescription charge",
+        "monthly prescription cap",
+        "family certificate",
+        "pharmacy prescription charges"
+      ],
+      "title": "Prescription charges for medical-card holders",
+      "plainLanguageSummary": "The HSE lists a per-item prescription charge and a monthly cap for medical-card holders: €1.50 per item up to €15 per month under age 70, and €1 per item up to €10 per month over age 70. A family certificate helps pharmacies apply the cap.",
+      "content": "The HSE states that medical-card holders pay a prescription charge for each item: €1.50 per item for people under 70, up to a maximum of €15 per month for each person or family; and €1 per item for people over 70, up to a maximum of €10 per month for each person or family. The HSE says it arranges annual refunds for people who paid above the monthly limit. To help a pharmacy apply the family monthly limit, register for a family certificate and give it to the pharmacist; the certificate lists family members. The HSE page also lists exceptions and separate arrangements: no prescription charges for certain children in care with medical cards; international protection applicants living solely on a direct provision payment do not pay these charges; no prescription charge for methadone; and the charge does not apply to items supplied under the Long Term Illness Scheme, Drugs Payment Scheme or private prescriptions. Check the current HSE page before relying on amounts because charges and rules may change.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every medicine is free or that all pharmacy products are covered by a medical card.",
+        "It does not explain eligibility for a medical card or another medicines scheme.",
+        "It does not replace checking whether a medicine is supplied under the medical card, LTI or DPS arrangements.",
+        "It does not guarantee a refund without checking the HSE's refund arrangements and payment history."
+      ],
+      "source": {
+        "title": "Prescription charges for medical card holders",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/prescription-charges/",
+        "pinpoint": "Per-item charges and monthly caps; annual refunds; family certificate; exceptions for children in care, direct provision applicants solely on payment, methadone, LTI, DPS and private prescriptions"
+      },
+      "legalReferences": [
+        "Health Act 1970, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-medical-card-application-process",
+        "health-drugs-payment-scheme-eligibility-and-cap",
+        "health-long-term-illness-scheme"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE prescription charges page on 2026-12-14.",
+        "Amounts reproduced from the HSE page as checked on this date; recheck before use as rates may change.",
+        "The HSE describes family-level monthly limits and recommends a family certificate to help pharmacies apply them."
+      ]
+    },
+    {
+      "id": "health-long-term-illness-scheme-conditions-and-application",
+      "domain": "healthcare-hse",
+      "topics": [
+        "Long-Term Illness Scheme",
+        "LTI card",
+        "free medicines certain conditions",
+        "LTI application",
+        "no means test",
+        "medical report GP consultant",
+        "approved appliances"
+      ],
+      "title": "Long-Term Illness Scheme: covered conditions and application",
+      "plainLanguageSummary": "The HSE Long-Term Illness Scheme provides approved medicines and certain appliances for a defined list of conditions, without a means test. It is not a general medical card and does not cover unrelated medicines.",
+      "content": "The HSE says the Long-Term Illness Scheme (LTI) provides some drugs, medicines and medical appliances for specified conditions free of charge. There is no means test, and the scheme is different from a medical card. The HSE list includes acute leukaemia, cerebral palsy, cystic fibrosis, diabetes insipidus, diabetes mellitus (not gestational diabetes), epilepsy, haemophilia, hydrocephalus, intellectual disability, mental illness for people under 16, muscular dystrophy, multiple sclerosis, parkinsonism, phenylketonuria, spina bifida and conditions arising from thalidomide. The approved medicines and appliances are related to the qualifying condition; the scheme is not a general free-prescription entitlement for unrelated conditions. To apply, the person must be living in Ireland and intend to live here for at least one year. The HSE application guidance asks for a completed application form, a medical report from the person's GP or consultant, and proof of residence such as a recent utility bill, bank or credit-card statement, current car or home insurance policy, or an official government, Revenue or local-authority document. The HSE sends a reference number when the application is received and provides card information by letter; people aged 16 or over can access it in the HSE Health App. Contact the HSE for the current approved medicines and appliances list and application instructions.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a person's diagnosis or treatment meets the scheme's criteria.",
+        "It does not provide free medicines for conditions outside the scheme or for unrelated conditions.",
+        "It does not replace a medical card or DPS assessment; a person may have separate eligibility routes.",
+        "It does not guarantee approval based solely on a diagnosis; the HSE application and approved-item rules apply."
+      ],
+      "source": {
+        "title": "Long-Term Illness Scheme; Apply for a Long-Term Illness Scheme card",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/services/schemes-allowances/lti/about/",
+        "pinpoint": "No means test; specified conditions list; difference from medical card; link to application process; eligibility and scope"
+      },
+      "legalReferences": [
+        "Health Act 1970, section 59, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-drugs-payment-scheme-eligibility-and-cap",
+        "health-medical-card-prescription-charges"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE LTI overview and application page on 2026-12-14; overview page last reviewed 19 December 2025.",
+        "The HSE application page requires a medical report and proof of residence and says applicant must intend to remain in Ireland for at least one year.",
+        "The LTI application form lists the conditions and distinguishes approved treatment for those conditions from unrelated medicines."
+      ]
+    },
+    {
+      "id": "health-consent-to-treatment-and-decision-making",
+      "domain": "healthcare-hse",
+      "topics": [
+        "consent to treatment",
+        "refuse medical treatment",
+        "withdraw consent",
+        "informed consent",
+        "next of kin consent",
+        "16 year old consent",
+        "HSE patient rights",
+        "healthcare decision-making"
+      ],
+      "title": "Consent to healthcare: choice, information and decision-making",
+      "plainLanguageSummary": "The HSE National Consent Policy says people should be involved in decisions about their care and valid consent should be voluntary and informed. A nominated contact or emergency contact does not automatically have authority to consent for an adult.",
+      "content": "The HSE National Consent Policy says a person must give valid consent before a medical procedure, test or examination, and consent should be sought as an ongoing process rather than treated as a one-time signature. The person should receive information they can understand about the proposed intervention, including benefits, risks, alternatives and what may happen if it does not proceed. Valid consent must be voluntary, informed and given by a person with capacity for that decision; adults are presumed to have capacity, including where they need support to decide. A person can say yes, refuse or withdraw consent. The HSE policy says no one can give or refuse consent to treatment on behalf of an adult merely because they are described as next of kin; a person needs legal authority under the applicable decision-support arrangements to do so. A nominated contact person or in-case-of-emergency contact is for communication and does not itself confer decision-making authority. The HSE policy says a young person aged 16 or 17 can consent to their own treatment; parents or legal guardians have the right to consent for a child under 16, subject to the policy's capacity and legal context. In emergencies, the policy recognises that treatment may be provided without consent where necessary to save life or prevent significant harm, injury or serious deterioration. This record summarises HSE policy and is not an individual capacity assessment or substitute for legal advice in a disputed decision.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide an individual's capacity for a particular decision.",
+        "It does not identify who has legal authority under a specific decision-support arrangement or advance healthcare directive.",
+        "It does not replace emergency clinical judgement or the full HSE National Consent Policy.",
+        "It does not resolve every issue involving children, mental health treatment, research, organ donation or end-of-life decisions."
+      ],
+      "source": {
+        "title": "HSE Consent Policy; HSE National Consent Policy",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_policy",
+        "url": "https://healthservice.hse.ie/staff/procedures-guidelines/hse-consent-policy/",
+        "pinpoint": "Valid consent; voluntary and understandable information; adult capacity presumption; refusal and withdrawal; no automatic next-of-kin authority; nominated contact and ICE distinction; young people aged 16–17; emergency exception"
+      },
+      "legalReferences": [
+        "Assisted Decision-Making (Capacity) Act 2015, as amended",
+        "HSE National Consent Policy 2022, version 1.2, effective 22 January 2024"
+      ],
+      "relatedRecordIds": [
+        "health-hse-your-service-your-say-complaints",
+        "health-medical-card-reassessment-and-appeal"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE Consent Policy public summary and HSE National Consent Policy v1.2 on 2026-12-14.",
+        "The policy states the adult is presumed to have capacity and decision support should be provided where needed.",
+        "The HSE distinguishes nominated contact and ICE roles from legal decision-making authority."
+      ]
     }
   ]
 }
