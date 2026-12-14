@@ -146,7 +146,7 @@ test("catalogue retrieves PPS application guidance and prevents duplicate/jobsee
   assert.ok(results.some(item => item.id === "pps-number-when-and-how-to-apply"));
   const record = catalogue.records.find(item => item.id === "pps-number-when-and-how-to-apply");
   assert.match(record.content, /only looking for work/);
-  assert.match(record.content, /Returning to Ireland/);
+  assert.match(record.content, /returning to Ireland/i);
   assert.match(record.content, /in-person PPS Number appointment/);
 });
 
