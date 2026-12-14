@@ -33,8 +33,8 @@ test("visitor avatar preference is safe, optional and stored locally", () => {
 
 
 test("medicine schemes and patient consent route to Health & Family", () => {
-  assert.equal(getSpecialistForTopic("Drugs Payment Scheme monthly cap").id, "health");
-  assert.equal(getSpecialistForTopic("Long-Term Illness Scheme medicines").id, "health");
-  assert.equal(getSpecialistForTopic("medical card prescription charges").id, "health");
-  assert.equal(getSpecialistForTopic("Can my next of kin consent to treatment?").id, "health");
+  assert.equal(characters.getSpecialistForTopic("Drugs Payment Scheme monthly cap").id, "health");
+  assert.equal(characters.getSpecialistForTopic("Long-Term Illness Scheme medicines").id, "health");
+  assert.equal(characters.getSpecialistForTopic("medical card prescription charges").id, "health");
+  assert.equal(characters.getSpecialistForTopic("Can my next of kin consent to treatment?").id, "health");
 });
