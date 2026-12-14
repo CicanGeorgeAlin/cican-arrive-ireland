@@ -26,6 +26,7 @@ jobs:
         run: |
           node --check app.js
           node --check cican-character-system.js
+          node --check cican-ai-chat.js
           node --check i18n.js
           node --test tests/*.test.js
       - name: Validate app manifest
