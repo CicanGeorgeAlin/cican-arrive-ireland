@@ -1877,6 +1877,176 @@
         "The HSE qualifies waiting-list removal as dependent on the hospital's policy; the record does not state it is automatic.",
         "The HSE Health App can display appointment information for participating services but cannot cancel or reschedule appointments."
       ]
+    },
+    {
+      "id": "health-pharmacy-emergency-supply-prescription-medicine",
+      "domain": "healthcare-hse",
+      "topics": [
+        "emergency supply pharmacy",
+        "ran out of prescription",
+        "forgot prescription",
+        "pharmacist emergency supply",
+        "five day supply",
+        "urgent prescription medicine",
+        "medicine without prescription"
+      ],
+      "title": "Emergency supply of prescription medicines by a pharmacist",
+      "plainLanguageSummary": "A pharmacist may provide a limited emergency supply of some prescription-only medicines without a current prescription, but only after an individual assessment and when strict legal conditions are met. It is not guaranteed and does not apply routinely to all medicines.",
+      "content": "The Pharmaceutical Society of Ireland (PSI) explains that Regulation 8 of the Medicinal Products (Prescription and Control of Supply) Regulations 2003, as amended, allows a pharmacist to make an emergency supply of certain prescription-only medicines without an original prescription in genuine emergency circumstances. At a patient's request, the pharmacist must interview the patient and be satisfied that there is an immediate need, it is not practicable to obtain a prescription without undue delay, the medicine was previously prescribed for that patient, and the pharmacist can safely specify the dose. The usual maximum is up to five days' treatment or the nearest equivalent minimum dosage pack unit, with specific exceptions for certain aerosols, creams or ointments, oral contraceptive pills and liquid antibiotics. At a prescriber's request, the prescriber must be unable due to an emergency to provide the prescription immediately and undertake to provide it within 72 hours; the pharmacist must follow the prescriber's directions. Emergency supply of Schedule 2, 3 and 4 controlled drugs is subject to additional strict conditions, including immediate need, safety and appropriateness, inability to obtain a prescription without undue delay, previous prescription, and quantity restrictions. The PSI says this provision is for genuine emergencies and should not be used as a routine substitute for regular prescriber review. Contact a local pharmacy and explain the situation; the pharmacist decides whether the legal conditions are met.",
+      "whatThisDoesNotEstablish": [
+        "It does not give a patient an automatic right to obtain any prescription-only medicine without a prescription.",
+        "It does not guarantee a supply; the pharmacist must assess the case and may decline or refer the patient to another service.",
+        "It does not mean controlled drugs can routinely be supplied; additional legal conditions apply.",
+        "It does not replace regular GP or prescriber follow-up or provide a general repeat-prescription service."
+      ],
+      "source": {
+        "title": "Advice on Emergency Supply; PSI Frequently Asked Questions",
+        "publisher": "Pharmaceutical Society of Ireland",
+        "sourceType": "official_regulatory_guidance",
+        "url": "https://www.psi.ie/practice-supports/practice-updates-and-learnings/advice-emergency-supply",
+        "pinpoint": "Regulation 8; patient-request criteria; up to five days and specified exceptions; prescriber request and 72-hour undertaking; controlled-drug additional conditions; genuine emergency warning"
+      },
+      "legalReferences": [
+        "Medicinal Products (Prescription and Control of Supply) Regulations 2003, as amended, Regulation 8"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against PSI Advice on Emergency Supply and PSI FAQ on 2026-12-14; PSI advice page states it was updated March 2024.",
+        "The PSI FAQ clarifies controlled-drug restrictions and limited exceptions; this record intentionally does not imply routine supply.",
+        "The pharmacist's professional assessment and discretion remain central."
+      ]
+    },
+    {
+      "id": "health-foreign-prescriptions-eea-uk-and-other-countries",
+      "domain": "healthcare-hse",
+      "topics": [
+        "foreign prescription Ireland",
+        "EEA prescription",
+        "EU prescription pharmacy",
+        "UK prescription Ireland",
+        "non EU prescription",
+        "overseas doctor prescription",
+        "prescription from abroad"
+      ],
+      "title": "Using a prescription from another country in an Irish pharmacy",
+      "plainLanguageSummary": "A qualifying prescription from another EEA country can normally be presented in Ireland if it meets legal requirements and the medicine is available. Most UK prescriptions are also recognised. Prescriptions from other non-EU/EEA countries are not legally valid in Ireland.",
+      "content": "The PSI's public guidance says a prescription written by a registered practitioner practising in another EEA Member State can normally be used in Ireland if it meets legal requirements and the medicine is available. The pharmacist must check the prescription and decide whether the medicine, dose and quantity are safe and suitable; they may ask questions, discuss treatment or contact the prescriber. The patient pays for the medicines supplied. Some medicines, including controlled drugs, may only be dispensed where the prescriber is registered in Ireland. The PSI says most prescriptions written in the UK by registered doctors, dentists and nurse prescribers are legally valid in Ireland, subject to the relevant legal requirements. Prescriptions written by doctors and other prescribers in countries outside the EU/EEA, excluding the UK, are not legally valid in Ireland; pharmacists cannot dispense them or make an emergency supply based on them, and may refer the patient to another appropriate healthcare professional or service. This is general guidance: take the original prescription and medicine details to a pharmacist, who must assess the document and the medicine.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee that a particular foreign prescription will be accepted or that the medicine is available in Ireland.",
+        "It does not permit all controlled drugs to be dispensed from an EEA or UK prescription.",
+        "It does not mean a prescription from every non-EU/EEA country is valid; the PSI states the UK exception separately.",
+        "It does not determine reimbursement or eligibility under an Irish public medicines scheme."
+      ],
+      "source": {
+        "title": "Frequently Asked Questions for the Public",
+        "publisher": "Pharmaceutical Society of Ireland",
+        "sourceType": "official_public_guidance",
+        "url": "https://www.psi.ie/practice-supports/guidance-and-guidelines-pharmacists-and-pharmacies/frequently-asked-questions-0",
+        "pinpoint": "Questions on prescriptions from EEA countries, UK and countries outside EU/EEA; pharmacist checks; controlled-drug limitations; patient payment"
+      },
+      "legalReferences": [
+        "Medicinal Products (Prescription and Control of Supply) Regulations 2003, as amended"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against PSI public FAQ on 2026-12-14.",
+        "PSI wording is 'normally' for EEA prescriptions and 'most' for UK prescriptions; the record preserves these qualifications.",
+        "Prescriptions from outside the EU/EEA other than the UK are described by PSI as not legally valid in Ireland."
+      ]
+    },
+    {
+      "id": "health-common-conditions-service-pharmacy",
+      "domain": "healthcare-hse",
+      "topics": [
+        "Common Conditions Service",
+        "pharmacist prescribe",
+        "pharmacy prescribe",
+        "UTI pharmacy",
+        "shingles pharmacy",
+        "impetigo pharmacist",
+        "conjunctivitis pharmacy",
+        "cold sores pharmacist",
+        "allergic rhinitis",
+        "oral thrush",
+        "vulvovaginal thrush"
+      ],
+      "title": "Pharmacy Common Conditions Service: eight conditions",
+      "plainLanguageSummary": "Participating Irish pharmacies can offer a private Common Conditions Service for eight specified conditions. A trained pharmacist can assess symptoms, advise on self-care, supply treatment and prescribe certain medicines when clinically appropriate; fees vary.",
+      "content": "The PSI's public FAQ says a Common Conditions Service is available from participating community pharmacies. It is a private consultation service intended to give faster access to care for eight specified common conditions: allergic rhinitis, cold sores, conjunctivitis, impetigo, oral thrush, shingles, uncomplicated urinary tract infections (UTIs), and vulvovaginal thrush. Pharmacists who have completed specific training and follow HSE clinical protocols can assess symptoms, provide self-care advice, recommend or supply appropriate treatments, including prescribing where clinically appropriate, and advise the patient to contact a GP if further care is needed. The service is not available in every pharmacy. Patients can use the HSE Pharmacy Finder or check directly with a pharmacy. Some pharmacies may require an appointment. The PSI says the service is private and fees may vary by pharmacy; costs should be made clear to patients. The pharmacist may recommend another healthcare professional rather than provide treatment, depending on the assessment. This record lists the eight conditions in the PSI public guidance and does not diagnose a condition or establish that a specific pharmacy offers the service.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every pharmacy offers the service or that every patient with one of the conditions is suitable for pharmacy treatment.",
+        "It does not mean the service is free; PSI describes it as private and says fees may vary.",
+        "It does not guarantee that a pharmacist will prescribe; the decision depends on clinical assessment and protocols.",
+        "It does not replace emergency care or GP assessment where symptoms are severe, unusual or require further care."
+      ],
+      "source": {
+        "title": "Frequently Asked Questions for the Public",
+        "publisher": "Pharmaceutical Society of Ireland",
+        "sourceType": "official_public_guidance",
+        "url": "https://www.psi.ie/practice-supports/guidance-and-guidelines-pharmacists-and-pharmacies/frequently-asked-questions-0",
+        "pinpoint": "Common Conditions Service; eight named conditions; training and HSE protocols; services provided; fees; pharmacy participation and appointments"
+      },
+      "legalReferences": [],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against PSI public FAQ on 2026-12-14; the PSI page describes the service as new and private.",
+        "The eight conditions are reproduced from the PSI public FAQ; availability must be checked with a participating pharmacy.",
+        "The pharmacist's assessment determines whether treatment or referral is appropriate."
+      ]
+    },
+    {
+      "id": "health-pharmacy-generic-medicine-substitution",
+      "domain": "healthcare-hse",
+      "topics": [
+        "generic medicine",
+        "generic substitution",
+        "brand substitution",
+        "pharmacist substitute brand",
+        "interchangeable list",
+        "do not substitute",
+        "medicine same active ingredient"
+      ],
+      "title": "Generic medicines: when a pharmacist may substitute a brand",
+      "plainLanguageSummary": "A pharmacist may substitute a lower-cost generic in many cases if it has the same active ingredient, is on the HPRA Interchangeable List and the prescriber has not marked the prescription 'Do Not Substitute'. Some medicines or patients may not be suitable.",
+      "content": "The PSI says Irish law allows pharmacists to substitute a generic medicine for a prescribed brand in many cases. A generic medicine must do the same job as the prescribed medicine, contain the same active ingredient and be included on the HPRA Interchangeable List. The prescriber must not have written 'Do Not Substitute' on the prescription. It may not always be possible or advisable to switch; the PSI notes that for a small number of products and some people, taking different versions may not be appropriate. The doctor and pharmacist can advise where a switch should not be made. The pharmacist should explain the substitution, and patients are entitled to ask about differences and related pricing. Generic medicines usually cost less than the original branded product, but prices and patient charges may vary. Ask the pharmacist to explain the proposed medicine and price before accepting it if unsure.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every branded medicine can be substituted.",
+        "It does not mean a generic is suitable for every patient or every medicine.",
+        "It does not override a prescriber's 'Do Not Substitute' instruction or the HPRA Interchangeable List.",
+        "It does not guarantee a specific saving or price."
+      ],
+      "source": {
+        "title": "Frequently Asked Questions for the Public",
+        "publisher": "Pharmaceutical Society of Ireland",
+        "sourceType": "official_public_guidance",
+        "url": "https://www.psi.ie/practice-supports/guidance-and-guidelines-pharmacists-and-pharmacies/frequently-asked-questions-0",
+        "pinpoint": "Generic substitution; same active ingredient; HPRA Interchangeable List; Do Not Substitute; patient questions and price"
+      },
+      "legalReferences": [
+        "Medicinal Products (Control of Placing on the Market) (Amendment) Regulations 2013"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against PSI public FAQ on 2026-12-14.",
+        "PSI qualifies substitution as applying in many cases, not universally.",
+        "Patients can ask the pharmacist about the substitution and related pricing."
+      ]
     }
   ]
 }

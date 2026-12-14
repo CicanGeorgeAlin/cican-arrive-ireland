@@ -430,3 +430,28 @@ test("catalogue retrieves hospital appointment cancellation and waiting-list cav
   const record = catalogue.records.find(item => item.id === "health-hospital-appointment-cancellation-and-waiting-list");
   assert.match(record.content, /depending on the hospital's policy/); assert.match(record.content, /cannot be used to cancel/);
 });
+
+test("catalogue retrieves emergency pharmacy supply criteria and limits", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("I ran out of my prescribed medicine. Can a pharmacy give an emergency supply?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-pharmacy-emergency-supply-prescription-medicine"));
+ const r=catalogue.records.find(x=>x.id==="health-pharmacy-emergency-supply-prescription-medicine"); assert.match(r.content,/immediate need/); assert.match(r.content,/five days/); assert.match(r.content,/72 hours/);
+});
+test("catalogue retrieves foreign prescription rules with country-specific distinctions", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Can I use a prescription from Romania or another EEA country in Ireland?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-foreign-prescriptions-eea-uk-and-other-countries"));
+ const r=catalogue.records.find(x=>x.id==="health-foreign-prescriptions-eea-uk-and-other-countries"); assert.match(r.content,/EEA Member State/); assert.match(r.content,/outside the EU\/EEA, excluding the UK/);
+});
+test("catalogue retrieves pharmacy Common Conditions Service and its eight conditions", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Can a pharmacist prescribe treatment for an uncomplicated UTI?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-common-conditions-service-pharmacy"));
+ const r=catalogue.records.find(x=>x.id==="health-common-conditions-service-pharmacy"); assert.match(r.content,/uncomplicated urinary tract infections/); assert.match(r.content,/fees may vary/);
+});
+test("catalogue retrieves generic substitution safeguards and patient choice information", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Can the pharmacist give me a generic instead of the brand medicine?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-pharmacy-generic-medicine-substitution"));
+ const r=catalogue.records.find(x=>x.id==="health-pharmacy-generic-medicine-substitution"); assert.match(r.content,/HPRA Interchangeable List/); assert.match(r.content,/Do Not Substitute/);
+});

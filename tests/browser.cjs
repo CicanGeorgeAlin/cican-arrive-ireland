@@ -270,6 +270,18 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const triageEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(triageEvidence, /The emergency department/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("I ran out of my prescribed medicine. Can a pharmacy give an emergency supply?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const emergencySupplyEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(emergencySupplyEvidence, /Advice on Emergency Supply/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("Can a pharmacist prescribe treatment for an uncomplicated UTI?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const commonConditionsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(commonConditionsEvidence, /Frequently Asked Questions for the Public/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);
