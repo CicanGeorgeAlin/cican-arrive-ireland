@@ -291,7 +291,7 @@ test("always-visible emergency panel distinguishes emergency, urgent GP, injury 
   assert.match(sources, /when-to-call-112-or-999/);
   assert.match(sources, /when-to-go-to-a-gp-out-of-hours/);
   assert.match(sources, /preparing-for-an-emergency/);
-  assert.match(sw, /cican-arrive-v50/);
+  assert.match(sw, /cican-arrive-v51/);
 });
 
 
