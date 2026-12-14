@@ -59,7 +59,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v48/);
+  assert.match(sw, /cican-arrive-v49/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -262,7 +262,7 @@ test("always-visible emergency panel distinguishes emergency, urgent GP, injury 
   const sources = read("sources.html");
   const sw = read("sw.js");
   assert.match(html, /id="emergency-title"/);
-  assert.match(html, /Call 112 or 999/);
+  assert.match(html, /call 112 or 999/i);
   assert.match(html, /appointment[s]?; it is not a walk-in service/);
   assert.match(html, /HSE Live can help with general questions/);
   assert.match(html, /It is not an emergency line/);
