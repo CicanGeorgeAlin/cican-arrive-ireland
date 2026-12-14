@@ -162,3 +162,8 @@ Simplified the arrival conversation to three distinct roles: CICAN hosts and ask
 ## V1.17 — Readability and mobile layout refinement
 
 Increased the type scale throughout the landing page, guided conversation, answer controls, and personalised checklist. Enlarged the three character portraits and improved the cast strip spacing. Reworked the mobile pathway choices into larger, easier-to-tap rows, increased chat and checklist readability, strengthened layout spacing and touch targets, and corrected the three-character heading. Existing content, pathway logic and visual identity are preserved. The service-worker cache is version 43.
+
+
+## V1.18 — Sponsor-specific family signposting
+
+The family journey now asks a privacy-conscious follow-up when a visitor says they are joining a family member already in Ireland. It distinguishes Irish, EU/EEA/Swiss, UK, non-EEA resident and international-protection sponsor descriptions, then links to the corresponding Immigration Service Delivery route. The question is a signpost only: exact permission, relationship, application date, waiting periods, financial and accommodation criteria may affect eligibility. Visitors who are arriving together or expect family to join later are not asked the sponsor-status question. The service-worker cache is version 45.
