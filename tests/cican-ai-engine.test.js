@@ -316,3 +316,43 @@ test("catalogue warns against applying outdated right-to-reside circular to EU h
   assert.match(record.content, /Housing Circular 41\/2012/); assert.match(record.content, /outdated circular guidance/);
   assert.match(record.whatThisDoesNotEstablish.join(" "), /does not mean every EU citizen automatically qualifies/);
 });
+
+
+test("catalogue retrieves medical card reassessment and 28-day appeal route", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My medical card application was refused. How can I appeal?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-medical-card-reassessment-and-appeal"));
+  const record = catalogue.records.find(item => item.id === "health-medical-card-reassessment-and-appeal");
+  assert.match(record.content, /28-day appeal deadline/); assert.match(record.content, /reassessment/);
+  assert.match(record.content, /not involved in the original assessment/);
+});
+
+test("catalogue retrieves HSE complaint stages and separates private GP complaints", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I complain about an HSE hospital service?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-hse-your-service-your-say-complaints"));
+  const record = catalogue.records.find(item => item.id === "health-hse-your-service-your-say-complaints");
+  assert.match(record.content, /30 working days/); assert.match(record.content, /20 working days/);
+  assert.match(record.content, /person's own complaints process/);
+});
+
+test("catalogue retrieves under-8 GP card registration and coverage limits", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I register my child for a free GP visit card under age 8?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-under-eight-gp-visit-card-registration"));
+  const record = catalogue.records.find(item => item.id === "health-under-eight-gp-visit-card-registration");
+  assert.match(record.content, /under eight/); assert.match(record.content, /medication costs or hospital charges/);
+  assert.match(record.content, /under four months/);
+});
+
+test("catalogue retrieves HSE support after three medical-card GP refusals", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Three GPs refused to accept me for a medical card. What can I do?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "health-gp-cannot-find-accepting-doctor"));
+  const record = catalogue.records.find(item => item.id === "health-gp-cannot-find-accepting-doctor");
+  assert.match(record.content, /three GPs/); assert.match(record.content, /will assign a GP/);
+});

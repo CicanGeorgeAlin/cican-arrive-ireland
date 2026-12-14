@@ -1326,6 +1326,191 @@
         "This is a documented case study, not a complete statement of current eligibility law. The historical circular described must not be presented as current policy.",
         "The case reinforces that CICAN AI must not infer social-housing eligibility from nationality or a simplistic employment-duration rule."
       ]
+    },
+    {
+      "id": "health-medical-card-reassessment-and-appeal",
+      "domain": "healthcare",
+      "topics": [
+        "medical card refused",
+        "medical card reassessment",
+        "medical card appeal",
+        "GP visit card appeal",
+        "HSE National Appeals Service",
+        "28 day appeal",
+        "means assessment",
+        "discretionary medical card"
+      ],
+      "title": "Medical card and GP visit card refusals: reassessment and appeal",
+      "plainLanguageSummary": "If refused, check the HSE means-assessment statement. Ask for reassessment if information was missing or assessed incorrectly; a separate appeal is generally due within 28 days of the decision letter for medical-card and GP-visit-card decisions.",
+      "content": "The HSE says a refusal letter should include the means-assessment statement, the outcome of any discretionary consideration and details of reassessment and appeal routes. Ask for a reassessment if the income or expense assessment is incorrect or information was missing from the original application. Medical reports from a GP or hospital consultant may be assessed by an HSE medical officer and a card may be granted on a discretionary basis. A separate appeal can be made online, by email or post to the HSE National Appeals Service; the HSE says the appeal is considered by staff who were not involved in the original assessment. The National Appeals Service lists a 28-day appeal deadline from the date of the decision letter for the Medical Card Scheme, including GP visit cards, and for the age 8–69 GP visit card. Include clear grounds explaining why the decision is wrong and supporting information. The HSE advises pursuing reassessment first where that is more appropriate; requesting reassessment and appeal simultaneously may delay a decision. A phone call can be used to ask for help but not to submit an appeal. If unsure whether a decision is appealable or a deadline is close, contact the National Appeals Service promptly and follow the decision letter.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee that a reassessment or appeal will result in a card.",
+        "It does not calculate the means test or determine whether discretionary eligibility applies to a particular person.",
+        "It does not extend the 28-day appeal deadline or establish that a late appeal will be accepted.",
+        "It does not apply to every HSE scheme or service; other schemes have different deadlines."
+      ],
+      "source": {
+        "title": "Appeal a medical card decision; Appeal through the HSE National Appeals Service",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/services/schemes-allowances/medical-cards/applying/appeal/",
+        "pinpoint": "Reassessment versus appeal; independent HSE appeals staff; medical reports and discretionary assessment; National Appeals Service 28-day deadline for Medical Card Scheme and GP visit cards"
+      },
+      "legalReferences": [
+        "Health Act 1970, as amended",
+        "Health Act 2004, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-medical-card-application-process",
+        "health-gp-visit-card-general-eligibility"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE medical-card appeal guidance and National Appeals Service page on 2026-12-14.",
+        "The 28-day deadline is from the date of the decision letter; the HSE page lists scheme-specific deadlines and other schemes differ.",
+        "Reassessment and appeal are distinct routes. HSE advises that simultaneous requests may delay the decision."
+      ]
+    },
+    {
+      "id": "health-hse-your-service-your-say-complaints",
+      "domain": "healthcare",
+      "topics": [
+        "HSE complaint",
+        "Your Service Your Say",
+        "HSE service complaint",
+        "complaints officer",
+        "HSE formal investigation",
+        "20 working days review",
+        "30 working days complaint",
+        "Ombudsman HSE"
+      ],
+      "title": "Complaining about an HSE service: Your Service Your Say stages",
+      "plainLanguageSummary": "The HSE's Your Service Your Say process has four stages: raise the issue with staff, formal complaints-officer investigation, internal review and external independent review. Formal investigations normally receive a response within 30 working days.",
+      "content": "The HSE's Your Service Your Say process has four stages. At Stage 1, give feedback directly to a staff member; if the complaint cannot be resolved immediately or is complex, a manager will try to deal with it within 48 hours. If unresolved, it may be escalated to a complaints officer with the person's agreement. At Stage 2, a complaints officer handles the complaint. If an investigation is needed, the officer will contact the person within five working days. A formal investigation response is normally issued within 30 working days; if more time is needed the officer may request it and should keep the person updated every 20 working days thereafter. The officer provides a report with findings and recommendations. If dissatisfied with the recommendations, the person can request an internal review at Stage 3; a review officer reviews the recommendations within 20 working days or advises if more time is needed. Stage 4 is an external review by the Office of the Ombudsman or the Ombudsman for Children, as appropriate. The HSE's Your Service Your Say page accepts complaints by email, post or phone and asks complainants to explain what happened, when and where, who was involved, concerns, previous steps and the outcome sought. Important boundary: the HSE says services not part of the HSE, including a person's GP, dentist, private nursing home and voluntary hospital, should be contacted directly using that provider's own complaints process.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a complaint will be upheld or what remedy will be recommended.",
+        "It does not mean every private or voluntary provider is handled through the HSE complaint process.",
+        "It does not replace urgent clinical care, safeguarding reporting or a separate professional regulator process where relevant.",
+        "It does not guarantee the stated target timeframes where an investigation needs more time."
+      ],
+      "source": {
+        "title": "Stages in the Your Service Your Say process; Give feedback through Your Service Your Say; Ways to give feedback or make a complaint to the HSE",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/complaints-feedback/your-service-your-say-stages/",
+        "pinpoint": "Four stages; 48-hour Stage 1 manager response; Stage 2 contact within five working days and formal response within 30 working days; Stage 3 review within 20 working days; Stage 4 Ombudsman; non-HSE services use own complaint routes"
+      },
+      "legalReferences": [
+        "Health Act 2004, Part 9, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-medical-card-reassessment-and-appeal"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE Your Service Your Say stages and feedback pages on 2026-12-14; public HSE page last reviewed 17 February 2026.",
+        "The 30-working-day target applies to formal Stage 2 investigations; HSE may request more time and provide updates every 20 working days.",
+        "The HSE identifies GPs, dentists, private nursing homes and voluntary hospitals as examples of services outside the HSE complaint route."
+      ]
+    },
+    {
+      "id": "health-under-eight-gp-visit-card-registration",
+      "domain": "healthcare",
+      "topics": [
+        "under 8 GP visit card",
+        "child GP card",
+        "children free GP visits",
+        "register child GP visit card",
+        "PPS child GP card",
+        "GP asthma care under 8",
+        "child GP registration"
+      ],
+      "title": "Under-8 GP visit card: who can register and what it covers",
+      "plainLanguageSummary": "All children under eight living in Ireland can get an under-8 GP visit card. It covers GP visits and specified services, but not medication costs or hospital charges; the child must live in Ireland and intend to stay at least one year.",
+      "content": "The HSE says all children under eight years of age living in Ireland can get an under-8 GP visit card. The card covers free GP visits, assessments at ages two and five, out-of-hours urgent GP care and care for children with asthma. It does not cover medication costs or hospital charges. To register online, the parent or guardian provides their own PPS number, the child's PPS number and the GP's name. If a baby is under four months, registration can be started before the child's PPS number is available; the HSE will request it later. The child must currently live in Ireland and intend to live here for at least one year. A child who already has a medical card does not need a separate GP visit card registration. The HSE also offers email and postal registration. If the chosen GP is not participating in the scheme or is not accepting new patients, the family must choose another GP. After the registration is completed, the GP receives the details and the child should receive a card number within a few days. HSE guidance says a letter containing the card information can be used while plastic-card production is disrupted.",
+      "whatThisDoesNotEstablish": [
+        "It does not cover medicines, hospital charges or every healthcare service.",
+        "It does not guarantee that a particular GP will accept a new patient or participate in the scheme.",
+        "It does not replace a medical card where the child is entitled to broader medical-card services.",
+        "It does not establish entitlement for children who do not live in Ireland or do not intend to remain for at least one year."
+      ],
+      "source": {
+        "title": "Under 8s GP visit card",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www2.hse.ie/services/schemes-allowances/gp-visit-cards/under-8s/",
+        "pinpoint": "Under-8 eligibility; covered services and exclusions; PPS details; four-month baby exception; one-year residence intention; GP participation; registration process"
+      },
+      "legalReferences": [
+        "Health Act 1970, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-gp-visit-card-general-eligibility",
+        "health-medical-card-application-process"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE Under 8s GP visit card page on 2026-12-14.",
+        "The HSE states the card covers GP visits and specified services but not medication costs or hospital charges.",
+        "A GP may not participate or may not be taking new patients; the HSE page says another GP must then be selected."
+      ]
+    },
+    {
+      "id": "health-gp-cannot-find-accepting-doctor",
+      "domain": "healthcare",
+      "topics": [
+        "cannot find GP",
+        "GP not accepting patients",
+        "medical card GP refused",
+        "three GPs refused",
+        "HSE assign GP",
+        "find a doctor Ireland",
+        "GP accepting medical cards"
+      ],
+      "title": "If you cannot find a GP accepting patients or medical-card registrations",
+      "plainLanguageSummary": "Check the HSE list of participating GPs and try another practice in your area. If applying for a medical card and three GPs have declined to accept you, contact the HSE; it says it will assign a GP.",
+      "content": "The HSE publishes lists of GPs providing medical-card and GP-visit-card services. A GP not appearing on the relevant list may not be accepting additional patients. If applying online, the HSE contacts the preferred GP and asks them to accept the applicant. If the GP cannot accept more patients, the HSE advises trying another GP in the area. If a person applying for a medical card has been declined by three GPs, the HSE says to contact it and it will assign a GP. This specific assignment statement is published for people applying for a medical card; do not automatically extend it to every ordinary private GP registration or every GP visit card application. For an under-8 GP visit card, the HSE separately says that if the chosen GP is not participating or cannot take more patients, another GP must be selected.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee a particular GP, location, appointment time or continuity of care.",
+        "It does not say that the three-refusal assignment route applies to every private GP patient or every GP visit card route.",
+        "It does not replace emergency or urgent medical services when immediate care is needed.",
+        "It does not decide eligibility for a medical card or GP visit card."
+      ],
+      "source": {
+        "title": "GPs who accept medical cards or GP visit cards; Under 8s GP visit card",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://www.hse.ie/services/schemes-allowances/medical-cards/about-the-medical-card/gps-who-accept-medical-cards/",
+        "pinpoint": "HSE lists of participating GPs; ask preferred GP to accept; try another GP; after three refusals for a medical-card applicant HSE says it will assign a GP"
+      },
+      "legalReferences": [
+        "Health Act 1970, as amended"
+      ],
+      "relatedRecordIds": [
+        "health-under-eight-gp-visit-card-registration",
+        "health-medical-card-application-process"
+      ],
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against HSE GP participation guidance and Under 8s GP visit card guidance on 2026-12-14.",
+        "The three-refusal assignment statement is explicitly about a person applying for a medical card; avoid extending it beyond the HSE wording."
+      ]
     }
   ]
 }
