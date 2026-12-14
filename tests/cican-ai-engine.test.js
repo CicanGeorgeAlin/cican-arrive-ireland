@@ -254,3 +254,44 @@ test("catalogue retrieves Homeless HAP Dublin Place Finder support without guara
   assert.match(record.content, /50% in the Dublin area/); assert.match(record.content, /deposit or rent in advance/);
   assert.match(record.whatThisDoesNotEstablish.join(" "), /does not guarantee/);
 });
+
+
+test("catalogue retrieves social housing eligibility without deciding residence status", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("Can I apply for social housing if I am a foreign national?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-social-support-eligibility-assessment"));
+  const record = catalogue.records.find(item => item.id === "housing-social-support-eligibility-assessment");
+  assert.match(record.content, /long-term basis/); assert.match(record.content, /12 months/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not decide/);
+});
+
+test("catalogue retrieves social housing application and local connection steps", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("How do I apply for council housing and choose areas?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-social-support-application-local-connection"));
+  const record = catalogue.records.find(item => item.id === "housing-social-support-application-local-connection");
+  assert.match(record.content, /only one local authority/); assert.match(record.content, /up to three areas/);
+  assert.match(record.content, /12 weeks/);
+});
+
+test("catalogue retrieves the four Dublin local authority income band with household caveats", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("What is the income limit for council housing in Dublin?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-dublin-social-housing-income-limits"));
+  const record = catalogue.records.find(item => item.id === "housing-dublin-social-housing-income-limits");
+  assert.match(record.content, /€40,000/); assert.match(record.content, /Dún Laoghaire–Rathdown, Fingal and South Dublin/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not calculate/);
+});
+
+test("catalogue retrieves waiting-list annual reviews and offer refusal consequences", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I am on the housing list, what if I refuse a council house?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-social-housing-waiting-list-reviews-offers"));
+  const record = catalogue.records.find(item => item.id === "housing-social-housing-waiting-list-reviews-offers");
+  assert.match(record.content, /more than one reasonable offer/); assert.match(record.content, /within two weeks/);
+  assert.match(record.content, /annual/);
+});

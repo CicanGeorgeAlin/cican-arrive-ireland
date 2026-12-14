@@ -1029,6 +1029,199 @@
         "The phrase 'up to' describes discretion, not a guaranteed payment or entitlement.",
         "Always route the person to the local authority for an individual assessment."
       ]
+    },
+    {
+      "id": "housing-social-support-eligibility-assessment",
+      "domain": "housing-tenancy",
+      "topics": [
+        "social housing",
+        "social housing support",
+        "housing list eligibility",
+        "local authority housing",
+        "long term right to remain",
+        "alternative accommodation",
+        "income assessment",
+        "household means policy",
+        "genuine housing need"
+      ],
+      "title": "Social housing support: eligibility and housing-need assessment",
+      "plainLanguageSummary": "A local authority assesses both eligibility and housing need. The core checks include household income, suitable alternative accommodation and, for foreign nationals, a long-term legal right to remain. The authority also considers the household's actual accommodation needs.",
+      "content": "Local Government Ireland says a person must apply to the relevant local authority for social housing support. The authority checks whether the household meets the applicable income criteria and whether suitable alternative accommodation is available. For foreign nationals, the published guidance says the applicant must have a legal right to remain in the State on a long-term basis. Household income is assessed using average net income over the 12 months before the application, under the Household Means Policy; some payments may be disregarded. The authority must also assess genuine need for accommodation. If a household member owns property that the household could reasonably be expected to live in, the authority may treat it as suitable alternative accommodation. The Housing Agency identifies factors in the need assessment including household size, overcrowding or unsuitable accommodation, disability-related accommodation needs and whether the household is in an institution, emergency accommodation, a hostel or other temporary accommodation. The exact residence and eligibility rules can be legally complex, especially for non-Irish nationals and households with mixed immigration statuses. CICAN AI must not decide eligibility from nationality, visa label or time in Ireland alone; the local authority makes the assessment under the rules applicable on the application date.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether an individual or household has a qualifying right to reside or meets current statutory residence tests.",
+        "It does not calculate the household's assessable income or apply every disregard in the Household Means Policy.",
+        "It does not decide whether a property is suitable alternative accommodation in a particular case.",
+        "It does not guarantee placement on a waiting list or a housing offer."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Social housing supports; Social housing eligibility and need",
+        "publisher": "Local Government Ireland / The Housing Agency",
+        "sourceType": "official_guidance",
+        "url": "https://www.localgov.ie/services/housing/social-housing-supports",
+        "pinpoint": "Eligibility checks; 12-month average net household income; Household Means Policy; suitable alternative accommodation; long-term legal right to remain; assessment of need"
+      },
+      "legalReferences": [
+        "Housing (Miscellaneous Provisions) Act 2009, as amended",
+        "Social Housing Assessment Regulations 2011, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-hap-eligibility-and-tenant-responsibilities",
+        "housing-dublin-social-housing-income-limits"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against Local Government Ireland page last updated 30 September 2026 and current Housing Agency guidance on 2026-12-14.",
+        "Residence eligibility must be checked against current legislation and departmental circulars. Do not infer eligibility or ineligibility from nationality alone.",
+        "The 12-month income assessment is average net household income, not gross salary or a single payslip."
+      ]
+    },
+    {
+      "id": "housing-social-support-application-local-connection",
+      "domain": "housing-tenancy",
+      "topics": [
+        "apply for council housing",
+        "social housing application",
+        "one local authority",
+        "local connection",
+        "areas of choice",
+        "three areas",
+        "application documents",
+        "proof of income",
+        "housing application form"
+      ],
+      "title": "Applying for social housing: local authority, local connection and areas of choice",
+      "plainLanguageSummary": "A social-housing application is made to one local authority. If applying outside the area where the household lives, the applicant may need to show a local connection. The application must be complete and include supporting documents; applicants can usually select up to three areas of choice within the authority.",
+      "content": "The Housing Agency says an applicant should apply to the local authority area in which they wish to live and that only one local authority application may be made at a time. If the applicant does not currently live in the area, they must show a connection such as family, employment, education or medical needs. Applicants can select up to three areas of choice within the local authority area; where a county has more than one local authority, the applicant should ask the authority whether an area in another authority can be selected. The choice of areas affects which homes may be offered, and popular areas may involve longer waits. The application form and supporting-document checklist should be obtained from the relevant local authority. Local Government Ireland says the authority has 12 weeks from receiving a completed application to assess and decide it, but the period may be extended if further information is needed. An incomplete application may be returned and delay the assessment. The Housing Agency provides an Easy Read Guide to the form in multiple languages, including Romanian. For Dublin City Council, its published page lists the application form, medical/disability form and housing contact details; other Dublin local authorities have their own forms and procedures.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine which local authority will accept an individual's application or whether a local connection is sufficient.",
+        "It does not guarantee a decision within 12 weeks if further information is required or the application is incomplete.",
+        "It does not guarantee a housing offer or a particular waiting time in an area of choice.",
+        "It does not replace the relevant council's current application form or document checklist."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Applying for Social Housing Support; Social housing supports; Apply for a Council Home",
+        "publisher": "The Housing Agency / Local Government Ireland / Dublin City Council",
+        "sourceType": "official_guidance",
+        "url": "https://www.housingagency.ie/housing-information/applying-for-social-housing-support/",
+        "pinpoint": "One local authority; local connection; up to three areas of choice; complete form and documents; 12-week assessment timeframe; translated Easy Read guide"
+      },
+      "legalReferences": [
+        "Social Housing Assessment Regulations 2011, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-social-support-eligibility-assessment"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against Housing Agency, Local Government Ireland and Dublin City Council official pages on 2026-12-14.",
+        "The local connection and areas-of-choice details are taken from the Housing Agency's application guidance; confirm the current form and local rules before applying.",
+        "The 12-week period is stated by Local Government Ireland for completed applications and may be extended for further information."
+      ]
+    },
+    {
+      "id": "housing-dublin-social-housing-income-limits",
+      "domain": "housing-tenancy",
+      "topics": [
+        "Dublin social housing income limits",
+        "Dublin City Council income threshold",
+        "Fingal income threshold",
+        "South Dublin income threshold",
+        "Dun Laoghaire Rathdown income threshold",
+        "40,000 net income",
+        "household means",
+        "social housing income test"
+      ],
+      "title": "Social housing income limits for Dublin local-authority areas",
+      "plainLanguageSummary": "Dublin City, Fingal, South Dublin and Dún Laoghaire–Rathdown are in the €40,000 basic maximum net-income band for a single-person household. The limit increases with additional household members under the national calculation; the authority assesses average net income over the preceding 12 months.",
+      "content": "The Citizens Information social-housing application guidance groups Dublin City, Dún Laoghaire–Rathdown, Fingal and South Dublin with the €40,000 basic maximum annual net-income limit for a single-person household. It describes increases to the basic limit of 5% for each additional adult, up to 10% for two additional adults, and 2.5% for each child in the household. Local Government Ireland says the authority assesses average net household income for the 12 months before the application and applies the Household Means Policy, which specifies included and disregarded income. Net income is not gross salary: the published explanation deducts income tax, USC, Additional Superannuation Contribution and PRSI. The income limit is only one part of the assessment; the household must also satisfy the applicable residence, accommodation and housing-need requirements. This record is specific to the four named Dublin local-authority areas and must not be used for every county or local authority in Ireland. Confirm the current threshold and household calculation with the authority before relying on it.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate the final threshold for every household composition or income source.",
+        "It does not decide which income payments are included or disregarded in an individual case.",
+        "It does not establish eligibility by itself; the other housing and residence criteria still apply.",
+        "It does not apply to local authorities outside the four named Dublin areas."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Applying for social housing; Social housing supports; Apply for a Council Home",
+        "publisher": "Citizens Information / Local Government Ireland / Dublin City Council",
+        "sourceType": "official_guidance",
+        "url": "https://www.localgov.ie/services/housing/social-housing-supports",
+        "pinpoint": "Maximum net income limits by local authority area; household-composition increases; 12-month average net income and Household Means Policy"
+      },
+      "legalReferences": [
+        "Social Housing Assessment Regulations 2011, as amended",
+        "Social Housing Assessment (Amendment) Regulations, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-social-support-eligibility-assessment"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against Citizens Information's published income-limit table and current Local Government Ireland guidance on 2026-12-14.",
+        "The €40,000 basic single-person band includes Dublin City, Dún Laoghaire–Rathdown, Fingal and South Dublin; this is not a gross-income limit.",
+        "The precise household calculation and income disregards must be confirmed using the current Household Means Policy and local authority assessment."
+      ]
+    },
+    {
+      "id": "housing-social-housing-waiting-list-reviews-offers",
+      "domain": "housing-tenancy",
+      "topics": [
+        "social housing waiting list",
+        "annual review",
+        "housing list update",
+        "change of address",
+        "change in income",
+        "refuse housing offer",
+        "two reasonable offers",
+        "choice based letting",
+        "CBL",
+        "HAP transfer list"
+      ],
+      "title": "Social housing waiting lists: annual reviews, changes and housing offers",
+      "plainLanguageSummary": "Being accepted onto a housing list is not an immediate housing offer. Applicants must keep their details current and respond to annual reviews. Local allocation schemes determine priority; refusing multiple reasonable offers can affect the application.",
+      "content": "Citizens Information explains that local authorities keep a record of households qualified for social housing support and allocate homes as they become available. Before making an offer, the authority reviews whether the household still qualifies. Authorities also review housing-list applications annually and request updated information about income, family size and housing conditions. Applicants should promptly report changes such as a new child, a household member leaving or a change of address. Each local authority publishes its own allocation scheme; many use time on the list and may use a points system, so an applicant's relative position can change as circumstances change. If an applicant refuses one offer, the authority may reduce their priority if it considers the reason inadequate. Refusing more than one reasonable offer in a 12-month period can lead to a 12-month suspension from the list. Choice Based Letting (CBL) is a separate system for advertised homes; a refusal under CBL can prevent the applicant from applying for another CBL property for 12 months, without affecting their main waiting-list position. A person receiving HAP is removed from the main list because their housing need is treated as met, but may apply to the local authority's transfer list. Citizens Information says that applying for this transfer within two weeks of the HAP payment confirmation letter can allow previous waiting-list time to be taken into account; a later application may not retain that time.",
+      "whatThisDoesNotEstablish": [
+        "It does not predict when a household will receive an offer or its exact position on a list.",
+        "It does not determine whether a refusal is reasonable or what priority adjustment a specific council will apply.",
+        "It does not replace the local authority's current allocation scheme or its annual review request.",
+        "It does not guarantee that a HAP transfer application will be accepted or that previous waiting time will be credited in every circumstance."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Social housing waiting lists",
+        "publisher": "Citizens Information",
+        "sourceType": "official_guidance",
+        "url": "https://www.citizensinformation.ie/en/housing/local-authority-and-social-housing/social-housing-waiting-lists/",
+        "pinpoint": "Annual review; notifying changes; local allocation schemes; refusal of offers; CBL; HAP transfer list and two-week period"
+      },
+      "legalReferences": [
+        "Social Housing Assessment Regulations 2011, as amended",
+        "Social Housing Allocation Regulations, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-social-support-application-local-connection",
+        "housing-hap-eligibility-and-tenant-responsibilities"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against Citizens Information waiting-list guidance on 2026-12-14.",
+        "Offer refusal consequences are distinct for ordinary offers and CBL; do not combine the two rules.",
+        "The two-week HAP transfer timing is important and should be stated with the date of the HAP confirmation letter as the reference point."
+      ]
     }
   ]
 }
