@@ -130,7 +130,7 @@ test("HSE checklist distinguishes GP Visit Cards and Medical Cards", () => {
   assert.match(app, /children under 8 and people aged 70 or over generally qualify without a means test/);
   assert.match(app, /If a Medical Card application is unsuccessful, the HSE says it will also assess the applicant for a GP Visit Card/);
   assert.match(app, /You do not need a PPS Number or other documentation simply to visit a GP/);
-  assert.match(app, /arrival in Ireland does not automatically mean you qualify/);
+  assert.match(app, /Arrival alone does not establish eligibility/);
   assert.match(app, /medical-cards\/applying\/apply/);
 });
 
