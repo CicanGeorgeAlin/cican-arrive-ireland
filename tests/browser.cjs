@@ -191,7 +191,7 @@ async function main() {
     await page.locator("#ai-send-button").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const eligibilityEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
-    assert.match(eligibilityEvidence, /Social housing supports/);
+    assert.match(eligibilityEvidence, /Case Study: Local authorities used outdated circular/);
     await page.locator("#ai-clear-button").click();
     await page.locator("#ai-chat-input").fill("How do I apply for council housing and choose areas?");
     await page.locator("#ai-send-button").click();
