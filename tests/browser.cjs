@@ -93,7 +93,7 @@ async function main() {
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), false);
     await page.locator("#ai-chat-input").fill("I have a question about Dublin City Council housing services");
     await page.locator("#ai-send-button").click();
-    await page.getByText("Council & Community Guide", { exact: true }).waitFor({ state: "visible" });
+    await page.locator("#ai-conversation").getByText("Council & Community Guide", { exact: true }).waitFor({ state: "visible" });
     const aiReply = await page.locator("#ai-conversation").innerText();
     assert.match(aiReply, /reviewed evidence library for this area is still being built/);
     assert.equal(await page.locator(".ai-evidence-card").count(), 0);
