@@ -1329,7 +1329,7 @@
     },
     {
       "id": "health-medical-card-reassessment-and-appeal",
-      "domain": "healthcare",
+      "domain": "healthcare-hse",
       "topics": [
         "medical card refused",
         "medical card reassessment",
@@ -1377,7 +1377,7 @@
     },
     {
       "id": "health-hse-your-service-your-say-complaints",
-      "domain": "healthcare",
+      "domain": "healthcare-hse",
       "topics": [
         "HSE complaint",
         "Your Service Your Say",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": "health-under-eight-gp-visit-card-registration",
-      "domain": "healthcare",
+      "domain": "healthcare-hse",
       "topics": [
         "under 8 GP visit card",
         "child GP card",
@@ -1469,7 +1469,7 @@
     },
     {
       "id": "health-gp-cannot-find-accepting-doctor",
-      "domain": "healthcare",
+      "domain": "healthcare-hse",
       "topics": [
         "cannot find GP",
         "GP not accepting patients",

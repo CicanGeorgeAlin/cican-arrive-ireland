@@ -335,7 +335,7 @@ test("catalogue retrieves HSE complaint stages and separates private GP complain
   assert.ok(results.some(item => item.id === "health-hse-your-service-your-say-complaints"));
   const record = catalogue.records.find(item => item.id === "health-hse-your-service-your-say-complaints");
   assert.match(record.content, /30 working days/); assert.match(record.content, /20 working days/);
-  assert.match(record.content, /person's own complaints process/);
+  assert.match(record.content, /provider's own complaints process/);
 });
 
 test("catalogue retrieves under-8 GP card registration and coverage limits", () => {
