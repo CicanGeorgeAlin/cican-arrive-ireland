@@ -805,24 +805,32 @@
         "MyWelfare",
         "MyGovID",
         "review decision",
-        "appeal grounds"
+        "appeal grounds",
+        "21 days",
+        "28 April 2025",
+        "180 days",
+        "late appeal",
+        "request a review",
+        "SWAO1",
+        "Notice of Appeal",
+        "oral hearing"
       ],
-      "title": "Appealing a social welfare decision: route and 60-day deadline",
-      "plainLanguageSummary": "For a decision by a Department of Social Protection Deciding Officer, official guidance says an appeal should generally be lodged within 60 days of the decision letter. If the person first asks the Deciding Officer to review the decision, the 60-day period runs from completion of that review.",
-      "content": "Department of Social Protection operational guidance says a person who is dissatisfied with a Deciding Officer's decision may appeal to the Social Welfare Appeals Office and should outline the grounds of appeal. The guidance says the appeal should be submitted within 60 days of the date of the decision letter. If the person first seeks a review by the Deciding Officer, the 60-day period runs from completion of that review. The Department identifies the online 'Make an Appeal' route through MyWelfare as the easiest and quickest option when the person has a verified MyGovID account; an alternative written route is also described. A decision letter should be read carefully for the decision, reasons, appeal rights and any scheme-specific instructions. The person should preserve the decision letter and relevant supporting documents and should not assume that asking questions or making an informal complaint pauses the appeal deadline. This record concerns decisions that are appealable to the Social Welfare Appeals Office; other public-service, immigration, housing or tax decisions may have different review and appeal routes and deadlines. If the deadline is close or has passed, contact the Appeals Office or a qualified adviser immediately to ask what options remain.",
+      "title": "Social welfare decision reviews and appeals: deadlines and routes",
+      "plainLanguageSummary": "A Department of Social Protection decision can often be reviewed by the deciding section; an appeal to the independent Social Welfare Appeals Office is available only for appealable payments. For decision letters dated on or after 28 April 2025, the normal appeal period is 60 days; older decision letters have a 21-day period. A review request does not require waiting before lodging an appeal.",
+      "content": "Citizens Information explains that a person who disagrees with a Department of Social Protection (DSP) decision may ask the DSP section that made the decision to review it. A review can be requested for any social welfare payment and has no fixed time limit in that guidance; it should be made in writing, explain why the decision is disputed and include supporting evidence where available. A separate appeal to the independent Social Welfare Appeals Office (SWAO) is available only for certain social welfare payments. A person may request a review, an appeal, or both where both routes are available; they do not have to wait for the review outcome before lodging an appeal. The appeal deadline depends on the date printed on the DSP decision letter: 60 days where the letter is dated on or after 28 April 2025, and 21 days where it is dated before that date. If an appeal is late, a person may ask the SWAO for extra time and explain the delay; for decision letters on or after 28 April 2025, the SWAO guidance says it will not consider an appeal received more than 180 days after the decision letter. The person can also ask the DSP section to review the decision. An appeal should explain why the decision is wrong, include the decision letter and copies of supporting evidence, and can request an oral hearing. Appeals can be submitted online through MyWelfare with a verified MyGovID account or by post using the SWAO1 form. Read the actual decision letter carefully because some payments do not have a SWAO appeal route and scheme-specific procedures may apply. If the deadline is close, submit the appeal within time with available documents and send further evidence later if needed; do not assume an informal enquiry pauses the deadline.",
       "whatThisDoesNotEstablish": [
-        "It does not determine whether a particular decision is appealable to the Social Welfare Appeals Office.",
-        "It does not establish entitlement to a payment or predict the result of an appeal.",
-        "It does not describe every scheme-specific exception, late-appeal issue or alternative review route.",
-        "It does not apply to every decision made by an Irish public body."
+        "It does not determine whether a particular payment or DSP decision is appealable to the SWAO.",
+        "It does not establish entitlement to a payment or predict the result of a review or appeal.",
+        "It does not guarantee that the SWAO will accept a late appeal or extend a deadline.",
+        "It does not apply to decisions made by other departments, local authorities, immigration bodies or tax authorities."
       ],
       "jurisdiction": "ireland",
       "source": {
-        "title": "Operational Guidelines: Domiciliary Care Allowance — Decisions, review and right of appeal",
-        "publisher": "Department of Social Protection",
+        "title": "How to appeal a social welfare decision",
+        "publisher": "Citizens Information",
         "sourceType": "official_guidance",
-        "url": "https://www.gov.ie/en/department-of-social-protection/publications/operational-guidelines-domiciliary-care-allowance/",
-        "pinpoint": "Decisions/Review and the right of Appeal; 60-day deadline; MyWelfare and written routes"
+        "url": "https://www.citizensinformation.ie/en/social-welfare/irish-social-welfare-system/social-welfare-appeals/",
+        "pinpoint": "Difference between review and appeal; eligible payment routes; 60-day/21-day deadlines based on decision-letter date; late appeal and 180-day limit; evidence; oral hearing; MyWelfare and SWAO1"
       },
       "legalReferences": [
         "Social Welfare Consolidation Act 2005, as amended"
@@ -832,9 +840,10 @@
       "reviewDue": "2027-01-14",
       "reviewedBy": "CICAN editorial source check (AI-assisted)",
       "notes": [
-        "Checked against the Department of Social Protection operational guidance on 2026-12-14.",
-        "The cited page is a scheme-specific operational guideline but describes the standard Deciding Officer appeal route and deadline; verify the exact appeal rights stated in the person's own decision letter.",
-        "Do not generalise this deadline to other departments, immigration decisions or non-social-welfare complaints."
+        "Checked against Citizens Information's appeal guidance, edited 8 May 2025, on 2026-12-14.",
+        "For a decision letter dated on or after 28 April 2025, the cited guidance states 60 days; for an earlier letter, it states 21 days.",
+        "A DSP review can be requested for any social welfare payment, but the SWAO appeal route is limited to specified payments. A review request does not require waiting before appealing.",
+        "If the deadline is close or passed, refer to the decision letter and contact the SWAO or a qualified adviser promptly."
       ]
     },
     {
@@ -1221,6 +1230,101 @@
         "Checked against Citizens Information waiting-list guidance on 2026-12-14.",
         "Offer refusal consequences are distinct for ordinary offers and CBL; do not combine the two rules.",
         "The two-week HAP transfer timing is important and should be stated with the date of the HAP confirmation letter as the reference point."
+      ]
+    },
+    {
+      "id": "housing-local-authority-refusal-complaint-ombudsman",
+      "domain": "housing-tenancy",
+      "topics": [
+        "social housing refused",
+        "housing application refusal",
+        "local authority complaint",
+        "internal review",
+        "appeal council housing",
+        "Ombudsman housing",
+        "housing list unfair treatment",
+        "12 months Ombudsman"
+      ],
+      "title": "Challenging a local-authority housing decision: complaint and Ombudsman route",
+      "plainLanguageSummary": "If a local authority refuses a housing application or handles an allocation unfairly, first use the council's own complaint or appeal process. If the issue remains unresolved, the Ombudsman can examine eligible complaints, generally within 12 months.",
+      "content": "The Office of the Ombudsman says it can examine complaints about local authorities, including housing applications that have been refused and complaints from people on a housing list who believe they were treated unfairly in an allocation. Before contacting the Ombudsman, a person must first try to resolve the issue with the local authority and use its internal complaints or appeals process where one exists. The Ombudsman can examine whether the application was handled in accordance with the Social Housing Assessment Regulations and whether the person was treated less favourably than applicants in similar circumstances. The Ombudsman cannot be used to jump the housing queue and does not make representations to a council simply to secure an earlier allocation. The general Ombudsman guidance says a complaint should normally be made within 12 months of the action or decision; special circumstances may be considered. A person should keep the council's written decision, reasons, application reference, internal review or complaint correspondence, relevant evidence and dates. This is a complaint about administrative fairness and process, not a substitute for any statutory appeal or court procedure that may apply. The Ombudsman also has limits on matters it can examine, including some reserved functions and issues already in legal proceedings.",
+      "whatThisDoesNotEstablish": [
+        "It does not decide whether a specific refusal was legally wrong or guarantee that the Ombudsman will investigate.",
+        "It does not guarantee that the Ombudsman will order a housing allocation or change a waiting-list position.",
+        "It does not replace a statutory appeal, judicial review or other time-sensitive legal procedure.",
+        "It does not extend the usual 12-month Ombudsman complaint period."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "The Ombudsman and complaints about local authorities; Before making a complaint",
+        "publisher": "Office of the Ombudsman",
+        "sourceType": "official_guidance",
+        "url": "https://www.ombudsman.ie/en/collection/dd0b2-information-factsheets/",
+        "pinpoint": "Housing application refusals; unfair allocation; use local-authority internal complaint/appeal first; limits on queue-jumping; general 12-month complaint period"
+      },
+      "legalReferences": [
+        "Social Housing Assessment Regulations 2011, as amended",
+        "Ombudsman Act 1980, as amended"
+      ],
+      "relatedRecordIds": [
+        "housing-social-support-eligibility-assessment",
+        "housing-social-housing-waiting-list-reviews-offers"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against current Office of the Ombudsman factsheets on 2026-12-14.",
+        "The Ombudsman requires the person to try the local authority's own complaint or appeal process first where available.",
+        "The Ombudsman investigates administrative fairness; it is not a housing allocation service and cannot be used to queue-jump."
+      ]
+    },
+    {
+      "id": "housing-right-to-reside-eu-social-housing-outdated-circular-case",
+      "domain": "housing-tenancy",
+      "topics": [
+        "EU citizen social housing",
+        "right to reside",
+        "Housing Circular 41/2012",
+        "outdated circular",
+        "social housing refusal EU national",
+        "Ombudsman right to reside",
+        "housing eligibility foreign national"
+      ],
+      "title": "EU citizens and social-housing residence tests: Ombudsman warning about outdated guidance",
+      "plainLanguageSummary": "The Ombudsman documented a case where an EU citizen's social-housing application was refused using an outdated circular. This is a warning not to apply old guidance automatically; a local authority must assess the current applicable residence rules and the person's circumstances.",
+      "content": "In a published case study, the Office of the Ombudsman described an EU citizen who had lived in Ireland for just over a year and whose social-housing application was refused after the local authority said she had not shown a right to reside. The authority had relied on Housing Circular 41/2012, which stated that EU citizens could access social housing only if actively employed or, if not working, after employment for more than a year. The Ombudsman investigated and found that local authorities had used outdated circular guidance when assessing right to reside and social-housing entitlement. The case demonstrates that a historical circular should not be treated as the current complete test for an EU citizen's right to reside. A person who receives a refusal based on residence should ask the local authority to identify the current legal and policy basis used, request the written reasons and use the council's review or complaints route. The correct assessment is fact-specific and may involve current EU free-movement law, residence rights and the person's circumstances. CICAN AI must not decide eligibility based only on nationality, employment status, or a simplified time-in-Ireland rule.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every EU citizen automatically qualifies for social housing.",
+        "It does not set out a complete current right-to-reside test or decide an individual's immigration or social-housing status.",
+        "It does not establish that the same historical error occurred in another person's case or in every local authority.",
+        "It does not replace current legal advice or an individual local-authority assessment."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Case Study: Local authorities used outdated circular for deciding ‘right to reside’ and entitlement to housing support",
+        "publisher": "Office of the Ombudsman",
+        "sourceType": "official_case_study",
+        "url": "https://ombudsman.ie/en/collection/6f1f5-case-study-local-authorities-used-outdated-circular-for-deciding-right-to-reside-and-entitlement-to-housing-support/",
+        "pinpoint": "Background and investigation; EU citizen; Housing Circular 41/2012; outdated guidance used to assess right to reside"
+      },
+      "legalReferences": [
+        "Housing (Miscellaneous Provisions) Act 2009, as amended",
+        "European Union free-movement and residence law, as applicable"
+      ],
+      "relatedRecordIds": [
+        "housing-social-support-eligibility-assessment",
+        "housing-local-authority-refusal-complaint-ombudsman"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the Office of the Ombudsman's case study, updated 11 September 2024, on 2026-12-14.",
+        "This is a documented case study, not a complete statement of current eligibility law. The historical circular described must not be presented as current policy.",
+        "The case reinforces that CICAN AI must not infer social-housing eligibility from nationality or a simplistic employment-duration rule."
       ]
     }
   ]

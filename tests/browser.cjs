@@ -210,6 +210,18 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const waitingListEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(waitingListEvidence, /Social housing waiting lists/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("The council refused my housing application. Can I complain to the Ombudsman?");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const complaintEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(complaintEvidence, /The Ombudsman and complaints about local authorities/);
+    await page.locator("#ai-clear-button").click();
+    await page.locator("#ai-chat-input").fill("I am an EU citizen and the council refused my housing application because I am not working");
+    await page.locator("#ai-send-button").click();
+    await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
+    const residenceEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
+    assert.match(residenceEvidence, /outdated circular/);
     await page.locator("#arrival-mode-button").click();
     assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
     assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);

@@ -210,8 +210,8 @@ test("catalogue retrieves social welfare appeal guidance with qualified 60-day d
   const results = engine.search("How do I appeal a social welfare decision?", catalogue.records, { today: "2026-12-14" });
   assert.ok(results.some(item => item.id === "social-protection-appealing-decision-60-days"));
   const record = catalogue.records.find(item => item.id === "social-protection-appealing-decision-60-days");
-  assert.match(record.content, /within 60 days/); assert.match(record.content, /completion of that review/);
-  assert.match(record.content, /verified MyGovID/); assert.match(record.whatThisDoesNotEstablish.join(" "), /does not apply to every decision/);
+  assert.match(record.content, /60 days/); assert.match(record.content, /21 days/); assert.match(record.content, /28 April 2025/); assert.match(record.content, /do not have to wait for the review outcome/);
+  assert.match(record.content, /verified MyGovID/); assert.match(record.content, /180 days/); assert.match(record.whatThisDoesNotEstablish.join(" "), /does not apply to decisions made by other departments/);
 });
 
 
@@ -294,4 +294,25 @@ test("catalogue retrieves waiting-list annual reviews and offer refusal conseque
   const record = catalogue.records.find(item => item.id === "housing-social-housing-waiting-list-reviews-offers");
   assert.match(record.content, /more than one reasonable offer/); assert.match(record.content, /within two weeks/);
   assert.match(record.content, /annual/);
+});
+
+
+test("catalogue distinguishes local-authority housing complaints from queue-jumping", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("The council refused my housing application. Can I complain to the Ombudsman?", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-local-authority-refusal-complaint-ombudsman"));
+  const record = catalogue.records.find(item => item.id === "housing-local-authority-refusal-complaint-ombudsman");
+  assert.match(record.content, /internal complaints or appeals process/); assert.match(record.content, /within 12 months/);
+  assert.match(record.content, /cannot be used to jump the housing queue/);
+});
+
+test("catalogue warns against applying outdated right-to-reside circular to EU housing cases", () => {
+  const fs = require("node:fs"); const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("I am an EU citizen and the council refused my housing application because I am not working", catalogue.records, { today: "2026-12-14" });
+  assert.ok(results.some(item => item.id === "housing-right-to-reside-eu-social-housing-outdated-circular-case"));
+  const record = catalogue.records.find(item => item.id === "housing-right-to-reside-eu-social-housing-outdated-circular-case");
+  assert.match(record.content, /Housing Circular 41\/2012/); assert.match(record.content, /outdated circular guidance/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not mean every EU citizen automatically qualifies/);
 });
