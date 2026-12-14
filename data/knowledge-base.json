@@ -2541,6 +2541,49 @@
         "The guide states that PRSI requirements vary by age and may include qualifying EU/UK insurance history in limited circumstances.",
         "The scheme is not the same as the HSE Medical Card Dental Treatment Services Scheme."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "status": "reviewed",
+      "checkedAt": "2026-12-14",
+      "reviewDue": "2027-01-14",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "health-dental-treatment-services-scheme-medical-card-adults",
+      "domain": "healthcare-hse",
+      "topics": [
+        "medical card dentist",
+        "adult dental treatment",
+        "Dental Treatment Services Scheme",
+        "DTSS",
+        "HSE dental scheme",
+        "medical card dental care",
+        "GP visit card dental",
+        "dental emergency medical card",
+        "HSE contracted dentist"
+      ],
+      "title": "HSE Dental Treatment Services Scheme for adult medical card holders",
+      "plainLanguageSummary": "The HSE Dental Treatment Services Scheme (DTSS) gives eligible adults aged 16 or over with a valid medical card access to a defined range of dental treatments through dentists contracted to the HSE. A GP Visit Card alone does not provide the same dental entitlement.",
+      "content": "The HSE Primary Care Reimbursement Service describes the Dental Treatment Services Scheme (DTSS) as a scheme for adults aged 16 or over who are eligible under the General Medical Services (GMS) scheme and have a valid medical card. Treatment is provided by dentists who hold a DTSS contract with the HSE. The HSE says the scheme prioritises access to emergency dental care for eligible patients; additional treatment may be considered in exceptional or high-risk cases and may require approval by a Principal Dental Surgeon. The HSE's dentist handbook lists treatment categories including dental examination, cleaning/prophylaxis, fillings, extractions, certain root-canal treatment, haemorrhage control, prescriptions and denture repairs; the precise entitlement depends on the treatment item and the patient's eligibility. A valid medical card should be presented, and the dentist must check eligibility and treatment entitlement before treatment begins. The HSE handbook distinguishes a GP Visit Card from a medical card: a GP Visit Card provides free GP visits but does not itself entitle the holder to free dental treatment under the DTSS. Contact the HSE Local Health Office or a dentist with a DTSS contract to ask about participating providers, local arrangements and the treatment available. Do not assume every dentist participates or that every dental procedure is covered.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether an individual has a valid medical card or meets GMS eligibility conditions.",
+        "It does not guarantee that a particular dentist participates, has capacity or offers an appointment.",
+        "It does not mean all dental treatments, dentures, cosmetic procedures or specialist work are automatically covered; some treatment requires prior clinical approval.",
+        "It does not provide a GP Visit Card holder with DTSS dental entitlement."
+      ],
+      "source": {
+        "title": "Information and Administrative Arrangements for Dentists — Primary Care Reimbursement Service",
+        "publisher": "Health Service Executive",
+        "sourceType": "official_guidance",
+        "url": "https://assets.hse.ie/media/documents/PCRS_handbook_for_Dentists.pdf",
+        "pinpoint": "Pages 5 and 8–11: GP Visit Card distinction, DTSS eligibility, treatment categories and approval for additional care"
+      },
+      "legalReferences": [],
+      "notes": [
+        "Checked against the HSE Primary Care Reimbursement Service dentist handbook and HSE National Contracts Office information on 2026-12-14.",
+        "The handbook revision chart records an update dated 11 June 2024; recheck the HSE source before future publication.",
+        "The HSE describes DTSS as applying to GMS-eligible adults aged 16 or over and says emergency dental care is prioritised.",
+        "Treatment-level entitlement must be checked by the contracted dentist; this record intentionally avoids promising a particular treatment or local appointment."
+      ]
     }
   ]
 }

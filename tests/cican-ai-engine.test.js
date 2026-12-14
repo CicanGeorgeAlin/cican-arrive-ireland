@@ -538,3 +538,11 @@ test("catalogue retrieves PRSI Treatment Benefit dental supports and eligibility
  const r=catalogue.records.find(x=>x.id==="consumer-adult-dental-treatment-benefit-prsi");
  assert.match(r.content,/€50 towards a scale and polish/); assert.match(r.content,/depend on age and circumstances/); assert.match(r.content,/before treatment/);
 });
+
+test("catalogue distinguishes adult medical-card DTSS from GP Visit Card dental entitlement", () => {
+ const fs=require("node:fs"),path=require("node:path"),catalogue=JSON.parse(fs.readFileSync(path.join(__dirname,"../data/knowledge-base.json"),"utf8"));
+ const results=engine.search("Does my medical card or GP visit card cover dental treatment?",catalogue.records,{today:"2026-12-14"});
+ assert.ok(results.some(x=>x.id==="health-dental-treatment-services-scheme-medical-card-adults"));
+ const r=catalogue.records.find(x=>x.id==="health-dental-treatment-services-scheme-medical-card-adults");
+ assert.match(r.content,/aged 16 or over/); assert.match(r.content,/does not itself entitle the holder to free dental treatment/); assert.match(r.content,/Principal Dental Surgeon/);
+});
