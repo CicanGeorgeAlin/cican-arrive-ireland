@@ -27,7 +27,7 @@ The experience is a short, friendly guided conversation that produces practical 
 
 ## Character cast
 
-The experience uses four recurring illustrated characters: CICAN as the friendly host, two newcomer characters who represent different arrival experiences, and a fictional Garda information guide for public-safety signposting. The real CICAN founder portrait is stored in `assets/cican.jpg` and used in every CICAN avatar position. The other three newcomer and fictional Garda illustrations come from `assets/characters-hd.png`. The older SVG sprite is retained as a fallback asset but is not the active avatar artwork. The Garda character is fictional and does not represent or speak for An Garda Síochána.
+The experience uses three clearly separated roles: CICAN as the friendly host, one newcomer companion who voices practical visitor questions, and a fictional Garda information character who appears selectively for official procedural and safety signposting. The real CICAN founder portrait is stored in `assets/cican.jpg` and used in every CICAN avatar position. The other three newcomer and fictional Garda illustrations come from `assets/characters-hd.png`. The older SVG sprite is retained as a fallback asset but is not the active avatar artwork. The Garda character is fictional and does not represent or speak for An Garda Síochána.
 
 ## Technology
 
@@ -48,7 +48,7 @@ The application includes browser-based speech features where supported. Micropho
 
 ## Status
 
-Early interactive build. The guided journey now asks pathway-specific stay-duration and permission questions, makes roadmap items conditional on the visitor's answers, and uses the four characters as conversation speakers. The fictional Garda guide appears in a clearly labelled public-safety signpost based on official Garda contact guidance (999/112 for emergencies; local Garda Station for non-emergency enquiries). It remains an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
+Early interactive build. The guided journey now asks pathway-specific stay-duration and permission questions, makes roadmap items conditional on the visitor's answers, and uses one newcomer voice rather than two similar newcomer speakers. The fictional Garda guide appears in a clearly labelled public-safety signpost based on official Garda contact guidance (999/112 for emergencies; local Garda Station for non-emergency enquiries). It remains an introductory signposting tool, not a complete eligibility checker or legal assessment. Each pathway and source must be researched, verified and expanded before being relied upon as a comprehensive newcomer guide.
 
 ## Independence
 
@@ -151,4 +151,9 @@ The deployment workflow now installs Chromium through Playwright and runs browse
 
 ## V1.15 — Interactive arrival crew and official information checkpoint
 
-CICAN now remains the host and asks every guided intake question in the friendly, humorous voice established at the start. The two newcomer characters interject with short, relevant questions and practical reactions after each answer, so the chat reads as a conversation among the arrival crew rather than a sequence of disconnected prompts. At the end, the experience changes tone into an official-information checkpoint: the fictional Garda character clearly identifies itself as fictional, limits its role to public-safety signposting, and directs immigration, PPS, tax, housing and healthcare questions to the linked public authorities. The two newcomers reinforce the evidence-first approach. The service-worker cache is version 29.
+CICAN now remains the host and asks every guided intake question in the friendly, humorous voice established at the start. The two newcomer characters interject with short, relevant questions and practical reactions after each answer, so the chat reads as a conversation among the arrival crew rather than a sequence of disconnected prompts. At the end, the experience changes tone into an official-information checkpoint: the fictional Garda character clearly identifies itself as fictional, limits its role to public-safety signposting, and directs immigration, PPS, tax, housing and healthcare questions to the linked public authorities. The newcomer reinforces the evidence-first approach. The service-worker cache is version 29.
+
+
+## V1.16 — Clear three-character conversation
+
+Simplified the arrival conversation to three distinct roles: CICAN hosts and asks the intake questions; one newcomer companion voices practical questions and reactions; and the fictional Garda information character appears selectively when an official procedural, work-permission, residence or family-route checkpoint is useful. The second newcomer no longer appears as a duplicate speaker or separate cast card. The Garda character remains clearly fictional and does not provide legal advice or make decisions. The service-worker cache is version 42.
