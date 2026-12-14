@@ -126,8 +126,10 @@ test("Student checklist distinguishes Stamp 2 and Stamp 2A work conditions", () 
 
 test("HSE checklist distinguishes GP Visit Cards and Medical Cards", () => {
   const app = read("app.js");
-  assert.match(app, /A GP Visit Card covers GP visits, but you still pay for medicines/);
-  assert.match(app, /children under 8, people aged 8 to 69, people aged 70 or over/);
+  assert.match(app, /A GP Visit Card covers GP visits, including participating out-of-hours GP services, but not medicines or hospital charges/);
+  assert.match(app, /children under 8 and people aged 70 or over generally qualify without a means test/);
+  assert.match(app, /If a Medical Card application is unsuccessful, the HSE says it will also assess the applicant for a GP Visit Card/);
+  assert.match(app, /You do not need a PPS Number or other documentation simply to visit a GP/);
   assert.match(app, /arrival in Ireland does not automatically mean you qualify/);
   assert.match(app, /medical-cards\/applying\/apply/);
 });
@@ -241,4 +243,15 @@ test("child arrival situations are conditional and produce proportionate reminde
   assert.ok(app.includes("Prepare the child's travel and care documents"));
   assert.ok(app.includes("Check the correct parent-and-child residence route"));
   assert.ok(app.includes("Do not send these documents to CICAN"));
+});
+
+test("child healthcare guidance distinguishes under-8 GP cards and public health nursing", () => {
+  const app = read("app.js");
+  assert.match(app, /key: "childUnder8"/);
+  assert.match(app, /Yes, a child is under 8/);
+  assert.match(app, /Connect with child health and public health nursing/);
+  assert.match(app, /free health and development checks for children from birth to age 5/);
+  assert.match(app, /Register an eligible child under 8 for a GP Visit Card/);
+  assert.match(app, /intend to live here for at least one year/);
+  assert.match(app, /A child who already has a Medical Card does not need a separate under-8 card/);
 });
