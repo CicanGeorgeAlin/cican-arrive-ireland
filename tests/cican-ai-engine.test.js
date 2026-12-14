@@ -252,5 +252,5 @@ test("catalogue retrieves Homeless HAP Dublin Place Finder support without guara
   assert.ok(results.some(item => item.id === "housing-homeless-hap-placefinder-dublin"));
   const record = catalogue.records.find(item => item.id === "housing-homeless-hap-placefinder-dublin");
   assert.match(record.content, /50% in the Dublin area/); assert.match(record.content, /deposit or rent in advance/);
-  assert.match(record.whatThisDoesNotEstablish.join(" "), /not a guaranteed/);
+  assert.match(record.whatThisDoesNotEstablish.join(" "), /does not guarantee/);
 });
