@@ -37,7 +37,7 @@
     if (!validDate(record.checkedAt) || !validDate(record.reviewDue)) return false;
     if (record.reviewDue < today || record.checkedAt > today) return false;
     if (!record.source || typeof record.source.url !== "string" || !record.source.url.startsWith("https://")) return false;
-    if (!record.source.title || !record.source.publisher || !record.title || !record.plainLanguageSummary) return false;
+    if (!record.source.title || !record.source.publisher || !record.source.sourceType || !record.title || !record.plainLanguageSummary || !record.reviewedBy) return false;
     if (record.supersededBy) return false;
     return true;
   }
