@@ -202,3 +202,16 @@ test("PPS Number guidance is conditional and does not direct jobseekers to apply
   assert.match(app, /You do not need a PPS Number if you are only looking for work/);
   assert.match(app, /services\.mywelfare\.ie\/en\/topics\/identity-services\/personal-public-service-pps-number/);
 });
+
+
+test("family journey distinguishes sponsor routes without deciding eligibility", () => {
+  const app = read("app.js");
+  assert.match(app, /key: "sponsorStatus"/);
+  assert.match(app, /An Irish citizen/);
+  assert.match(app, /An EU \/ EEA \/ Swiss citizen/);
+  assert.match(app, /A UK citizen/);
+  assert.match(app, /A non-EU citizen with Irish residence permission/);
+  assert.match(app, /A person granted international protection/);
+  assert.match(app, /this guide cannot assess eligibility/);
+  assert.match(app, /family-reunification-of-international-protection-holders/);
+});
