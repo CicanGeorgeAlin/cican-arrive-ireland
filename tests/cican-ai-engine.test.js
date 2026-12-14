@@ -536,5 +536,5 @@ test("catalogue retrieves PRSI Treatment Benefit dental supports and eligibility
  const results=engine.search("Can PRSI help pay for my dental examination and cleaning?",catalogue.records,{today:"2026-12-14"});
  assert.ok(results.some(x=>x.id==="consumer-adult-dental-treatment-benefit-prsi"));
  const r=catalogue.records.find(x=>x.id==="consumer-adult-dental-treatment-benefit-prsi");
- assert.match(r.content,/€50 towards a scale and polish/); assert.match(r.content,/depends on age and circumstances/); assert.match(r.content,/before treatment/);
+ assert.match(r.content,/€50 towards a scale and polish/); assert.match(r.content,/depend on age and circumstances/); assert.match(r.content,/before treatment/);
 });
