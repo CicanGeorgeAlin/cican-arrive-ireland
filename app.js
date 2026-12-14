@@ -39,7 +39,7 @@
     const avatar = document.createElement("div");
     avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
     avatar.setAttribute("role", "img");
-    avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival in green hoodie", "tourist-yellow": "New arrival in yellow hoodie", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVAL DUBLIN character");
+    avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVAL DUBLIN character");
     if (who === "user") row.append(bubble, avatar);
     else row.append(avatar, bubble);
     conversation.appendChild(row);
@@ -115,14 +115,14 @@
 
   function startPathway(path) {
     state.pathway = path;
-    state.tourist = path === "eu" ? "tourist-green" : "tourist-yellow";
+    state.tourist = "tourist-green";
     $("entry-choices").remove();
     addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : path === "cta" ? "Irish or UK citizen 🇮🇪" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
       ? "Lovely! Your European route has its own rules. You generally don't need an Irish employment permit, but we'll point you to the right residence and practical steps. No leprechaun paperwork required. 🍀"
       : path === "cta" ? "Welcome! 🇮🇪 Irish and UK citizens have rights under the Common Travel Area. We'll show you the practical steps and explain that family members who are not Irish or UK citizens may need a separate route."
       : "Welcome! 🌍 Your route depends on your nationality and Irish immigration permission. We'll help you check the right official steps — no guessing games with immigration rules.");
-    addMessage("I'll be your host — I'll ask the questions, keep the paperwork jokes coming, and make sure we don't miss a step. Our two newcomers will jump into the conversation with their own questions and experiences. ☘️");
+    addMessage("I'll be your host — I'll ask the questions, keep the paperwork jokes coming, and make sure we don't miss a step. Our new-arrival companion will share practical questions many people have. The Garda information checkpoint will step in only when an official rule or safety point needs highlighting. ☘️");
     askStep(0);
   }
 
@@ -147,17 +147,24 @@
         children: answer === "Yes, children are involved" ? "We'll add school, healthcare and family support signposts. Every child deserves a smooth start. 🎒" : answer === "No children" ? "Got it — we'll keep the checklist focused on your family situation. 😊" : "No problem. You can still use the general family information whenever you need it. ❤️"
       })[step.key];
       addMessage(reaction, "bot", "cican");
-      const newcomerDialogue = ({
-        purpose: answer === "Work" ? ["tourist-green","A job is exciting — but I had questions about PPS Numbers and starting work! 💼"] : answer === "Study" ? ["tourist-yellow","I came to study too. I want to know what to sort out before classes begin. 📚"] : answer === "Join family" ? ["tourist-green","Family journeys can be complicated. I'm glad we're checking the right route. ❤️"] : ["tourist-yellow","Sometimes you arrive without a fixed plan. That's okay — let's take it one step at a time. 😊"],
-        arrived: answer === "I've arrived" ? ["tourist-yellow","I remember that first day! Transport, a place to stay, and a phone were top of my list. 🚌"] : answer === "Arriving soon" ? ["tourist-green","Before you fly, keep your travel documents and first address easy to find. ✈️"] : ["tourist-yellow","Even if you've been here a while, it's worth checking what is still outstanding. ☘️"],
-        accommodation: answer === "Still looking" ? ["tourist-green","Please be careful with deposits and listings. I nearly fell for a rental scam! 🏡"] : answer === "Temporary accommodation" ? ["tourist-yellow","Keep your booking confirmation and check-in details handy. It makes the first nights easier. 🧳"] : ["tourist-green","Having an address helps, but let's check which proof each service accepts. 🏠"],
-        work: answer === "I have a job" ? ["tourist-yellow","Remember to check the tax and payroll steps with Revenue. 💶"] : answer === "Looking for work" ? ["tourist-green","Let's make sure the work-permission rules for your pathway are clear first. 🔎"] : ["tourist-yellow","Good — we can leave out the steps that don't apply to you. 😊"],
-        duration: ["tourist-green","The length of stay can change the rules, so it's good we checked. 📅"],
-        permission: ["tourist-yellow","If anything is unclear, let's use the official immigration guidance rather than guess. 🛂"],
-        familyPlan: ["tourist-green","The sponsor's status matters. Let's make sure we're following the correct family route. ❤️"],
-        children: ["tourist-yellow","For children, school and healthcare arrangements can be just as important as the paperwork. 🎒"]
+      const arrivalDialogue = ({
+        purpose: answer === "Work" ? "I am thinking about my first payslip and what I need before starting work. 💼" : answer === "Study" ? "I want to know what I should arrange before my course begins. 📚" : answer === "Join family" ? "I want to make sure I am following the right route for my family. ❤️" : "I am still figuring things out. It is helpful to take this one step at a time. 😊",
+        arrived: answer === "I have arrived" ? "There is a lot to organise on the first days — transport, somewhere to stay and a phone. 🚌" : answer === "Arriving soon" ? "I will keep my travel documents and first address details easy to find. ✈️" : "Even after settling in, I may still have a few things to sort out. ☘️",
+        accommodation: answer === "Still looking" ? "How can I spot a rental scam before I send money or a deposit? 🏡" : answer === "Temporary accommodation" ? "I will keep my booking confirmation and check-in details handy. 🧳" : "I have an address, but I may need different proof for different services. 🏠",
+        work: answer === "I have a job" ? "What should I do about tax and payroll before my first payday? 💶" : answer === "Looking for work" ? "I need to check whether my immigration route allows me to work. 🔎" : "Good to know — I can focus on the steps that apply to me. 😊",
+        duration: "I had not realised the length of my stay could change which rules apply. 📅",
+        permission: "I do not want to guess about my permission. I will check the official instructions for my own situation. 🛂",
+        familyPlan: "I can see why the family member status matters. I want to check the route before making plans. ❤️",
+        children: "For children, school and healthcare arrangements matter just as much as the paperwork. 🎒"
       })[step.key];
-      if (newcomerDialogue) addMessage(newcomerDialogue[1], "bot", newcomerDialogue[0]);
+      if (arrivalDialogue) addMessage(arrivalDialogue, "bot", "tourist-green");
+      const gardaCheckpoint = ({
+        work: "Official information check: the right to work depends on your citizenship and, where relevant, the conditions of your immigration permission. Check the official work-permission guidance before starting a job.",
+        duration: state.pathway === "non-eu" ? "Official information check: if you are a non-EU/EEA/Swiss/UK national, permission and registration rules depend on your circumstances and intended stay. Use Immigration Service Delivery current instructions for your route." : null,
+        permission: "Official information check: a visa and permission to remain are not the same thing. Follow the conditions and registration instructions attached to your own permission, and contact Immigration Service Delivery if anything is unclear.",
+        familyPlan: "Official information check: family reunification is not automatic. The route depends on the sponsor status, your relationship and the applicable policy. Check the current official family route before making travel plans."
+      })[step.key];
+      if (gardaCheckpoint) addMessage(gardaCheckpoint + " I am a fictional educational character, not a real Garda officer or legal adviser. ☘️", "bot", "garda");
       askStep(index + 1);
     });
   }
@@ -548,8 +555,7 @@
     conversation.appendChild(card);
     addMessage("Now let's switch from friendly arrival chat to the official information checkpoint. I'll keep the questions human; the links in your plan will take you to the public bodies that make the actual rules and decisions. ☘️", "bot", "cican");
     addMessage("A quick clarification: I'm the fictional Garda information character, not a real officer. I can point you to official Garda safety contacts, but I cannot decide immigration status or give legal advice. For immigration, PPS, tax, housing and healthcare, follow the official department links in your checklist.", "bot", "garda");
-    addMessage("That makes sense. We'll use the official sources, not rumours or guesses. And we'll keep asking the questions newcomers actually have. 💚", "bot", "tourist-green");
-    addMessage("Exactly — friendly conversation first, reliable public information when it matters. ☘️", "bot", "tourist-yellow");
+    addMessage("That helps. I know where to check the official information instead of relying on rumours. 💚", "bot", "tourist-green");
     addMessage("One important safety signpost before you go: if someone is in immediate danger, or a crime is happening now, call 999 or 112. For non-emergency reports, contact your local Garda Station. Please use the official contact information below.", "bot", "garda");
     const restart = document.createElement("button");
     restart.className = "restart-button";
