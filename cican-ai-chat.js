@@ -16,6 +16,7 @@
   const engine = window.CICAN_AI_ENGINE;
   const characters = window.CICAN_CHARACTER_SYSTEM;
   let records = [];
+  let lastQuestion = "";
   const portrait = {
     cican: "./assets/cican.jpg",
     arrival: visitorPortrait(),
@@ -86,13 +87,18 @@
     conversation.replaceChildren();
     addMessage("cican", "Welcome to Ask CICAN AI. Tell me what you need help with. I'll identify the relevant specialist and search only reviewed, in-date information.");
   }
+  function isFollowUpQuestion(query) {
+    const words = query.split(/\\s+/).filter(Boolean).length;
+    return words <= 7 && /^(and\\b|what about\\b|how about\\b|what if\\b|does that\\b|is that\\b|how long\\b|what happens if\\b|is it\\b|are they\\b|will that\\b)/i.test(query);
+  }
   function askQuestion(question) {
     const query = String(question || "").trim();
     if (!query) return;
     addMessage("arrival", query, true);
     input.value = "";
     send.disabled = true;
-    const specialist = characters && characters.getSpecialistForTopic(query);
+    const searchQuery = lastQuestion && isFollowUpQuestion(query) ? lastQuestion + " " + query : query;
+    const specialist = characters && characters.getSpecialistForTopic(searchQuery);
     if (!specialist) {
       addMessage("cican", "I want to bring in the right person rather than guess. Is your question mainly about local council services, work and tax, health and family, Garda procedures, or legal rights?");
       status.textContent = "Choose a topic or add one detail so CICAN can route your question.";
@@ -101,8 +107,9 @@
       return;
     }
     addMessage("cican", "This sounds like a " + specialist.role.toLowerCase() + " question. I'm bringing in the " + specialist.name + " to help us find the right information.");
-    const results = engine ? engine.search(query, records) : [];
-    const reply = engine ? engine.buildEvidenceReply(query, results) : {
+    lastQuestion = searchQuery;
+    const results = engine ? engine.search(searchQuery, records) : [];
+    const reply = engine ? engine.buildEvidenceReply(searchQuery, results) : {
       status: "not_found",
       text: "The evidence search is temporarily unavailable. I don't want to guess about Irish law or public services.",
       sources: []
@@ -127,6 +134,7 @@
     button.addEventListener("click", () => askQuestion(button.dataset.aiQuery));
   });
   if (clear) clear.addEventListener("click", () => {
+    lastQuestion = "";
     addWelcome();
     status.textContent = "Conversation cleared. Ask another question when you're ready.";
     input.value = "";
