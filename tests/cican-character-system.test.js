@@ -13,6 +13,7 @@ test("specialist routing selects the relevant public-service character", () => {
   assert.equal(characters.getSpecialistForTopic("employment rights and PAYE tax").id, "work");
   assert.equal(characters.getSpecialistForTopic("GP and medical card").id, "health");
   assert.equal(characters.getSpecialistForTopic("immigration residence permission").id, "rights");
+  assert.equal(characters.getSpecialistForTopic("Can I get a refund for faulty goods?").id, "rights");
   assert.equal(characters.getSpecialistForTopic("unclassified question"), null);
 });
 
