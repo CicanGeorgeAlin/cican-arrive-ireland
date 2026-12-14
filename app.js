@@ -13,7 +13,7 @@
   const soundToggle = $("sound-toggle");
   const SAVED_PLAN_KEY = "cican-arrive-plan-v1";
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, children: null, step: 0 };
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, familyRelationship: null, children: null, step: 0 };
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -101,6 +101,7 @@
       shared.push(
         { key: "familyPlan", prompt: "What's your family situation? ❤️", options: [["🤝","I'm joining family already in Ireland"],["👨‍👩‍👧","We're arriving together"],["✈️","My family will join me later"],["🤔","I'm not sure yet"]] },
         ...(state.familyPlan === "I'm joining family already in Ireland" ? [{ key: "sponsorStatus", prompt: "Which description best fits the person you're joining? This helps us find official guidance; it does not decide eligibility. 🧭", options: [["🇮🇪","An Irish citizen"],["🇪🇺","An EU / EEA / Swiss citizen"],["🇬🇧","A UK citizen"],["🛂","A non-EU citizen with Irish residence permission"],["🕊️","A person granted international protection"],["🤔","I'm not sure"]] }] : []),
+        ...(state.familyPlan === "I'm joining family already in Ireland" ? [{ key: "familyRelationship", prompt: "Which family relationship best describes you? Choose the closest option; this is only to find the right official guidance. ❤️", options: [["💍","Spouse or civil partner"],["❤️","De facto partner"],["🧒","Child under 18"],["🧑","Adult child who may be dependent"],["👵","Dependent parent"],["👪","Another family member"],["🤔","I'm not sure"]] }] : []),
         { key: "children", prompt: "Are any children moving with you or joining you? 🧒", options: [["👧","Yes, children are involved"],["👤","No children"],["🤔","I'd rather not say"]] }
       );
     }
@@ -157,6 +158,7 @@
         permission: "I do not want to guess about my permission. I will check the official instructions for my own situation. 🛂",
         familyPlan: "I can see why the family member status matters. I want to check the route before making plans. ❤️",
         sponsorStatus: "I will check the official route for that person's status and my own family category before making travel plans. ❤️",
+        familyRelationship: "I will check the exact family category and evidence requirements on the official page. ❤️",
         children: "For children, school and healthcare arrangements matter just as much as the paperwork. 🎒"
       })[step.key];
       if (arrivalDialogue) addMessage(arrivalDialogue, "bot", "tourist-green");
@@ -165,7 +167,8 @@
         duration: state.pathway === "non-eu" ? "Official information check: if you are a non-EU/EEA/Swiss/UK national, permission and registration rules depend on your circumstances and intended stay. Use Immigration Service Delivery current instructions for your route." : null,
         permission: "Official information check: a visa and permission to remain are not the same thing. Follow the conditions and registration instructions attached to your own permission, and contact Immigration Service Delivery if anything is unclear.",
         familyPlan: "Official information check: family reunification is not automatic. The route depends on the sponsor status, your relationship and the applicable policy. Check the current official family route before making travel plans.",
-        sponsorStatus: "Official information check: this sponsor description is only a starting point. Eligibility can depend on the exact immigration permission, relationship, application date, waiting periods, finances and evidence. I am a fictional educational character, not a real Garda officer or legal adviser."
+        sponsorStatus: "Official information check: this sponsor description is only a starting point. Eligibility can depend on the exact immigration permission, relationship, application date, waiting periods, finances and evidence. I am a fictional educational character, not a real Garda officer or legal adviser.",
+        familyRelationship: "Official information check: family categories are not interchangeable. Some routes include only a spouse or partner and minor children; dependent parents or adult children may face stricter dependency and financial tests, while other relatives may not qualify. Check the precise route. I am a fictional educational character, not a real Garda officer or legal adviser."
       })[step.key];
       if (gardaCheckpoint) addMessage(gardaCheckpoint + " I am a fictional educational character, not a real Garda officer or legal adviser. ☘️", "bot", "garda");
       askStep(index + 1);
@@ -279,7 +282,27 @@
           "A non-EU citizen with Irish residence permission": task("🛂","Check whether the non-EEA sponsor can bring family","Only certain immigration categories can sponsor under the non-EEA family reunification policy. For example, some employment-permit and Stamp 4 categories may qualify, while many student and graduate permissions do not. Check the sponsor category, relationship, waiting period, finances and accommodation rules.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-a-non-eea-non-swiss-national/","NON-EEA SPONSOR RULES"),
           "A person granted international protection": task("🕊️","Check the separate international-protection family route","Family reunification for people granted international protection is handled under a separate statutory procedure from the general non-EEA policy. The rules changed in 2026 and include a general two-year waiting period, with specific conditions and exceptions. Check the current official procedure before acting.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/family-reunification-of-international-protection-holders/","INTERNATIONAL PROTECTION FAMILY ROUTE")
         };
-        const routeTask = sponsorRoutes[state.sponsorStatus];
+        const relationshipNotes = {
+          "Spouse or civil partner": "Your selected category is spouse or civil partner. Check how the relevant route defines and proves the relationship, and whether any prior-relationship or cohabitation conditions apply.",
+          "De facto partner": "Your selected category is de facto partner. Routes may require evidence of a durable, genuine relationship and a period of cohabitation; the exact test differs by route.",
+          "Child under 18": "Your selected category is a child under 18. Check age, unmarried/dependency rules, birth or adoption evidence, and any custody or other-parent consent requirements before travel.",
+          "Adult child who may be dependent": "Your selected category is a potentially dependent adult child. Some routes require serious medical or psychological dependency, long-term support evidence and higher financial thresholds; ordinary adult-child status alone is not enough.",
+          "Dependent parent": "Your selected category is a potentially dependent parent. Some routes require substantial evidence of dependency, limited alternative support and higher sponsor financial thresholds; age and route-specific rules also differ.",
+          "Another family member": "Your selected category is another family member. Extended relatives are not automatically eligible. Some routes allow only narrow exceptional or permitted-family-member assessments, with strict evidence and conditions.",
+          "I'm not sure": "Confirm the legal family category before making plans. The same everyday description can be treated differently across immigration routes."
+        };
+        const relationshipNote = relationshipNotes[state.familyRelationship] || relationshipNotes["I'm not sure"];
+        if (state.sponsorStatus === "An Irish citizen" && state.familyRelationship === "Another family member") {
+          tasks.push(task("🧭","Check the exceptional Irish-national family route",relationshipNote + " ISD says other relatives are generally not eligible unless exceptional circumstances arise. Read the policy carefully before considering an application.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-irish-national/","IRISH NATIONAL FAMILY CATEGORIES"));
+        } else {
+          const routeTask = sponsorRoutes[state.sponsorStatus];
+          if (routeTask) {
+            routeTask.description += " " + relationshipNote;
+            tasks.push(routeTask);
+          } else {
+            tasks.push(task("🧭","Identify the sponsor's exact status and your family category",relationshipNote + " Ask the person you are joining to confirm their citizenship and, if relevant, exact Irish immigration permission or protection status. This guide cannot decide eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","COMPARE OFFICIAL FAMILY ROUTES"));
+          }
+        }
         if (routeTask) tasks.push(routeTask);
         else tasks.push(task("🧭","Identify the sponsor's exact status and your route","Ask the person you are joining to confirm their citizenship and, if relevant, their exact Irish immigration permission or protection status. Then compare the official routes. Different rules apply and this guide cannot decide eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","COMPARE OFFICIAL FAMILY ROUTES"));
       }
