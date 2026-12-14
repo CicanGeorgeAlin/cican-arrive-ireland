@@ -156,6 +156,8 @@ async function main() {
     assert.match(result, /Find schools and contact them about enrolment/);
     assert.match(result, /Prepare the child's travel and care documents/);
     assert.match(result, /Check your child's vaccination record/);
+    assert.match(result, /Connect with child health and public health nursing/);
+    assert.match(result, /Register an eligible child under 8 for a GP Visit Card/);
     assert.doesNotMatch(result, /Check the correct parent-and-child residence route/);
 
     // A parent joining a child already in Ireland gets a route-specific caution.
@@ -173,6 +175,8 @@ async function main() {
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Check the correct parent-and-child residence route/);
     assert.match(result, /does not automatically give permission to enter/);
+    assert.match(result, /Connect with child health and public health nursing/);
+    assert.doesNotMatch(result, /Register an eligible child under 8 for a GP Visit Card/);
 
     // No children means no child-arrival follow-up or child-specific tasks.
     await restart("non-eu");
@@ -188,6 +192,7 @@ async function main() {
     result = await page.locator(".result-card").innerText();
     assert.doesNotMatch(result, /Find schools and contact them about enrolment/);
     assert.doesNotMatch(result, /Check your child's vaccination record/);
+    assert.doesNotMatch(result, /Does this include a child under 8/);
 
     // Other relatives are not treated as automatically eligible under the Irish-national route.
     await restart("non-eu");
