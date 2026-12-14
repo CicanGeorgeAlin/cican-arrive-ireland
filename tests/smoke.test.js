@@ -165,8 +165,8 @@ test("CICAN hosts a three-character conversation with one newcomer and selective
 test("child arrival guidance covers evidence-based vaccine catch-up and Child Benefit conditions", () => {
   const app = read("app.js");
   assert.match(app, /compare it with the Irish schedule/);
-  assert.match(app, /depends on your child's date of birth and previous documented doses/);
-  assert.match(app, /an interrupted course usually does not need to be restarted/);
+  assert.match(app, /catch-up plan depends on the child's date of birth and documented previous doses/);
+  assert.match(app, /Local Immunisation Office can help with vaccination records and certificates/);
   assert.match(app, /aged 16 to 18 and in full-time education or training/);
   assert.match(app, /Habitual Residence Condition \(HRC\)/);
   assert.match(app, /EU\/EEA worker and cross-border family-benefit rules can differ/);
