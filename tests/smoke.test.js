@@ -255,3 +255,20 @@ test("child healthcare guidance distinguishes under-8 GP cards and public health
   assert.match(app, /intend to live here for at least one year/);
   assert.match(app, /A child who already has a Medical Card does not need a separate under-8 card/);
 });
+
+
+test("always-visible emergency panel distinguishes emergency, urgent GP, injury unit and information routes", () => {
+  const html = read("index.html");
+  const sources = read("sources.html");
+  const sw = read("sw.js");
+  assert.match(html, /id="emergency-title"/);
+  assert.match(html, /Call 112 or 999/);
+  assert.match(html, /appointment[s]?; it is not a walk-in service/);
+  assert.match(html, /HSE Live can help with general questions/);
+  assert.match(html, /It is not an emergency line/);
+  assert.match(html, /when-to-visit-an-injury-unit/);
+  assert.match(sources, /when-to-call-112-or-999/);
+  assert.match(sources, /when-to-go-to-a-gp-out-of-hours/);
+  assert.match(sources, /preparing-for-an-emergency/);
+  assert.match(sw, /cican-arrive-v49/);
+});
