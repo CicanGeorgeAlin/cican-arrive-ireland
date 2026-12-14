@@ -41,7 +41,8 @@
   function mount(doc) {
     const grid = doc.getElementById("cast-grid");
     if (!grid) return;
-    const storage = doc.defaultView && doc.defaultView.localStorage;
+    let storage = null;
+    try { storage = doc.defaultView && doc.defaultView.localStorage; } catch (_) {}
     let selected = getSavedAvatar(storage);
     const avatarPath = (id) => id === "arrival" ? "./assets/characters/arrival-" + selected + ".svg"
       : id === "cican" ? "./assets/cican.jpg" : "./assets/characters/" + roster.find(item => item.id === id).avatar;
