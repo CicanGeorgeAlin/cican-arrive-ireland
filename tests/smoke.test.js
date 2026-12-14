@@ -220,9 +220,13 @@ test("family journey distinguishes sponsor routes without deciding eligibility",
   assert.match(app, /A person granted international protection/);
   assert.match(app, /this guide cannot assess eligibility/);
   assert.match(app, /family-reunification-of-international-protection-holders/);
-  assert.match(app, /section 204 provides a separate process for qualifying family members already in Ireland/);
-  assert.match(app, /section 205 covers eligible family members outside Ireland/);
-  assert.match(app, /12 months from the sponsor.s grant of protection/);
+  assert.match(app, /section 204 is a narrow in-country route/);
+  assert.match(app, /physically in Ireland on the application date/);
+  assert.match(app, /whether lawfully or unlawfully/);
+  assert.match(app, /within 12 months of the sponsor.s grant/);
+  assert.match(app, /Section 205 provides permission to enter and reside for eligible family members not covered by section 204/);
+  assert.match(app, /two years after the sponsor.s grant/);
+  assert.match(app, /ISD.s public overview currently highlights the two-year rule but does not explain the section 204 in-country route/);
 });
 
 
