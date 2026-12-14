@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "description": "Only records with status reviewed and an in-date reviewDue may be used by CICAN AI. Empty until each entry has been checked against its source.",
+  "records": []
+}
