@@ -87,6 +87,20 @@ async function main() {
     await page.locator('[data-visitor-avatar="man"]').click();
     assert.equal(await page.locator('[data-visitor-avatar="man"]').getAttribute("aria-pressed"), "true");
 
+    // Ask CICAN AI is a second mode inside the same chat card and fails safely without reviewed records.
+    await page.locator("#ask-ai-mode-button").click();
+    await page.locator("#ask-ai-panel").waitFor({ state: "visible" });
+    assert.equal(await page.locator("#arrival-mode-panel").isVisible(), false);
+    await page.locator("#ai-chat-input").fill("I have a question about Dublin City Council housing services");
+    await page.locator("#ai-send-button").click();
+    await page.getByText("Council & Community Guide", { exact: true }).waitFor({ state: "visible" });
+    const aiReply = await page.locator("#ai-conversation").innerText();
+    assert.match(aiReply, /reviewed evidence library for this area is still being built/);
+    assert.equal(await page.locator(".ai-evidence-card").count(), 0);
+    await page.locator("#arrival-mode-button").click();
+    assert.equal(await page.locator("#arrival-mode-panel").isVisible(), true);
+    assert.equal(await page.locator("#ask-ai-panel").isVisible(), false);
+
     // Common Travel Area route
     await page.locator('[data-path="cta"]').click();
     await answer("Work");
