@@ -49,7 +49,8 @@ test("draft, in-review, expired, future-dated and superseded records are exclude
 test("records without a secure source or required source details are excluded", () => {
   const records = [
     currentRecord({ id: "http", source: { title: "RTB", publisher: "RTB", url: "http://example.org" } }),
-    currentRecord({ id: "missing-publisher", source: { title: "RTB", url: "https://www.rtb.ie/" } })
+    currentRecord({ id: "missing-publisher", source: { title: "RTB", url: "https://www.rtb.ie/" } }),
+    currentRecord({ id: "missing-reviewer", reviewedBy: "" })
   ];
   assert.deepEqual(engine.search("rental deposit", records, { today: "2026-12-14" }), []);
 });
