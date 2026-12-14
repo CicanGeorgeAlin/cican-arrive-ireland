@@ -59,7 +59,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v49/);
+  assert.match(sw, /cican-arrive-v50/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -277,5 +277,14 @@ test("always-visible emergency panel distinguishes emergency, urgent GP, injury 
   assert.match(sources, /when-to-call-112-or-999/);
   assert.match(sources, /when-to-go-to-a-gp-out-of-hours/);
   assert.match(sources, /preparing-for-an-emergency/);
-  assert.match(sw, /cican-arrive-v49/);
+  assert.match(sw, /cican-arrive-v50/);
+});
+
+
+test("mobile text remains comfortably readable at narrow widths", () => {
+  const css = read("styles.css");
+  assert.match(css, /\.message\{font-size:16px\}/);
+  assert.match(css, /\.option-button\{font-size:14px\}/);
+  assert.match(css, /\.task small,\.task a\{font-size:14px\}/);
+  assert.match(css, /\.emergency-item p\{font-size:14px\}/);
 });
