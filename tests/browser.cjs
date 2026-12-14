@@ -123,6 +123,36 @@ async function main() {
     assert.doesNotMatch(result, /FIND AN EIRCODE/);
     assert.doesNotMatch(await page.locator("#conversation").innerText(), /Have you already been granted permission to remain in Ireland/);
 
+    // Family route asks for sponsor status only when joining someone already in Ireland.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("I'm joining family already in Ireland");
+    await answer("An Irish citizen");
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check the Irish-citizen family route/);
+    assert.match(result, /cannot assess eligibility/);
+    assert.match(await page.locator("#conversation").innerText(), /This helps us find official guidance; it does not decide eligibility/);
+
+    // Sponsor status is not asked for people arriving together.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("We're arriving together");
+    assert.doesNotMatch(await page.locator("#conversation").innerText(), /Which description best fits the person you're joining/);
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check the family reunification route/);
+
     // Non-EU long stay asks the additional permission question
     await restart("non-eu");
     await answer("Work");
