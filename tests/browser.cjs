@@ -101,7 +101,7 @@ async function main() {
     await page.locator("#ai-chat-input").fill("How much annual leave do employees get in Ireland?");
     await page.locator("#ai-send-button").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
-    const evidenceText = await page.locator("#ai-conversation .ai-evidence-card").innerText();
+    const evidenceText = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(evidenceText, /Workplace Relations Commission/);
     assert.equal(await page.locator("#ai-conversation .ai-evidence-card a").first().getAttribute("href"), "https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/");
     assert.match(evidenceText, /Editorial check: CICAN editorial source check \(AI-assisted\) \(not legal-professional approval\)/);
