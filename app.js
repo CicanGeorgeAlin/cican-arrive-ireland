@@ -303,8 +303,6 @@
             tasks.push(task("🧭","Identify the sponsor's exact status and your family category",relationshipNote + " Ask the person you are joining to confirm their citizenship and, if relevant, exact Irish immigration permission or protection status. This guide cannot decide eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","COMPARE OFFICIAL FAMILY ROUTES"));
           }
         }
-        if (routeTask) tasks.push(routeTask);
-        else tasks.push(task("🧭","Identify the sponsor's exact status and your route","Ask the person you are joining to confirm their citizenship and, if relevant, their exact Irish immigration permission or protection status. Then compare the official routes. Different rules apply and this guide cannot decide eligibility.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","COMPARE OFFICIAL FAMILY ROUTES"));
       }
       if (state.children === "Yes, children are involved") {
         tasks.push(task("🏫","Find schools and contact them about enrolment","Use the Department of Education's Find a School map to identify primary and post-primary schools, then contact schools directly to ask about places and their published admissions policy and annual admissions notice. You can apply to more than one school, but accept only one place. If you cannot find a place or need help with enrolment, contact Tusla's Education Welfare Service (TESS). The map is a search tool, not an enrolment application.","https://www.gov.ie/en/department-of-education/services/find-a-school/","FIND A SCHOOL"));
