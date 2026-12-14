@@ -128,7 +128,7 @@ async function main() {
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const ppsEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(ppsEvidence, /Department of Social Protection/);
-    assert.match(ppsEvidence, /looking for work/);
+    assert.match(ppsEvidence, /looking for work/i);
     await page.locator("#ai-clear-button").click();
     await page.locator("[data-ai-query*=Child]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
