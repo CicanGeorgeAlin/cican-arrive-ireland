@@ -133,11 +133,44 @@ async function main() {
     await answer("Not yet / still checking");
     await answer("I'm joining family already in Ireland");
     await answer("An Irish citizen");
+    await answer("Spouse or civil partner");
     await answer("No children");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Check the Irish-citizen family route/);
     assert.match(result, /cannot assess eligibility/);
     assert.match(await page.locator("#conversation").innerText(), /This helps us find official guidance; it does not decide eligibility/);
+
+    // Other relatives are not treated as automatically eligible under the Irish-national route.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("I'm joining family already in Ireland");
+    await answer("An Irish citizen");
+    await answer("Another family member");
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check the exceptional Irish-national family route/);
+    assert.match(result, /generally not eligible unless exceptional circumstances arise/);
+
+    // Dependent adult relatives receive an explicit warning about higher thresholds and dependency.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("I'm joining family already in Ireland");
+    await answer("A non-EU citizen with Irish residence permission");
+    await answer("Adult child who may be dependent");
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /potentially dependent adult child/);
+    assert.match(result, /serious medical or psychological dependency/);
 
     // Sponsor status is not asked for people arriving together.
     await restart("non-eu");
