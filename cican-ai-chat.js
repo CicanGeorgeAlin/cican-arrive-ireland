@@ -88,8 +88,8 @@
     addMessage("cican", "Welcome to Ask CICAN AI. Tell me what you need help with. I'll identify the relevant specialist and search only reviewed, in-date information.");
   }
   function isFollowUpQuestion(query) {
-    const words = query.split(/\\s+/).filter(Boolean).length;
-    return words <= 7 && /^(and\\b|what about\\b|how about\\b|what if\\b|does that\\b|is that\\b|how long\\b|what happens if\\b|is it\\b|are they\\b|will that\\b)/i.test(query);
+    const words = query.split(/\s+/).filter(Boolean).length;
+    return words <= 7 && /^(and\b|what about\b|how about\b|what if\b|does that\b|is that\b|how long\b|what happens if\b|is it\b|are they\b|will that\b)/i.test(query);
   }
   function askQuestion(question) {
     const query = String(question || "").trim();
