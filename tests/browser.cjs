@@ -106,7 +106,7 @@ async function main() {
     assert.equal(await page.locator("#ai-conversation .ai-evidence-card a").first().getAttribute("href"), "https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/");
     assert.match(evidenceText, /Editorial check: CICAN editorial source check \(AI-assisted\) \(not legal-professional approval\)/);
     await page.locator("#ai-clear-button").click();
-    await page.locator("[data-ai-query*=minimum-wage]").click();
+    await page.locator("[data-ai-query*=minimum]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
     const minimumWageEvidence = await page.locator("#ai-conversation .ai-evidence-card").first().innerText();
     assert.match(minimumWageEvidence, /Workplace Relations Commission/);
