@@ -204,6 +204,8 @@ test("PPS Number guidance is conditional and does not direct jobseekers to apply
   const app = read("app.js");
   assert.match(app, /if \(state\.work === "I have a job" \|\| state\.children === "Yes, children are involved"\)/);
   assert.match(app, /You do not need a PPS Number if you are only looking for work/);
+  assert.match(app, /basic MyGovID account and an in-person appointment for residents/);
+  assert.match(app, /If you already have a PPS Number, do not apply for another/);
   assert.match(app, /services\.mywelfare\.ie\/en\/topics\/identity-services\/personal-public-service-pps-number/);
 });
 
