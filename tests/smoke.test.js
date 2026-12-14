@@ -10,7 +10,7 @@ test("all required application assets exist", () => {
   for (const file of [
     "index.html", "styles.css", "app.js", "i18n.js",
     "manifest.webmanifest", "icon.svg", "sw.js",
-    "assets/cican.jpg", "assets/characters-hd.png", "privacy.html", "sources.html"
+    "assets/cican.jpg", "assets/characters-hd.png", "assets/characters/arrival-man.svg", "assets/characters/arrival-woman.svg", "assets/characters/garda-guide.svg", "assets/characters/council-guide.svg", "assets/characters/work-money-guide.svg", "assets/characters/health-family-guide.svg", "assets/characters/rights-justice-guide.svg", "privacy.html", "sources.html"
   ]) {
     assert.ok(fs.existsSync(path.join(root, file)), file + " should exist");
   }
@@ -59,7 +59,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v50/);
+  assert.match(sw, /cican-arrive-v51/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -148,20 +148,24 @@ test("Revenue first-job registration responsibilities are accurately explained",
   assert.match(app, /Your employer registers later jobs/);
 });
 
-test("CICAN hosts a three-character conversation with one newcomer and selective Garda checkpoints", () => {
+test("CICAN remains the host with seven characters and selective specialist routing", () => {
   const app = read("app.js");
   const index = read("index.html");
+  const system = read("cican-character-system.js");
   assert.match(app, /const speaker = "cican"/);
   assert.match(app, /arrivalDialogue/);
   assert.match(app, /gardaCheckpoint/);
   assert.match(app, /official information checkpoint/);
   assert.match(app, /fictional Garda information character, not a real officer/);
   assert.match(app, /"tourist-green"/);
+  assert.match(app, /"tourist-yellow"/);
   assert.doesNotMatch(app, /newcomerDialogue/);
-  assert.doesNotMatch(app, /"tourist-yellow"/);
-  assert.match(index, /Three characters/);
-  assert.equal((index.match(/class="cast-card"/g) || []).length, 3);
-  assert.equal((index.match(/class="character-avatar tourist-green"/g) || []).length, 1);
+  assert.match(index, /THE CICAN ARRIVAL TEAM/);
+  assert.match(index, /id="cast-grid"/);
+  for (const role of ["cican", "arrival", "garda", "council", "work", "health", "rights"]) {
+    assert.match(system, new RegExp('id: "' + role + '"'));
+  }
+  assert.match(system, /getSpecialistForTopic/);
 });
 
 test("child arrival guidance covers evidence-based vaccine catch-up and Child Benefit conditions", () => {
@@ -187,16 +191,20 @@ test("source directory links directly to current family, school and accessibilit
   assert.match(sources, /Source directory reviewed: 14 December 2026/);
 });
 
-test("main interface uses accessible readable type and larger three-character portraits", () => {
+test("main interface uses accessible readable type and a responsive seven-character cast", () => {
   const css = read("styles.css");
+  const characterCss = read("cican-character-system.css");
   const html = read("index.html");
   assert.match(css, /\.message\{[^}]*font-size:16px/);
   assert.match(css, /\.task small\{[^}]*font-size:14px/);
-  assert.match(css, /\.cast-grid\{grid-template-columns:repeat\(3/);
-  assert.match(css, /\.cast-card \.character-avatar\{width:88px;height:88px/);
+  assert.match(characterCss, /\.cast-grid\{grid-template-columns:repeat\(4/);
+  assert.match(characterCss, /\.crew-avatar\{width:72px;height:72px/);
+  assert.match(characterCss, /grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
   assert.match(css, /\.choice-grid\{grid-template-columns:1fr/);
-  assert.match(html, /Three characters\. One big welcome/);
-  assert.doesNotMatch(html, />Four characters\. One big welcome/);
+  assert.match(html, /One welcome\. The right specialist when you need one/);
+  assert.match(html, /Choose your visitor character/);
+  assert.match(html, /data-visitor-avatar="man"/);
+  assert.match(html, /data-visitor-avatar="woman"/);
 });
 
 
