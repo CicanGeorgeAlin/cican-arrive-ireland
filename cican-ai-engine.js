@@ -103,6 +103,7 @@
           url: result.record.source.url,
           pinpoint: result.record.source.pinpoint || ""
         },
+        whatThisDoesNotEstablish: Array.isArray(result.record.whatThisDoesNotEstablish) ? result.record.whatThisDoesNotEstablish.slice() : [],
         checkedAt: result.record.checkedAt,
         reviewDue: result.record.reviewDue,
         reviewedBy: result.record.reviewedBy,
