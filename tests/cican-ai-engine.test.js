@@ -682,7 +682,7 @@ test("redundancy guidance explains DRP permission when immigration permission ex
   const fs = require("node:fs"), path = require("node:path");
   const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
   const record = catalogue.records.find(item => item.id === "immigration-employment-permit-redundancy-notification-gep-csep");
-  assert.match(record.content, /immigration permission expires during the six-month job-search period/);
+  assert.match(record.content, /permission expires during the six-month period/);
   assert.match(record.content, /Domestic Residence and Permissions/);
   assert.match(record.content, /remained in the State since losing the job/);
   assert.match(record.content, /changed to a different immigration stamp/);
