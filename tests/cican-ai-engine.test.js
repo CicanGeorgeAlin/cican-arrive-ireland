@@ -555,6 +555,9 @@ test("new December 2026 records are retrievable from realistic arrival questions
   const options = { today: "2026-12-15" };
   const permit = engine.search("Can I change employer on my Critical Skills Employment Permit?", catalogue.records, options);
   assert.ok(permit.some(item => item.id === "immigration-employment-permit-change-employer-gep-csep"));
+  const permitRecord = permit.find(item => item.id === "immigration-employment-permit-change-employer-gep-csep");
+  assert.ok(permitRecord.whatThisDoesNotEstablish.length >= 3);
+  assert.ok(permitRecord.source.pinpoint.length > 0);
   const additional = engine.search("How can I get help with essential bills through an Additional Needs Payment?", catalogue.records, options);
   assert.ok(additional.some(item => item.id === "social-protection-additional-needs-payment"));
   const rent = engine.search("Can I apply for Rent Supplement after moving into private rented accommodation?", catalogue.records, options);
