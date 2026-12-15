@@ -3171,21 +3171,21 @@
       ],
       "title": "Redundancy while holding a General or Critical Skills Employment Permit",
       "plainLanguageSummary": "GEP and CSEP holders who are made redundant have a separate notification process. The Department's FAQ says to notify it within four weeks after employment ends because of redundancy; the holder has up to six months to find another job.",
-      "content": "The Department of Enterprise, Tourism and Employment's Employment Permits FAQ says holders of a Critical Skills Employment Permit (CSEP) or General Employment Permit (GEP) must notify the Employment Permits Section within four weeks of the date employment ceases because of redundancy, using the prescribed Redundancy Notification form available through the Employment Permits Portal. The FAQ says the permit holder has up to six months from the date employment ceases to find another job. If the prescribed form is submitted within four weeks, a subsequent employment permit application is exempt from certain rules that would otherwise apply, including the Labour Market Needs Test (job advertisement). The FAQ says an application may still be considered for the same permit type even if the occupation has since become ineligible for that permit type. If the person has not found another job within six months, the FAQ directs them to contact immigration authorities to establish their immigration status beyond that period. This redundancy process is distinct from the ordinary GEP/CSEP change-of-employer route after nine months. Contact the Department and Immigration Service Delivery promptly; do not assume the employment permit itself extends residence permission.",
+      "content": "The Department of Enterprise, Tourism and Employment says holders of a Critical Skills Employment Permit (CSEP) or General Employment Permit (GEP) who are made redundant must notify the Employment Permits Section within four weeks of the date employment ceases because of redundancy, using the prescribed Redundancy Notification form. The holder has up to six months from the date employment ceases to find another job. If the form is submitted within four weeks, a subsequent employment permit application is exempt from certain rules that would otherwise apply, including the Labour Market Needs Test; the Department says an application may still be considered for the same permit type even if the occupation has since become ineligible. Immigration Service Delivery's Reactivation Employment Permit Scheme guidance adds an important distinction: if the person's existing immigration permission lasts longer than the six-month job-search period, they do not need to contact ISD merely for that reason. If their immigration permission expires during the six-month period, they can apply to the Domestic Residence and Permissions (DRP) unit for an extension to bring the permission up to six months. If no new job is found within six months, they should contact DRP to establish their immigration status. The Reactivation scheme has eligibility conditions: the person must be in Ireland, have held an employment permit, have fallen out of employment through no fault of their own, and have remained in the State since losing the job. ISD lists exclusions, including a person who entered as a student or visitor and never held an employment permit, a person who has left Ireland, or a person who changed to a different immigration stamp such as Stamp 2 or Stamp 4EUFam. This redundancy process is distinct from the ordinary GEP/CSEP change-of-employer route. Contact DETE and ISD/DRP promptly and do not assume the six-month job-search period is itself an automatic extension of residence permission.",
       "whatThisDoesNotEstablish": [
         "It does not guarantee a new employment permit or a new job.",
-        "It does not grant an automatic six-month extension of immigration permission or permission to remain after employment ends.",
-        "It does not replace the four-week notification deadline or establish how a particular redundancy qualifies.",
-        "It does not cover every employment permit type; the cited FAQ sets out separate rules for other permit categories.",
-        "It is not an individual decision about the person's immigration status."
+        "The six-month job-search period is not automatically an extension of immigration permission; a separate DRP application may be needed if permission expires during that period.",
+        "It does not replace the four-week redundancy notification deadline or establish how a particular dismissal qualifies as redundancy.",
+        "It does not mean every former permit holder qualifies for the Reactivation scheme; ISD lists specific eligibility conditions and exclusions.",
+        "It does not cover every employment permit type or decide an individual's immigration status."
       ],
       "jurisdiction": "ireland",
       "source": {
-        "title": "Employment Permits Frequently Asked Questions",
-        "publisher": "Department of Enterprise, Tourism and Employment",
+        "title": "Permit holders made redundant; Reactivation Employment Permit Scheme",
+        "publisher": "Department of Enterprise, Tourism and Employment; Immigration Service Delivery",
         "sourceType": "official_guidance",
-        "url": "https://assets.gov.ie/static/documents/employment-permits-faqs-2024.pdf",
-        "pinpoint": "Section 5.18, 'I have been made redundant by my employer – what should I do?'; holders of Critical Skills and General Employment Permits"
+        "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/redundancy/",
+        "pinpoint": "DETE: CSEP/GEP redundancy notification within four weeks and six-month job search. ISD Reactivation Employment Permit Scheme: when DRP permission may be needed and eligibility/exclusions."
       },
       "legalReferences": [
         "Employment Permits Act 2024",
@@ -3196,10 +3196,9 @@
       "reviewDue": "2027-01-15",
       "reviewedBy": "CICAN editorial source check (AI-assisted)",
       "notes": [
-        "Checked against the Department's published Employment Permits FAQ on 2026-12-15.",
-        "The FAQ states four weeks for notification and up to six months to find another job for GEP/CSEP holders.",
-        "The FAQ's six-month job-search period must not be represented as an automatic extension of Irish immigration permission.",
-        "The Department's current portal FAQ should be checked for current submission arrangements and any transitional notices."
+        "Checked against DETE's live redundancy page and ISD's live Reactivation Employment Permit Scheme guidance on 2026-12-15.",
+        "ISD distinguishes the six-month job-search period from the immigration permission period: apply to DRP if permission expires during the job-search period; contact DRP if no job is found within six months.",
+        "Do not infer eligibility for the Reactivation scheme solely from having held an employment permit; the current ISD eligibility and exclusion list applies."
       ]
     },
     {
@@ -3213,25 +3212,30 @@
         "Stamp 1 renewal",
         "IRP expiry",
         "12 week notice to employers",
-        "renew before expiry"
+        "renew before expiry",
+        "GEP renewal four months",
+        "CSEP Stamp 4 upgrade",
+        "employment permit expires",
+        "permit renewal versus IRP renewal",
+        "Stamp 4 after 21 months"
       ],
       "title": "Renewing an Irish Residence Permit when permission is based on employment",
-      "plainLanguageSummary": "Most eligible IRP renewals can be submitted online up to 12 weeks before expiry. If your Stamp 1 permission depends on an employment permit, ISD says you must obtain a valid, in-date employment permit before applying to renew the IRP.",
-      "content": "Immigration Service Delivery (ISD) says an eligible person living in the Republic of Ireland can apply online to renew their immigration permission and IRP card up to 12 weeks before the current IRP expiry date. The applicant must be physically present in Ireland when applying, should apply before expiry, and must upload the required documents with the application; ISD says an incomplete or incorrect application may be refused. ISD's registration FAQ specifically says that a person whose permission is aligned to an Employment Permit must first obtain a valid employment permit issued by the Department of Enterprise before applying to renew the immigration permission; an IRP renewal submitted without a valid in-date employment permit will be refused. ISD's Notice to Employers says that where an employee has an in-date employment permit or other work-authorising permission and submitted a complete IRP renewal application before the IRP expiry date, the person may remain in the State on the existing conditions for up to 12 weeks after IRP expiry while awaiting the renewal decision and card. The notice requires proof of timely application and all required documents, including a valid employment permit where applicable. This limited notice does not renew or extend the employment permit itself, and it must not be treated as permission to work where the underlying employment permit or work authorisation is no longer valid. ISD does not send expiry reminders; the holder is responsible for tracking dates. Check the current ISD renewal page and employer notice before relying on any transitional or processing arrangement.",
+      "plainLanguageSummary": "An IRP can generally be renewed up to 12 weeks before expiry. The employment-permit step differs: GEP holders can apply to renew the permit within four months before expiry, while qualifying CSEP holders may apply directly to ISD for Stamp 4 rather than renewing the permit.",
+      "content": "Keep the employment permit and immigration permission as two separate expiry tracks. Immigration Service Delivery (ISD) says an eligible person living in the Republic of Ireland can apply online to renew their immigration permission and Irish Residence Permit (IRP) card up to 12 weeks before the current IRP expiry date. The applicant must be physically present in Ireland when applying, should apply before expiry, and must upload the required documents; an incomplete or incorrect application may be refused. For a General Employment Permit (GEP), the Department of Enterprise, Tourism and Employment says a renewal application can be made through Employment Permits Online within the four months before the existing permit expires. The renewed permit and the IRP renewal are separate applications. For a Critical Skills Employment Permit (CSEP), DETE says a holder whose permit and immigration registration are due to expire does not ordinarily need to apply for a renewal permit; qualifying holders may apply directly to ISD for Stamp 4, subject to compliance with previous permit and immigration conditions and the current Stamp 4 requirements. ISD's registration FAQ says that where a person's permission remains aligned to an employment permit, a valid in-date employment permit must be obtained before applying to renew the IRP; an application submitted without it will be refused. ISD's Notice to Employers says that where an employee has an in-date employment permit or other work-authorising permission and submitted a complete IRP renewal application before the IRP expiry date, the person may remain in the State on the existing conditions for up to 12 weeks after IRP expiry while awaiting the renewal decision and card. The notice requires proof of timely application and all required documents, including a valid employment permit where applicable. This limited notice does not renew or extend the employment permit itself. ISD does not send expiry reminders; the holder is responsible for tracking both dates and checking the correct route. Do not assume a pending permit renewal automatically renews the IRP, or that a pending IRP renewal extends an expired employment permit.",
       "whatThisDoesNotEstablish": [
-        "It does not guarantee approval of an IRP renewal or an extension of an underlying employment permit.",
-        "The 12-week post-expiry provision is conditional; it is not a general grace period for everyone whose IRP expires.",
-        "It does not authorise work if the employment permit or other work permission is not valid.",
-        "It does not apply to people who submit their renewal after their permission expires or fail to provide the required documents.",
-        "It does not determine the requirements for every immigration stamp or permission category."
+        "It does not guarantee approval of a GEP renewal, CSEP Stamp 4 application or IRP renewal.",
+        "It does not mean GEP and CSEP holders follow the same employment-permit renewal process.",
+        "The 12-week post-expiry IRP provision is conditional; it is not a general grace period and does not extend an underlying employment permit.",
+        "It does not authorise work if the employment permit or other work permission is no longer valid.",
+        "It does not determine the requirements for every employment permit or immigration permission category."
       ],
       "jurisdiction": "ireland",
       "source": {
-        "title": "Frequently asked questions for Registration",
-        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "title": "Frequently asked questions for Registration; General and Critical Skills Employment Permit guidance",
+        "publisher": "Immigration Service Delivery and Department of Enterprise, Tourism and Employment",
         "sourceType": "official_guidance",
         "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/frequently-asked-questions-for-registration/",
-        "pinpoint": "When to Renew Your Registration (IRP Card); how early to apply; renewal of permission based on an Employment Permit"
+        "pinpoint": "ISD: When to Renew Your Registration and employment-permit aligned permission. DETE: GEP Renewals (within four months); CSEP Renewals (direct Stamp 4 route)."
       },
       "legalReferences": [
         "Immigration Act 2004 and applicable immigration permission conditions"
@@ -3241,9 +3245,10 @@
       "reviewDue": "2027-01-15",
       "reviewedBy": "CICAN editorial source check (AI-assisted)",
       "notes": [
-        "Checked against ISD's live registration FAQ, online renewal guidance and Notice to Employers on 2026-12-15.",
-        "The 12-week post-expiry arrangement is stated in ISD's Notice to Employers and is conditional on a timely renewal application, required documents and a valid employment permit where applicable.",
-        "An IRP card records immigration registration; it is not itself an employment permit."
+        "Checked against ISD's live registration FAQ and Notice to Employers, and DETE's live GEP and CSEP permit pages on 2026-12-15.",
+        "GEP permit renewal window: within four months before permit expiry. CSEP holders may apply directly to ISD for Stamp 4 instead of a renewal employment permit, subject to eligibility.",
+        "IRP renewal window: up to 12 weeks before IRP expiry. An IRP renewal is not an employment permit renewal.",
+        "The employer notice's conditional 12-week post-expiry provision does not extend an expired employment permit."
       ]
     },
     {
@@ -3286,6 +3291,52 @@
         "Checked against ISD's live Stamp 4 upgrade guidance and linked required-document information on 2026-12-15.",
         "ISD distinguishes the 21-month CSEP/Hosting Agreement/Multi-Site GEP hospital-doctor route from the 57-month GEP/ICT route.",
         "The start date is based on employment in Ireland under the qualifying route and must be evidenced; do not infer it from arrival date alone."
+      ]
+    },
+    {
+      "id": "immigration-employment-permit-cessation-cancellation-gep-csep",
+      "domain": "immigration-residence",
+      "topics": [
+        "employment ended",
+        "employment permit cancellation",
+        "cease employment",
+        "termination",
+        "resignation",
+        "dismissal",
+        "GEP permit cancellation",
+        "CSEP permit cancellation",
+        "four weeks"
+      ],
+      "title": "When employment ends: cancellation of a General or Critical Skills Employment Permit",
+      "plainLanguageSummary": "A GEP or CSEP is tied to the permitted employment. DETE says it must be notified and the permit returned within four weeks when employment ceases; the returned permit is marked cancelled and is no longer valid.",
+      "content": "The Department of Enterprise, Tourism and Employment's current General Employment Permit guidance says that if a non-EEA national ceases to be employed by the employer for any reason while the GEP is valid, the Department must be notified and a PDF copy of the permit submitted within four weeks from the date of termination or cessation. The Department says the returned permit is marked cancelled and is no longer valid. The current Critical Skills Employment Permit page gives a corresponding four-week return requirement where the holder ceases employment during the permit's validity. This is not limited to redundancy. Redundancy has an additional notification and job-search process, described separately. Do not assume that the printed expiry date on the permit means it remains usable after the employment has ended and the permit has been cancelled. The employment permit is also separate from the person's immigration permission: the IRP/permission expiry date, conditions and any change-of-circumstances requirements must be checked with Immigration Service Delivery. If the person is made redundant, consult the separate DETE redundancy notification and ISD Reactivation Employment Permit Scheme guidance immediately.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean that employment ending automatically cancels every kind of Irish immigration permission; the permit and residence permission are separate.",
+        "It does not give a former employee permission to work for another employer.",
+        "It does not replace the separate redundancy notification process where redundancy has occurred.",
+        "It does not determine whether the person qualifies for a new employment permit, Stamp 4 or Reactivation Employment Permit permission.",
+        "It does not cover every permit type; check the current page for the specific permit held."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "General Employment Permit and Critical Skills Employment Permit",
+        "publisher": "Department of Enterprise, Tourism and Employment",
+        "sourceType": "official_guidance",
+        "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+        "pinpoint": "General Employment Permit: Cancellation of employment permits, section 43(1) Employment Permits Act 2024; CSEP page: Cancellation of Employment Permits"
+      },
+      "legalReferences": [
+        "Employment Permits Act 2024, section 43(1)"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against DETE's live GEP and CSEP permit pages on 2026-12-15.",
+        "DETE says cessation for any reason triggers notification and return within four weeks for GEP; returned permits are marked cancelled and no longer valid.",
+        "Redundancy has separate four-week notification and six-month job-search provisions. These are not interchangeable with ordinary permit cancellation.",
+        "Residence permission must be assessed separately with ISD; do not infer it from the permit's printed expiry date."
       ]
     }
   ]
