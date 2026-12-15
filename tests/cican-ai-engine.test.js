@@ -631,7 +631,7 @@ test("GEP and CSEP change-of-employer rules include written offer, safeguards an
   const redundancyRecord = catalogue.records.find(item => item.id === "immigration-employment-permit-redundancy-notification-gep-csep");
   assert.match(redundancyRecord.content, /within four weeks/);
   assert.match(redundancyRecord.content, /up to six months/);
-  assert.match(redundancyRecord.content, /do not assume the employment permit itself extends residence permission/);
+  assert.match(redundancyRecord.content, /not assume the six-month job-search period is itself an automatic extension of residence permission/);
   assert.ok(redundancyRecord.whatThisDoesNotEstablish.length >= 4);
   assert.ok(redundancyRecord.source.pinpoint.length > 0);
 });
