@@ -13,7 +13,14 @@
   const soundToggle = $("sound-toggle");
   const SAVED_PLAN_KEY = "cican-arrive-plan-v1";
 
-  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, familyRelationship: null, children: null, childSituation: null, childUnder8: null, step: 0 };
+  function savedVisitorCharacter() {
+    try { return localStorage.getItem("cican-arrival-visitor-avatar-v1") === "man" ? "tourist-green" : "tourist-yellow"; }
+    catch (_) { return "tourist-yellow"; }
+  }
+  const state = { pathway: null, purpose: null, arrived: null, accommodation: null, work: null, permission: null, duration: null, familyPlan: null, sponsorStatus: null, familyRelationship: null, children: null, childSituation: null, childUnder8: null, tourist: savedVisitorCharacter(), step: 0 };
+  window.addEventListener("cican:visitor-avatar-change", event => {
+    state.tourist = event.detail && event.detail.avatar === "man" ? "tourist-green" : "tourist-yellow";
+  });
   let recognition = null;
   let speakReplies = false;
   let activeOptions = [];
@@ -37,6 +44,7 @@
     p.textContent = t(text);
     bubble.appendChild(p);
     const avatar = document.createElement("div");
+    if (character === "tourist-green" || character === "tourist-yellow") character = state.tourist || character;
     avatar.className = "character-avatar " + character + (who === "user" ? " user-avatar" : " bot-avatar");
     avatar.setAttribute("role", "img");
     avatar.setAttribute("aria-label", ({ cican: "CICAN guide", "tourist-green": "New arrival", garda: "Fictional Garda information guide" })[character] || "CICAN ARRIVAL DUBLIN character");
@@ -119,7 +127,7 @@
 
   function startPathway(path) {
     state.pathway = path;
-    state.tourist = "tourist-green";
+    state.tourist = savedVisitorCharacter();
     $("entry-choices").remove();
     addMessage(path === "eu" ? "EU / EEA / Swiss citizen 🇪🇺" : path === "cta" ? "Irish or UK citizen 🇮🇪" : "Non-EU citizen 🌍", "user", state.tourist);
     addMessage(path === "eu"
@@ -249,11 +257,12 @@
     if (state.pathway === "non-eu") {
       tasks.push(task("🛃","Check whether your nationality needs an Irish visa","Irish visa requirements depend on your nationality, or on the country that issued your travel document in some cases. Check the official list before travelling. A visa allows you to travel to Ireland but does not guarantee permission to enter.","https://www.irishimmigration.ie/visa-non-visa-required-nationalities/","CHECK IRISH VISA REQUIREMENTS"));
       tasks.push(task("🧳","Prepare your documents for Irish border control","If arriving by air or sea from outside the State, be ready to show your passport, visa if required and boarding card. Keep supporting documents about your visit, accommodation, travel plans and finances accessible. The immigration officer makes the entry decision.","https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/","BORDER ENTRY DOCUMENTS"));
+      tasks.push(task("🛂","Read your landing stamp after admission","If you are admitted, read the stamp in your passport before leaving border control. It records the permitted stay and its conditions. Note the expiry date. If you have a short-stay C visa, leave before the landing stamp expires; if you have a long-stay D visa and intend to stay beyond three months, follow the registration instructions before the stamp expires.","https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/","LANDING STAMP AND PERMITTED STAY"));
       tasks.push(task("🛂","Check your immigration permission","Your entry visa and permission to remain are not the same thing. Check the conditions attached to the permission granted for your purpose and whether it allows work or study.","https://www.irishimmigration.ie/","CHECK IMMIGRATION"));
-      tasks.push(task("💼","Check that you have permission to work before starting a job","If you are not an EU/EEA/Swiss or UK citizen, you generally need a valid employment permit or an immigration permission that specifically allows you to work. Check the conditions for your own permission before accepting or starting employment.","https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/employment-permit-eligibility/who-needs-an-employment-permit-/","CHECK WHO NEEDS A WORK PERMIT"));
+      tasks.push(task("💼","Check that you have permission to work before starting a job","If you are not an EU/EEA/Swiss or UK citizen, you generally need a valid employment permit or an immigration permission that specifically allows you to work. An employment permit is not itself an entry visa or permission to reside in Ireland: visa requirements, border admission and residence permission are separate checks. Check the conditions for your own permission before accepting or starting employment.","https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/employment-permit-eligibility/who-needs-an-employment-permit-/","CHECK WHO NEEDS A WORK PERMIT"));
       if (state.duration === "Yes, more than 90 days") {
         if (state.permission === "Yes, I have permission") {
-          tasks.push(task("🪪","Check your first registration","If you are from outside the EU, EEA, UK or Switzerland and have permission to stay for more than 90 days, ISD says you must register within 90 days of arrival. Check the current booking and document instructions.","https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-your-immigration-permission-for-the-first-time/","FIRST REGISTRATION"));
+          tasks.push(task("🪪","Check your first registration","If you are from outside the EU, EEA, UK or Switzerland and have been granted permission to stay for more than 90 days, follow the instruction on your landing stamp and register within 90 days of arrival. After you arrive and receive the instruction to register, create your own account on the ISD Customer Service Portal and book as soon as possible. Appointment booking is free and can only be done through the official portal; do not pay a third party to obtain a slot. A separate registration fee may apply when you attend, depending on your permission. Keep your appointment confirmation and check the current document requirements.","https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-your-immigration-permission-for-the-first-time/","FIRST REGISTRATION"));
         } else {
           tasks.push(task("🧭","Confirm your permission and registration route","You selected that permission is not yet granted or you're unsure. Do not assume you can remain or work. Check your individual position directly with Immigration Service Delivery or a qualified immigration adviser before acting.","https://www.irishimmigration.ie/","CHECK YOUR POSITION"));
         }
@@ -268,13 +277,17 @@
       tasks.push(task("🇮🇪","Understand your Common Travel Area rights","Irish and UK citizens can live and work in Ireland under the Common Travel Area. UK citizens do not need an Irish visa or employment permit. These rights are separate from EU free movement rules.","https://www.irishimmigration.ie/at-the-border/common-travel-area/","COMMON TRAVEL AREA GUIDE"));
     }
     if (state.purpose === "Join family") {
-      if (state.pathway === "eu") {
-        tasks.push(task("❤️","Check the family residence route","Family rights depend on your relationship to the EU/EEA/Swiss citizen and that person's residence basis in Ireland. Non-EU family members may need a visa before travel and a residence application after arrival. Check the official categories before making plans.","https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/residence-rights-eu-national/","EU FAMILY RIGHTS"));
-      } else if (state.pathway === "non-eu") {
-        tasks.push(task("❤️","Check the family reunification route","Family reunification is not automatic. Eligibility can depend on the sponsor's immigration category, relationship, waiting period, finances and other evidence. The Irish policy changed in June 2026; use the current policy and FAQ for applications made now. Do not book travel based on assumptions.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","CURRENT FAMILY REUNIFICATION RULES"));
-        tasks.push(task("📋","Check the current family reunification policy","Immigration Service Delivery publishes the policy version and explains which version applies based on the application date. Check the latest policy and the relevant route for your family member.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/policy-document-archive/","POLICY VERSION ARCHIVE"));
-      } else {
-        tasks.push(task("👨‍👩‍👧","Check whether your family members need a separate residence route","Common Travel Area rights belong to Irish and UK citizens; they do not automatically extend to relatives who are neither Irish nor UK citizens. Check the rules for each family member before travel.","https://www.citizensinformation.ie/en/government-in-ireland/ireland-and-the-uk/residence-rules-UK-citizens/","FAMILY MEMBERS OF UK CITIZENS"));
+      // When the visitor is joining someone already in Ireland, route by the sponsor's status below.
+      // Do not also show a generic pathway-based route: it can conflict with the sponsor-specific scheme.
+      if (state.familyPlan !== "I'm joining family already in Ireland") {
+        if (state.pathway === "eu") {
+          tasks.push(task("❤️","Check EU Treaty Rights for family members","If you are an EU/EEA/Swiss citizen and non-EU family members will accompany or join you, they may need to use the EU Treaty Rights route. For residence beyond three months, you generally need to be exercising free-movement rights in Ireland; qualifying and permitted family-member categories have different tests. The non-EU family member generally applies from within Ireland for a residence card. Check visa requirements before travel. A residence card issued by another EU country is not, by itself, Irish long-term residence permission.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/joining-an-eea-or-swiss-national/eu-treaty-rights/","EU TREATY RIGHTS FOR FAMILY"));
+        } else if (state.pathway === "non-eu") {
+          tasks.push(task("❤️","Check the family reunification route","If you are a non-EEA resident and your family will join you, sponsorship is limited to specified immigration categories and family relationships. Waiting periods, finances, accommodation and dependency may matter. Some student and graduate permissions and Temporary Protection do not qualify under the general policy; international-protection holders use a separate statutory route. Check the current policy and FAQ for your exact permission before making travel plans.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","CURRENT FAMILY REUNIFICATION RULES"));
+          tasks.push(task("📋","Check the current family reunification policy","Immigration Service Delivery publishes the policy version that applies according to the date an application is submitted. Check the latest policy and the separate route for your family member if your status is not covered by the general policy.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/policy-document-archive/","POLICY VERSION ARCHIVE"));
+        } else {
+          tasks.push(task("👨‍👩‍👧","Check the separate route for non-Irish or non-UK family members","Common Travel Area rights belong to Irish and UK citizens; they do not automatically extend to relatives who are neither Irish nor UK citizens. Non-EEA family members may need a separate visa or preclearance application before travel. Check the correct scheme and relationship category for each family member.","https://www.irishimmigration.ie/coming-to-join-family-in-ireland/","FAMILY MEMBERS OF IRISH OR UK CITIZENS"));
+        }
       }
       if (state.familyPlan === "I'm joining family already in Ireland") {
         const sponsorRoutes = {
@@ -346,7 +359,7 @@
       tasks.push(task("💶","Get your employment tax setup right","If this is your first job in Ireland, register it yourself through Revenue myAccount as soon as possible to help avoid Emergency Tax. You will need your employer’s Tax Registration Number, your start date and your pay frequency. Your employer registers later jobs. If you have worked in Ireland before, ask your employer to confirm the new employment has been reported to Revenue.","https://www.revenue.ie/en/jobs-and-pensions/starting-your-first-job/index.aspx","STARTING A JOB"));
     }
     if (state.purpose === "Study") {
-      tasks.push(task("📚","Check your study arrangements","Confirm that your course and provider meet the requirements for your intended student permission, and read the conditions on your own immigration stamp. For eligible non-EEA students with valid Stamp 2, casual work is generally limited to 20 hours per week during term and 40 hours during the specified holiday periods (June–September and 15 December–15 January); Stamp 2A does not permit work. Do not assume these limits apply to other permissions. ISD also says non-EEA students are generally not permitted to bring family members as dependants, subject to limited exceptions. Check the current student FAQ and your own permission before making plans.","https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/","STUDENT RULES AND FAQ"));
+      tasks.push(task("📚","Check your study arrangements","Confirm that your course is full-time and meets the requirements for your intended student permission; non-EEA students generally need a programme on the current Interim List of Eligible Programmes (ILEP). Read the conditions on your own permission. For eligible non-EEA students with valid Stamp 2, casual work is limited to 20 hours per week during term and 40 hours during the specified holiday periods (June–September and 15 December–15 January); Stamp 2A does not permit work. These Stamp 2 and 2A rules are non-EEA immigration conditions, not general work limits for EU/EEA/Swiss or Irish/UK students. ISD expects non-EEA students to show they can support themselves without relying on casual work. Non-EEA students are generally not permitted to bring family members as dependants, subject to limited exceptions. Check the current student FAQ and your own permission before making plans.","https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/","STUDENT RULES AND FAQ"));
     }
     if (state.accommodation === "Still looking") {
       tasks.push(task("🏡","Search safely and avoid rental scams","View the property in person, verify who is offering it, get written terms and a receipt, and do not pay a deposit before you have checked the property and agreement. Be wary of pressure, unusually cheap listings and requests to pay before a viewing.","https://www.ccpc.ie/manage-your-money/scams-and-frauds/common-scams/rental-scams/","AVOID RENTAL SCAMS"));

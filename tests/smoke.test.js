@@ -8,9 +8,9 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
 test("all required application assets exist", () => {
   for (const file of [
-    "index.html", "styles.css", "app.js", "i18n.js",
+    "index.html", "styles.css", "app.js", "i18n.js", "cican-ai-chat.js", "cican-ai-chat.css", "cican-ai-engine.js",
     "manifest.webmanifest", "icon.svg", "sw.js",
-    "assets/cican.jpg", "assets/characters-hd.png", "privacy.html", "sources.html"
+    "assets/cican.jpg", "assets/characters-hd.png", "assets/characters/arrival-man.svg", "assets/characters/arrival-woman.svg", "assets/characters/garda-guide.svg", "assets/characters/council-guide.svg", "assets/characters/work-money-guide.svg", "assets/characters/health-family-guide.svg", "assets/characters/rights-justice-guide.svg", "data/knowledge-base.json", "privacy.html", "sources.html"
   ]) {
     assert.ok(fs.existsSync(path.join(root, file)), file + " should exist");
   }
@@ -30,8 +30,9 @@ test("the three arrival pathways are present", () => {
     assert.ok(app.includes('startPathway("' + pathway + '")') || app.includes('data-path="' + pathway + '"'));
   }
   assert.match(app, /Common Travel Area rights/);
-  assert.match(app, /family members need a separate residence route/);
+  assert.match(app, /Check the separate route for non-Irish or non-UK family members/);
   assert.match(app, /Check that you have permission to work before starting a job/);
+  assert.match(app, /An employment permit is not itself an entry visa or permission to reside in Ireland/);
   assert.match(app, /Banks set their own account-opening checks/);
   assert.match(app, /valid photo ID and recent proof of address/);
   assert.ok(app.includes("ccpc.ie/manage-your-money/day-to-day-finances/current-accounts-and-bank-cards/opening-a-bank-account/"));
@@ -59,7 +60,7 @@ test("service-worker precache entries all exist", () => {
     const localPath = file.replace(/^\.\//, "");
     assert.ok(fs.existsSync(path.join(root, localPath)), "missing precache asset: " + file);
   }
-  assert.match(sw, /cican-arrive-v50/);
+  assert.match(sw, /cican-arrive-v54/);
 });
 
 test("manifest is valid JSON and names the project", () => {
@@ -76,6 +77,21 @@ test("application external destinations use HTTPS", () => {
   assert.ok(urls.every((url) => url.startsWith("https://")), "all external links should use HTTPS");
 });
 
+
+test("Ask CICAN AI shares the existing chat shell and uses evidence-only routing", () => {
+  const html = read("index.html");
+  const chat = read("cican-ai-chat.js");
+  const engine = read("cican-ai-engine.js");
+  assert.match(html, /id="arrival-mode-button"/);
+  assert.match(html, /id="ask-ai-mode-button"/);
+  assert.match(html, /id="arrival-mode-panel"/);
+  assert.match(html, /id="ask-ai-panel"/);
+  assert.match(chat, /getSpecialistForTopic/);
+  assert.match(chat, /reviewed evidence library/);
+  assert.match(chat, /buildEvidenceReply/);
+  assert.match(engine, /record.status !== "reviewed"/);
+  assert.match(engine, /record.reviewDue < today/);
+});
 
 test("privacy and sources pages are linked from the main site", () => {
   const html = read("index.html");
@@ -120,6 +136,9 @@ test("Student checklist distinguishes Stamp 2 and Stamp 2A work conditions", () 
   assert.match(app, /eligible non-EEA students with valid Stamp 2/);
   assert.match(app, /20 hours per week during term and 40 hours during the specified holiday periods/);
   assert.match(app, /Stamp 2A does not permit work/);
+  assert.match(app, /non-EEA students generally need a programme on the current Interim List of Eligible Programmes/);
+  assert.match(app, /These Stamp 2 and 2A rules are non-EEA immigration conditions/);
+  assert.match(app, /without relying on casual work/);
   assert.match(app, /generally not permitted to bring family members as dependants/);
   assert.match(app, /frequently-asked-questions-for-students/);
 });
@@ -148,20 +167,24 @@ test("Revenue first-job registration responsibilities are accurately explained",
   assert.match(app, /Your employer registers later jobs/);
 });
 
-test("CICAN hosts a three-character conversation with one newcomer and selective Garda checkpoints", () => {
+test("CICAN remains the host with seven characters and selective specialist routing", () => {
   const app = read("app.js");
   const index = read("index.html");
+  const system = read("cican-character-system.js");
   assert.match(app, /const speaker = "cican"/);
   assert.match(app, /arrivalDialogue/);
   assert.match(app, /gardaCheckpoint/);
   assert.match(app, /official information checkpoint/);
   assert.match(app, /fictional Garda information character, not a real officer/);
   assert.match(app, /"tourist-green"/);
+  assert.match(app, /"tourist-yellow"/);
   assert.doesNotMatch(app, /newcomerDialogue/);
-  assert.doesNotMatch(app, /"tourist-yellow"/);
-  assert.match(index, /Three characters/);
-  assert.equal((index.match(/class="cast-card"/g) || []).length, 3);
-  assert.equal((index.match(/class="character-avatar tourist-green"/g) || []).length, 1);
+  assert.match(index, /THE CICAN ARRIVAL TEAM/);
+  assert.match(index, /id="cast-grid"/);
+  for (const role of ["cican", "arrival", "garda", "council", "work", "health", "rights"]) {
+    assert.match(system, new RegExp('id: "' + role + '"'));
+  }
+  assert.match(system, /getSpecialistForTopic/);
 });
 
 test("child arrival guidance covers evidence-based vaccine catch-up and Child Benefit conditions", () => {
@@ -187,16 +210,20 @@ test("source directory links directly to current family, school and accessibilit
   assert.match(sources, /Source directory reviewed: 14 December 2026/);
 });
 
-test("main interface uses accessible readable type and larger three-character portraits", () => {
+test("main interface uses accessible readable type and a responsive seven-character cast", () => {
   const css = read("styles.css");
+  const characterCss = read("cican-character-system.css");
   const html = read("index.html");
   assert.match(css, /\.message\{[^}]*font-size:16px/);
   assert.match(css, /\.task small\{[^}]*font-size:14px/);
-  assert.match(css, /\.cast-grid\{grid-template-columns:repeat\(3/);
-  assert.match(css, /\.cast-card \.character-avatar\{width:88px;height:88px/);
+  assert.match(characterCss, /\.cast-grid\{grid-template-columns:repeat\(4/);
+  assert.match(characterCss, /\.crew-avatar\{width:72px;height:72px/);
+  assert.match(characterCss, /grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);
   assert.match(css, /\.choice-grid\{grid-template-columns:1fr/);
-  assert.match(html, /Three characters\. One big welcome/);
-  assert.doesNotMatch(html, />Four characters\. One big welcome/);
+  assert.match(html, /One welcome\. The right specialist when you need one/);
+  assert.match(html, /Choose your visitor character/);
+  assert.match(html, /data-visitor-avatar="man"/);
+  assert.match(html, /data-visitor-avatar="woman"/);
 });
 
 
@@ -283,7 +310,7 @@ test("always-visible emergency panel distinguishes emergency, urgent GP, injury 
   assert.match(sources, /when-to-call-112-or-999/);
   assert.match(sources, /when-to-go-to-a-gp-out-of-hours/);
   assert.match(sources, /preparing-for-an-emergency/);
-  assert.match(sw, /cican-arrive-v50/);
+  assert.match(sw, /cican-arrive-v54/);
 });
 
 

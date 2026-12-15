@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cicangeorgealin.github.io/cican-arrive-ireland/data/knowledge-record.schema.json",
+  "title": "CICAN AI Legal Knowledge Record",
+  "description": "A source-traceable record. Only reviewed, in-date records may be used for legal answers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "domain",
+    "title",
+    "plainLanguageSummary",
+    "content",
+    "source",
+    "status",
+    "checkedAt",
+    "reviewDue"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 2
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "plainLanguageSummary": {
+      "type": "string",
+      "minLength": 20
+    },
+    "content": {
+      "type": "string",
+      "minLength": 20
+    },
+    "whatThisDoesNotEstablish": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "jurisdiction": {
+      "type": "string",
+      "enum": [
+        "ireland",
+        "eu-law-as-applied-in-ireland",
+        "common-travel-area",
+        "local-authority",
+        "other"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "publisher",
+        "sourceType",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 2
+        },
+        "sourceType": {
+          "type": "string",
+          "enum": [
+            "legislation",
+            "statutory_instrument",
+            "court_judgment",
+            "official_guidance",
+            "official_service",
+            "regulator",
+            "secondary_guidance"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "pinpoint": {
+          "type": "string"
+        },
+        "publishedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "effectiveFrom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "effectiveTo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      }
+    },
+    "legalReferences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "relatedRecordIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "in_review",
+        "reviewed",
+        "expired",
+        "superseded"
+      ]
+    },
+    "checkedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewDue": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewedBy": {
+      "type": "string"
+    },
+    "supersededBy": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "reviewed"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "reviewedBy"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "superseded"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "supersededBy"
+        ]
+      }
+    }
+  ]
+}

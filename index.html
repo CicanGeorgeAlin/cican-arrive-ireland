@@ -15,6 +15,8 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./cican-character-system.css">
+  <link rel="stylesheet" href="./cican-ai-chat.css">
 </head>
 <body>
   <div class="app-shell">
@@ -64,14 +66,15 @@
         </div>
       </section>
 
-      <section class="cast-strip" aria-label="Meet the CICAN ARRIVAL DUBLIN characters">
-        <div class="cast-heading"><span><span data-i18n="THE ARRIVAL CREW">THE ARRIVAL CREW</span></span><strong><span data-i18n="Three characters. One big welcome. ☘️">Three characters. One big welcome. ☘️</span></strong></div>
-        <div class="cast-grid">
-          <article class="cast-card"><div class="character-avatar cican" role="img" aria-label="CICAN avatar"></div><strong>CICAN</strong><small><span data-i18n="Your friendly guide">Your friendly guide</span></small></article>
-          <article class="cast-card"><div class="character-avatar tourist-green" role="img" aria-label="New arrival avatar"></div><strong data-i18n="New arrival">New arrival</strong><small><span data-i18n="Curious and prepared">Practical questions from a newcomer</span></small></article>
-          <article class="cast-card"><div class="character-avatar garda" role="img" aria-label="Illustrated Garda character avatar"></div><strong><span data-i18n="Garda guide">Garda guide</span></strong><small><span data-i18n="Public-safety signposting">Public-safety signposting</span></small></article>
+      <section class="cast-strip" aria-label="Meet the CICAN ARRIVAL DUBLIN character team">
+        <div class="cast-heading"><span>THE CICAN ARRIVAL TEAM</span><strong>One welcome. The right specialist when you need one. ☘️</strong></div>
+        <div class="cast-grid" id="cast-grid" aria-live="polite"></div>
+        <div class="visitor-avatar-choice" id="visitor-avatar-choice" aria-label="Choose your visitor character">
+          <span>Choose your visitor character (optional):</span>
+          <button type="button" data-visitor-avatar="woman" aria-pressed="false">Female visitor</button>
+          <button type="button" data-visitor-avatar="man" aria-pressed="true">Male visitor</button>
         </div>
-        <p class="cast-note"><span data-i18n="The Garda character is fictional and educational, not an official representative of An Garda Síochána.">The Garda character is fictional and educational, not an official representative of An Garda Síochána.</span></p>
+        <p class="character-disclaimer">CICAN is the host. Specialists join only when relevant. All specialist characters are fictional educational guides, not actual public officials or department employees. Your visitor-avatar choice stays on this device.</p>
       </section>
 
       <section class="chat-card" aria-labelledby="chat-title">
@@ -80,6 +83,11 @@
           <div><h2 id="chat-title"><span data-i18n="Let's get you started">Let's get you started</span></h2><p><span class="online-dot"></span> <span data-i18n="Your Ireland arrival buddy">Your Ireland arrival buddy</span></p></div>
           <span class="chat-tag"><span data-i18n="NO ACCOUNT NEEDED">NO ACCOUNT NEEDED</span></span>
         </div>
+        <div class="chat-mode-switch" role="group" aria-label="Choose a conversation mode">
+          <button id="arrival-mode-button" type="button" aria-pressed="true">Arrival Journey</button>
+          <button id="ask-ai-mode-button" type="button" aria-pressed="false">Ask CICAN AI</button>
+        </div>
+        <div id="arrival-mode-panel">
         <div id="progress-wrap" class="progress-wrap" hidden>
           <div class="progress-meta"><span id="progress-label">Your journey</span><span id="progress-count">1 / 5</span></div>
           <div class="progress-track"><div id="progress-bar"></div></div>
@@ -105,6 +113,39 @@
           <button id="send-button" class="send-button" type="submit" disabled><span data-i18n="Send ↗">Send ↗</span></button>
         </form>
         <p id="voice-status" class="voice-status" role="status" data-i18n="You can use the buttons, type, or try the microphone.">You can use the buttons, type, or try the microphone.</p>
+        </div>
+        <section id="ask-ai-panel" class="ask-ai-panel" hidden aria-label="Ask CICAN AI">
+          <div id="ai-conversation" class="ai-conversation" aria-live="polite">
+            <div class="ai-message-row">
+              <div class="ai-portrait ai-portrait-cican" role="img" aria-label="CICAN founder portrait"></div>
+              <div class="ai-message">
+                <strong>CICAN</strong>
+                <p>Ask me a question about Irish law or public services. I'll look for reviewed evidence and introduce the relevant specialist when I can.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ai-suggestions" aria-label="Suggested questions">
+            <button type="button" data-ai-query="I have a question about Dublin City Council housing services">Council & housing</button>
+            <button type="button" data-ai-query="How do I register my first job with Revenue in Ireland?">First job & tax</button>
+            <button type="button" data-ai-query="What is the national minimum wage in Ireland in 2026?">Minimum wage</button>
+            <button type="button" data-ai-query="How do I access a GP and medical card?">Health services</button>
+            <button type="button" data-ai-query="I need information about Garda procedures">Garda procedures</button>
+            <button type="button" data-ai-query="Can I get a refund for faulty goods?">Faulty goods</button>
+            <button type="button" data-ai-query="How can I request a copy of my personal data?">My data rights</button>
+            <button type="button" data-ai-query="Do I need a PPS Number if I am only looking for work?">PPS Number</button>
+            <button type="button" data-ai-query="How do I apply for Child Benefit after moving to Ireland with my children?">Child Benefit</button>
+            <button type="button" data-ai-query="What is the Habitual Residence Condition for social welfare?">Residency & benefits</button>
+          </div>
+          <form id="ai-chat-input-form" class="ai-chat-input-row" autocomplete="off">
+            <label class="sr-only" for="ai-chat-input">Ask CICAN AI a question</label>
+            <input id="ai-chat-input" type="text" maxlength="600" placeholder="Ask a question about Ireland…">
+            <button id="ai-send-button" type="submit" disabled>Ask ↗</button>
+          </form>
+          <div class="ai-panel-footer">
+            <p id="ai-chat-status" role="status">Evidence search preview · Only reviewed, in-date sources can support an answer.</p>
+            <button id="ai-clear-button" type="button">Clear conversation</button>
+          </div>
+        </section>
       </section>
 
 
@@ -154,5 +195,8 @@
   </div>
   <script src="./i18n.js" defer></script>
   <script src="./app.js" defer></script>
+  <script src="./cican-character-system.js" defer></script>
+  <script src="./cican-ai-engine.js" defer></script>
+  <script src="./cican-ai-chat.js" defer></script>
 </body>
 </html>
