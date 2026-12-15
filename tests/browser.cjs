@@ -119,6 +119,13 @@ async function main() {
     assert.match(evidenceText, /Workplace Relations Commission/);
     assert.equal(await page.locator("#ai-conversation .ai-evidence-card a").first().getAttribute("href"), "https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/");
     assert.match(evidenceText, /Editorial check: CICAN editorial source check \(AI-assisted\) \(not legal-professional approval\)/);
+    const evidenceCard = page.locator("#ai-conversation .ai-evidence-card").first();
+    assert.match(evidenceText, /Relevant source sections: Annual Leave/);
+    const limits = evidenceCard.locator("details.ai-evidence-limits");
+    assert.equal(await limits.count(), 1, "evidence card should expose the source limitations");
+    await limits.locator("summary").click();
+    assert.match(await limits.innerText(), /does not calculate an individual's leave balance/i);
+    assert.match(await limits.innerText(), /does not cover every special leave type/i);
     await page.locator("#ai-clear-button").click();
     await page.locator("[data-ai-query*=minimum]").click();
     await page.locator("#ai-conversation .ai-evidence-card").first().waitFor({ state: "visible" });
