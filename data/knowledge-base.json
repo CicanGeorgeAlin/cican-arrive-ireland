@@ -2667,6 +2667,175 @@
         "Checked against Revenue's current arrival-year guidance on 2026-12-15.",
         "Do not conflate tax residence with immigration permission, habitual residence for social welfare, or ordinary residence for another legal purpose."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "social-protection-jobseekers-pay-related-benefit",
+      "domain": "social-protection",
+      "topics": [
+        "Jobseeker's Pay-Related Benefit",
+        "JPRB",
+        "unemployment",
+        "PRSI",
+        "recent contributions",
+        "MyWelfare",
+        "Intreo"
+      ],
+      "title": "Jobseeker’s Pay-Related Benefit: contribution conditions and application",
+      "plainLanguageSummary": "Jobseeker’s Pay-Related Benefit is an earnings-related payment for people who become fully unemployed. Eligibility depends on paid PRSI history, including a recent-contribution test; if the PRSI conditions are not met, Jobseeker’s Allowance may be worth checking separately.",
+      "content": "The Department of Social Protection's guide says Jobseeker’s Pay-Related Benefit applies to people fully unemployed on or after 31 March 2025, who are capable of work, available for full-time work, genuinely seeking work and meet the age conditions. The guide sets out three contribution tests: at least 104 paid or optional contributions at Class A, H or P over a person's lifetime; at least four insurable employment contributions at Class A or H in the 10 weeks before applying; and at least 26 insurable employment contributions at Class A or H in the 52 weeks before the first day of unemployment. The payment may last 26 or 39 weeks depending on lifetime contribution totals. The Department calculates the rate by reference to previous earnings and applicable scheme limits. The person can apply online through MyWelfare or use form JPRB1 from an Intreo Centre or Social Welfare Branch Office. The Department says Jobseeker’s Allowance may be an alternative where the person does not meet the PRSI conditions or where it may be more beneficial. Current rates and detailed conditions must be checked on the live scheme page; this record intentionally does not hard-code rates.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate whether an individual meets the contribution tests or the payment rate.",
+        "It does not mean every person who has worked in Ireland qualifies; the recent contribution conditions matter.",
+        "It does not establish entitlement to Jobseeker’s Allowance, which has separate conditions including a means test and habitual residence assessment."
+      ],
+      "source": {
+        "title": "Your Guide to our Schemes and Services: Retired and Older People — Jobseeker’s Pay-Related Benefit",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://www.gov.ie/JPRB",
+        "pinpoint": "Eligibility; three PRSI contribution conditions; duration; calculation; application"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "notes": [
+        "Checked against the Department's September 2025 guide on 2026-12-15; always verify current conditions and payment rates on the live JPRB page.",
+        "Do not conflate this payment with Jobseeker’s Benefit or Jobseeker’s Allowance."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "social-protection-jobseekers-allowance-means-hrc",
+      "domain": "social-protection",
+      "topics": [
+        "Jobseeker's Allowance",
+        "means test",
+        "habitual residence",
+        "HRC",
+        "availability for work",
+        "MyWelfare",
+        "UP1"
+      ],
+      "title": "Jobseeker’s Allowance: means test and habitual residence",
+      "plainLanguageSummary": "Jobseeker’s Allowance is a means-tested payment for eligible unemployed people who satisfy the work-availability and habitual-residence conditions. It is not automatically available just because someone has arrived in Ireland or has a PPS Number.",
+      "content": "The Department of Social Protection describes Jobseeker’s Allowance as an income-support option for people who do not qualify for contributory jobseeker payments, whose contributory payment has ended, or who choose the allowance where it is more financially beneficial. The Department's guide lists conditions including age, a means test, habitual residence in Ireland, being capable of work, being available for full-time work and genuinely seeking work. The means assessment may consider income, savings, property other than the home and a spouse or partner's income, subject to scheme-specific rules and disregards. The Department advises applying as soon as possible after becoming unemployed to avoid loss of payment. Applications can be made through MyWelfare; form UP1 is the paper route. A person arriving in Ireland should not assume that nationality, a PPS Number, a lease or a short period of residence alone proves habitual residence. The Department assesses the HRC using the applicable right-to-reside and factual factors.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine an individual's means, right to reside, habitual residence or eligibility.",
+        "It does not mean every social welfare payment uses the same HRC rules.",
+        "It does not replace the live Jobseeker’s Allowance guidance or a formal decision by the Department."
+      ],
+      "source": {
+        "title": "Your Guide to our Schemes and Services: Retired and Older People — Jobseeker’s Allowance",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://www.gov.ie/JA",
+        "pinpoint": "Qualifying conditions; means test; habitual residence; when and how to apply"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "notes": [
+        "Checked against the Department's September 2025 guide on 2026-12-15; rates and detailed means rules can change.",
+        "The HRC and right-to-reside assessment is fact-specific and must not be reduced to a simple minimum-residence period."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "social-protection-prsi-record-and-eu-contributions",
+      "domain": "social-protection",
+      "topics": [
+        "PRSI",
+        "social insurance record",
+        "MyWelfare",
+        "EU contributions",
+        "bilateral social security agreements",
+        "contribution statement",
+        "Class A",
+        "Class S"
+      ],
+      "title": "Checking your PRSI record and previous social insurance contributions",
+      "plainLanguageSummary": "You can request your Irish social insurance contribution record through MyWelfare or the Department. If you worked in another EU country, or a country covered by a bilateral social security agreement, tell the Department: foreign insurance periods may be relevant to certain Irish benefit claims under coordination rules.",
+      "content": "The Department of Social Protection's guide explains that paid, credited, voluntary and self-employed PRSI contributions are different contribution types, and that an employee's payslip normally shows their PRSI class. A copy of the Irish social insurance record can be requested through MyWelfare, by email to contributionstatement@welfare.ie or by phone using the contact details published by the Department. The guide also explains that where a person has worked in Ireland and one or more EU states, social insurance contributions from each EU state may be added to Irish PRSI contributions for certain social protection eligibility assessments. Applications may ask for the other country, employer name and address, employment dates and foreign social security number so the Department can seek records. The Department also refers to countries with which Ireland has a bilateral social security agreement. The effect depends on the specific payment and the applicable EU coordination or bilateral agreement rules; it is not a blanket transfer of contributions or a guarantee of entitlement.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate a person's contribution record or establish entitlement to a particular payment.",
+        "It does not mean foreign contributions are transferred into the Irish record as if they were Irish contributions.",
+        "It does not mean every country has an agreement with Ireland or that every benefit is covered in the same way."
+      ],
+      "source": {
+        "title": "Your Guide to our Schemes and Services: Retired and Older People — PRSI and social insurance record",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_guidance",
+        "url": "https://assets.gov.ie/static/documents/09fe3ad4/20251023_-_YG_Retired_and_Older_People_Sept_2025_web_version.pdf",
+        "pinpoint": "Pages 5–7 and 110–111: PRSI types, record requests and coordination of EU/reciprocal contributions"
+      },
+      "legalReferences": [
+        "Regulation (EC) No 883/2004 on the coordination of social security systems",
+        "Regulation (EC) No 987/2009"
+      ],
+      "notes": [
+        "Checked against the Department's September 2025 guide on 2026-12-15.",
+        "The Department's guide states that EU-state insurance contributions may be aggregated for certain eligibility assessments; check the relevant scheme and coordination rules."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "immigration-non-eea-family-reunification-policy-june-2026",
+      "domain": "immigration-residence",
+      "topics": [
+        "family reunification",
+        "non-EEA",
+        "Irish citizen sponsor",
+        "Category A",
+        "Category B",
+        "Category C",
+        "financial thresholds",
+        "waiting period",
+        "EU Treaty Rights",
+        "UK nationals",
+        "international protection"
+      ],
+      "title": "Non-EEA family reunification: policy version effective 12 June 2026",
+      "plainLanguageSummary": "Ireland's non-EEA Family Reunification Policy was amended with effect from 12 June 2026. Sponsor category, family relationship, waiting period, income, accommodation and dependency can all matter. EU Treaty Rights, UK family routes and international-protection cases use separate pathways and must not be forced into this policy.",
+      "content": "Immigration Service Delivery's policy document dated 12 June 2026 sets out the discretionary non-EEA family reunification policy. It identifies Category A sponsors (Irish nationals), Category B sponsors (including Critical Skills Employment Permit holders, researchers on Hosting Agreements and specified other categories), and Category C sponsors (including General Employment Permit holders and certain eligible Stamp 4 holders). Different waiting periods and eligible family-member categories apply. The policy covers nuclear family members and, subject to higher financial and dependency requirements, certain dependent adult relatives. There is no automatic entitlement: sponsor eligibility, family-member eligibility, financial evidence, waiting periods, suitable accommodation and dependency may all be assessed. The Immigration Service Delivery's June 2026 update says Irish citizens applying to be joined by spouses and minor children must show gross income above State benefits of at least €75,000 cumulatively over the three years before application, with the expectation that the level will be maintained. The published financial-threshold page should be checked for current indexed amounts and the exact sponsor/family category. The policy does not cover EU nationals exercising free-movement rights, UK nationals under their separate arrangements, or beneficiaries of temporary protection. International-protection holders have a separate statutory route under section 205 of the International Protection Act 2026, subject to its own requirements; the policy contains a narrow Category C treatment for certain relationships formed after entry and a two-year wait. Applications are decided under the policy version in force when submitted, so applicants must check the archive and current official instructions before applying.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular sponsor or family member qualifies.",
+        "It does not establish a right to enter Ireland, a visa outcome, or permission to work for a family member.",
+        "It does not apply the non-EEA policy to EU Treaty Rights, UK routes, temporary protection or the separate statutory route for international-protection holders.",
+        "It does not freeze financial thresholds; check the live ISD page and the policy version applicable on the application date."
+      ],
+      "source": {
+        "title": "Policy Document on Non-EEA Family Reunification (12 June 2026)",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_policy",
+        "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/06/Family-Reunification-Policy-12-June-2026.pdf",
+        "pinpoint": "Sections 1, 4–6 and 9–10; sponsor categories, eligible family members, waiting periods and financial criteria"
+      },
+      "legalReferences": [
+        "International Protection Act 2026",
+        "European Union (Free Movement of Persons) Regulations, as amended"
+      ],
+      "notes": [
+        "Checked against the policy document and ISD amendments page on 2026-12-15.",
+        "Applications submitted on or after 12 June 2026 are assessed under the June 2026 policy version, according to ISD's policy archive.",
+        "Do not collapse the EU Treaty Rights, UK, temporary-protection and international-protection routes into this policy."
+      ]
     }
   ]
 }
