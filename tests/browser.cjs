@@ -397,6 +397,37 @@ async function main() {
     assert.match(result, /cannot assess eligibility/);
     assert.match(await page.locator("#conversation").innerText(), /This helps us find official guidance; it does not decide eligibility/);
 
+    // A non-EU visitor joining an EU/EEA/Swiss sponsor must receive the sponsor's EU Treaty Rights route only.
+    await restart("non-eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("Yes, more than 90 days");
+    await answer("Not yet / still checking");
+    await answer("I'm joining family already in Ireland");
+    await answer("An EU / EEA / Swiss citizen");
+    await answer("Spouse or civil partner");
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check the EU Treaty Rights family route/);
+    assert.doesNotMatch(result, /Check the family reunification route/);
+    assert.doesNotMatch(result, /Check the current family reunification policy/);
+
+    // An EU citizen bringing non-EU family members later receives EU Treaty Rights guidance, not the non-EEA sponsor policy.
+    await restart("eu");
+    await answer("Join family");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("Not working / studying");
+    await answer("More than 3 months");
+    await answer("My family will join me later");
+    await answer("No children");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check EU Treaty Rights for family members/);
+    assert.match(result, /exercising free-movement rights in Ireland/);
+    assert.doesNotMatch(result, /Check the current family reunification policy/);
+
     // Child arrival question is conditional and distinguishes who is travelling.
     await restart("non-eu");
     await answer("Join family");
