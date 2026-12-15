@@ -509,6 +509,22 @@ async function main() {
     assert.match(result, /Confirm your permission and registration route/);
     assert.match(result, /Read your landing stamp after admission/);
 
+    // Non-EU long stay with permission already granted: show the first-registration instructions.
+    await restart("non-eu");
+    await answer("Work");
+    await answer("Arriving soon");
+    await answer("I have a place");
+    await answer("I have a job");
+    await answer("Yes, more than 90 days");
+    await answer("Yes, I have permission");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /Check your first registration/);
+    assert.match(result, /landing stamp/);
+    assert.match(result, /book as soon as possible/);
+    assert.match(result, /booking is free/);
+    assert.match(result, /do not pay a third party/i);
+    assert.doesNotMatch(result, /Confirm your permission and registration route/);
+
     // Reset controls must follow the selected UI language
     await page.selectOption("#ui-language", "ro");
     await page.locator(".restart-button").click();
