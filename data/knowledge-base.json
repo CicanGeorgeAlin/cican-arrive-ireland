@@ -2836,6 +2836,135 @@
         "Applications submitted on or after 12 June 2026 are assessed under the June 2026 policy version, according to ISD's policy archive.",
         "Do not collapse the EU Treaty Rights, UK, temporary-protection and international-protection routes into this policy."
       ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "immigration-employment-permit-change-employer-gep-csep",
+      "domain": "immigration-residence",
+      "topics": [
+        "employment permit",
+        "change employer",
+        "General Employment Permit",
+        "Critical Skills Employment Permit",
+        "GEP",
+        "CSEP",
+        "nine month rule",
+        "Employment Permits Online"
+      ],
+      "title": "Changing employer on a General or Critical Skills Employment Permit",
+      "plainLanguageSummary": "Some General Employment Permit and Critical Skills Employment Permit holders can use a change-of-employer process after nine months in their first permit employment. The permitted occupational scope and other conditions differ by permit type. Do not start the new job until the updated permit is issued.",
+      "content": "The Department of Enterprise, Tourism and Employment says a change-of-employer process applies to General Employment Permit (GEP) and Critical Skills Employment Permit (CSEP) holders after nine months have passed since commencing their first employment permit in Ireland. A GEP holder can apply to move to an employer within the type of employment covered by the original permit, identified by its four-digit SOC code. A CSEP holder can move within the broader three-digit SOC occupational category. The permit must be in force and have at least two months remaining when the application is made. A maximum of three successful change-of-employer applications may be granted. The application is joint: the employee and new employer complete their respective parts, and the new signed contract and specified employer evidence are required. The employee must commence with the new employer within one month after the updated permit is issued. The new job must not be started before the updated permit is issued. If the proposed role falls outside the change-of-employer process, a new permit application may be required. The Department describes limited exceptional circumstances, including redundancy or a fundamental unforeseen change in the employment relationship, where an alternative eligible job may be considered within the first nine months. Check the live Department guidance and portal instructions for the exact route and current requirements.",
+      "whatThisDoesNotEstablish": [
+        "It does not establish that every employment permit type has the same change-of-employer right; this record is limited to GEP and CSEP guidance.",
+        "It does not approve a proposed employer, role, SOC code or permit application.",
+        "It does not mean a permit holder may resign and start elsewhere before the updated permit is issued.",
+        "It does not determine the person's separate immigration permission or residence conditions."
+      ],
+      "source": {
+        "title": "Changing employer",
+        "publisher": "Department of Enterprise, Tourism and Employment",
+        "sourceType": "official_guidance",
+        "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/changing-employer/",
+        "pinpoint": "Change of employer - CSEP and GEP; eligibility after nine months; SOC scope; permit validity; application conditions; exceptional circumstances"
+      },
+      "legalReferences": [
+        "Employment Permits Act 2024"
+      ],
+      "notes": [
+        "Checked against the Department's live changing-employer guidance on 2026-12-15.",
+        "The Department's page was current when checked; applicants should re-check portal instructions before acting."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "social-protection-additional-needs-payment",
+      "domain": "social-protection",
+      "topics": [
+        "Additional Needs Payment",
+        "ANP",
+        "Community Welfare Officer",
+        "low income",
+        "essential expenses",
+        "MyWelfare",
+        "household income",
+        "emergency costs"
+      ],
+      "title": "Additional Needs Payment: help with essential exceptional expenses",
+      "plainLanguageSummary": "An Additional Needs Payment may help with essential expenses that a person cannot meet from weekly income or other household resources. People receiving social welfare and people working on a low income may apply; a Community Welfare Officer assesses each case.",
+      "content": "The Department of Social Protection says an Additional Needs Payment (ANP) may be available where a person has essential expenses they cannot meet from weekly income or other personal and household resources. A person may qualify while receiving a social welfare payment or while working on a low income, regardless of the number of hours worked; receiving another social welfare payment is not an absolute prerequisite. The Community Welfare Officer considers weekly household income, savings and investments, household expenses and the type of assistance requested. There is no fixed payment rate: the amount depends on the circumstances and need. The Department lists examples including essential household repairs or appliances, assistance with a deposit for private rented accommodation, basic items when setting up a home for the first time, certain child-related essentials, funeral costs, recurring hospital travel and immediate needs after an emergency. Non-essential expenses and costs that are the responsibility of another public body are not covered. Applications can be made through MyWelfare using a verified MyGovID account, or through an Intreo Centre or Branch Office using the paper route. The Department says some emergency and funeral-cost requests are not available through the online form and should be made through the local office/application route. Applicants may be asked for evidence of the need and their financial circumstances.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee a payment or a particular amount; decisions are discretionary and case-specific.",
+        "It does not mean every person on a low income automatically qualifies.",
+        "It does not cover non-essential costs or costs that another government department or agency is responsible for.",
+        "It does not establish that every type of request can be submitted through the online form."
+      ],
+      "source": {
+        "title": "Additional Needs Payment",
+        "publisher": "Department of Social Protection",
+        "sourceType": "official_service",
+        "url": "https://www.gov.ie/en/department-of-social-protection/services/additional-needs-payment/",
+        "pinpoint": "What an ANP is; qualifying circumstances; assessment factors; examples of essential needs; application routes"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "notes": [
+        "Checked against the Department's page last updated 18 February 2026 and the live MyWelfare service on 2026-12-15.",
+        "The Department publishes indicative household income guidelines; this record deliberately avoids hard-coding monetary thresholds because they may change and are not automatic eligibility limits.",
+        "Do not collect PPS numbers, bank statements or detailed household financial information in CICAN."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "status": "reviewed",
+      "id": "housing-rent-supplement-eligibility-and-application",
+      "domain": "housing-tenancy",
+      "topics": [
+        "Rent Supplement",
+        "private rented accommodation",
+        "Community Welfare Officer",
+        "habitual residence",
+        "means test",
+        "six months renting",
+        "183 days",
+        "Housing Assistance Payment",
+        "HAP"
+      ],
+      "title": "Rent Supplement: qualifying tenancy history and application route",
+      "plainLanguageSummary": "Rent Supplement is subject to specific tenancy-history, means-test and habitual-residence conditions. It is not a general rent payment for everyone who has recently arrived or signed a new lease. HAP recipients cannot also receive Rent Supplement.",
+      "content": "The Department of Social Protection's Rent Supplement scheme guidance, as summarised by Citizens Information, says an applicant must be a genuine tenant and generally meet one of two tenancy-history routes: they received Rent Supplement during the 12 months before applying; or they lived in private rented accommodation for at least 183 days in the previous 12 months, could afford the rent when the tenancy began, and became unable to continue paying because of a substantial change in circumstances after the tenancy started. Time in more than one rented home can be combined for the 183-day condition. Other conditions include passing a means test and the habitual residence test, and the accommodation must be suitable. Rent Supplement is not generally paid where rent exceeds the applicable maximum rent limit, although the scheme guidance describes circumstances in which limits may be waived. A person receiving Housing Assistance Payment (HAP) cannot also receive Rent Supplement. Applications are made using the Rent Supplement application pack available through an Intreo Centre or Branch Office; the landlord or agent normally completes part of the form. Applicants must provide identity, income, financial and tenancy evidence. A person dissatisfied with a Rent Supplement decision may appeal to the Social Welfare Appeals Office within 60 days of receiving the decision. People who do not meet the stated tenancy-history routes should contact Intreo about their circumstances rather than assume they qualify or are excluded.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine an individual's eligibility, habitual residence, means or applicable rent limit.",
+        "It does not mean that signing a lease or arriving in Ireland is enough to qualify.",
+        "It does not cover every exception or special arrangement; the Department must assess the case.",
+        "It does not establish eligibility for HAP or social housing, which are separate schemes."
+      ],
+      "source": {
+        "title": "Rent Supplement",
+        "publisher": "Citizens Information (scheme guidance for the Department of Social Protection)",
+        "sourceType": "official_guidance",
+        "url": "https://www.citizensinformation.ie/en/social-welfare/supplementary-welfare-schemes/rent-supplement/",
+        "pinpoint": "How to qualify; tenancy-history conditions; means and habitual residence tests; HAP exclusion; application documents; appeal deadline"
+      },
+      "legalReferences": [
+        "Social Welfare Consolidation Act 2005, as amended"
+      ],
+      "notes": [
+        "Checked against the Department-linked Rent Supplement scheme guidance surfaced by Citizens Information on 2026-12-15.",
+        "The Citizens Information page used for this check was edited 6 May 2025; applicants must confirm current rent limits and operational instructions with DSP or Intreo.",
+        "A separate temporary-protection rule is described for people covered by the Temporary Protection Directive; this record does not generalise that exception to other applicants."
+      ]
     }
   ]
 }
