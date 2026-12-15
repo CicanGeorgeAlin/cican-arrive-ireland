@@ -30,7 +30,7 @@ test("the three arrival pathways are present", () => {
     assert.ok(app.includes('startPathway("' + pathway + '")') || app.includes('data-path="' + pathway + '"'));
   }
   assert.match(app, /Common Travel Area rights/);
-  assert.match(app, /family members need a separate residence route/);
+  assert.match(app, /Check the separate route for non-Irish or non-UK family members/);
   assert.match(app, /Check that you have permission to work before starting a job/);
   assert.match(app, /Banks set their own account-opening checks/);
   assert.match(app, /valid photo ID and recent proof of address/);
