@@ -3348,6 +3348,53 @@
         "Redundancy has separate four-week notification and six-month job-search provisions. These are not interchangeable with ordinary permit cancellation.",
         "Residence permission must be assessed separately with ISD; do not infer it from the permit's printed expiry date."
       ]
+    },
+    {
+      "id": "immigration-gep-change-terms-short-time-transfer-undertaking",
+      "domain": "immigration-residence",
+      "topics": [
+        "General Employment Permit",
+        "GEP",
+        "short-time working",
+        "change of employment terms",
+        "change of terms and conditions",
+        "transfer of undertaking",
+        "TUPE",
+        "employer name change",
+        "Transfer of Undertaking Form",
+        "permit renewal"
+      ],
+      "title": "Changes to General Employment Permit employment terms and business transfers",
+      "plainLanguageSummary": "A GEP holder or employer should notify DETE if the worker is placed on short-time working or the permit's employment terms change. A qualifying transfer of undertaking has a separate notification form and process.",
+      "content": "The Department of Enterprise, Tourism and Employment's General Employment Permit guidance says DETE must be notified if a GEP holder is placed on short-time working or if any of the terms and conditions applying to the permit in force change. The Department warns that failure to notify it may affect future employment-permit renewal applications. The current GEP page says this notification can be emailed to employmentpermits@enterprise.gov.ie. A transfer of undertaking under the European Communities (Protection of Employees on Transfer of Undertakings) Regulations 2003 is a distinct situation: GEP holders can change employer where the transfer rules apply. If the employer's name changes as part of the transfer, the employer named on the existing permit must complete the prescribed Transfer of Undertaking Form and send it to DETE. Where DETE confirms that the terms, conditions, job description and work location(s) on the existing permit remain unchanged, DETE says it will issue a new permit. The page warns that failure to notify DETE of a transfer may affect a renewal application. Do not treat a transfer-of-undertaking procedure as permission for an ordinary voluntary move to a new employer; use the relevant change-of-employer process for that situation.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every change in working arrangements is automatically approved or can be made without notifying DETE.",
+        "It does not create a general right to move to a different employer outside the transfer-of-undertaking rules or the separate change-of-employer process.",
+        "It does not establish that the person's immigration permission or IRP automatically changes when DETE is notified.",
+        "It does not decide whether a particular corporate transaction qualifies as a transfer of undertaking under the employment-protection regulations.",
+        "It is specific to the Department's published General Employment Permit guidance; check the current rules for other permit types."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "General Employment Permit",
+        "publisher": "Department of Enterprise, Tourism and Employment",
+        "sourceType": "official_guidance",
+        "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/",
+        "pinpoint": "Change of circumstances; short-time working and changes to terms and conditions; Transfer of Undertakings; Transfer of Undertaking Form; cancellation and renewal implications"
+      },
+      "legalReferences": [
+        "Employment Permits Act 2024",
+        "European Communities (Protection of Employees on Transfer of Undertakings) Regulations 2003 (S.I. No. 131/2003)"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against DETE's live General Employment Permit page on 2026-12-15.",
+        "The short-time/terms-change notification and Transfer of Undertaking Form are separate from an ordinary employer-change application.",
+        "Do not extend this record's GEP-specific statements to every permit type without checking that permit's official page."
+      ]
     }
   ]
 }
