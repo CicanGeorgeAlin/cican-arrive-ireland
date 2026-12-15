@@ -609,3 +609,29 @@ test("new non-EEA arrival records are retrievable from realistic immigration que
     assert.ok(record.source.pinpoint.length > 0, id + " should expose a source pinpoint");
   }
 });
+
+
+test("GEP and CSEP change-of-employer rules include written offer, safeguards and redundancy distinction", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const options = { today: "2026-12-15" };
+  const change = engine.search("Can I change employer on my Critical Skills Employment Permit?", catalogue.records, options);
+  assert.ok(change.some(item => item.id === "immigration-employment-permit-change-employer-gep-csep"));
+  const record = catalogue.records.find(item => item.id === "immigration-employment-permit-change-employer-gep-csep");
+  assert.match(record.content, /written offer of employment.*within the three months/);
+  assert.match(record.content, /No Labour Market Needs Test/);
+  assert.match(record.content, /must not be started before the updated permit is issued/);
+  assert.match(record.content, /four weeks/);
+  assert.ok(record.whatThisDoesNotEstablish.some(limit => /separate conditions and deadlines/.test(limit)));
+  assert.match(record.source.pinpoint, /regulation 19/);
+
+  const redundancy = engine.search("I have been made redundant while holding a General Employment Permit. What must I do?", catalogue.records, options);
+  assert.ok(redundancy.some(item => item.id === "immigration-employment-permit-redundancy-notification-gep-csep"));
+  const redundancyRecord = catalogue.records.find(item => item.id === "immigration-employment-permit-redundancy-notification-gep-csep");
+  assert.match(redundancyRecord.content, /within four weeks/);
+  assert.match(redundancyRecord.content, /up to six months/);
+  assert.match(redundancyRecord.content, /does not extend residence permission/);
+  assert.ok(redundancyRecord.whatThisDoesNotEstablish.length >= 4);
+  assert.ok(redundancyRecord.source.pinpoint.length > 0);
+});
