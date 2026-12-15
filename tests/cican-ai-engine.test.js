@@ -711,7 +711,7 @@ test("GEP change-of-circumstances and transfer-of-undertaking rules are separate
   assert.match(record.content, /terms and conditions/);
   assert.match(record.content, /Transfer of Undertaking Form/);
   assert.match(record.content, /job description and work location/);
-  assert.match(record.content, /notifying DETE.*may affect a renewal application/);
+  assert.match(record.content, /failure to notify DETE of a transfer may affect a renewal application/);
   assert.ok(record.whatThisDoesNotEstablish.length >= 4);
   assert.ok(record.source.pinpoint.length > 0);
   const results = engine.search("My employer has put me on short-time working while I have a General Employment Permit. Do I need to tell DETE?", catalogue.records, { today: "2026-12-15" });
