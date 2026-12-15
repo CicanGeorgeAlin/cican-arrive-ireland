@@ -135,6 +135,9 @@ test("Student checklist distinguishes Stamp 2 and Stamp 2A work conditions", () 
   assert.match(app, /eligible non-EEA students with valid Stamp 2/);
   assert.match(app, /20 hours per week during term and 40 hours during the specified holiday periods/);
   assert.match(app, /Stamp 2A does not permit work/);
+  assert.match(app, /non-EEA students generally need a programme on the current Interim List of Eligible Programmes/);
+  assert.match(app, /These Stamp 2 and 2A rules are non-EEA immigration conditions/);
+  assert.match(app, /without relying on casual work/);
   assert.match(app, /generally not permitted to bring family members as dependants/);
   assert.match(app, /frequently-asked-questions-for-students/);
 });
