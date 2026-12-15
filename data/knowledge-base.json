@@ -3094,12 +3094,18 @@
       "domain": "immigration-residence",
       "topics": [
         "immigration stamps",
+        "Stamp 0",
         "Stamp 1",
+        "Stamp 1A",
         "Stamp 1G",
+        "Stamp 1H",
         "Stamp 2",
         "Stamp 2A",
         "Stamp 3",
         "Stamp 4",
+        "Stamp 4D",
+        "Stamp 5",
+        "Stamp 6",
         "permission conditions",
         "work rights",
         "study rights",
@@ -3107,12 +3113,13 @@
       ],
       "title": "Understand your Irish immigration stamp and permission conditions",
       "plainLanguageSummary": "For people who hold an Irish immigration permission, the stamp category and any individual permission letter explain how long they may stay and what activities are allowed. Never assume that one stamp's work or residence conditions apply to another.",
-      "content": "Immigration Service Delivery explains that each immigration permission is associated with a stamp category, shown in the passport and/or on the Irish Residence Permit (IRP). The category indicates the activities a person may and may not undertake and the period they may remain. Broadly, Stamp 1 is permission to work or operate a business subject to its conditions and may require an employment permit or an ISD letter; Stamp 1G has specific graduate or spouse-related routes and conditions; Stamp 2 is associated with eligible full-time study and limited casual work under stated conditions; Stamp 2A generally does not allow work; Stamp 3 does not allow work or business; and Stamp 4 generally permits employment without an employment permit and allows a person to establish and operate a business, subject to conditions. These are only high-level descriptions. ISD warns that additional conditions may be attached in an individual permission letter. A person must follow the exact stamp, permission letter, expiry date and current ISD guidance, and apply to renew or change permission before it expires where required.",
+      "content": "Immigration Service Delivery explains that an immigration permission is associated with a stamp category, shown in a passport and/or on the Irish Residence Permit (IRP); some permissions may not be entered in a passport. The category indicates the activities a person may and may not undertake and the period they may remain. The official page lists Stamp 1, 1H, 1A, 1G, 2 (2A), 3, 4 and 4D, and separately explains Stamp 0, 5 and 6. At a high level: Stamp 1 is permission to work or operate a business subject to its conditions and may require an employment permit or an ISD letter; Stamp 1H is a specialist permission for certain doctors on a multi-site General Employment Permit; Stamp 1A is for specified trainee-accountant arrangements; Stamp 1G has graduate and certain spouse/partner routes with different conditions; Stamp 2 is for eligible full-time study and permits limited casual work under stated conditions; Stamp 2A is for specified study routes and does not permit work; Stamp 3 does not permit work or business; Stamp 4 generally permits employment without an employment permit and allows a person to establish and operate a business, subject to conditions; and Stamp 4D is for eligible non-EEA family members of UK citizens under the relevant scheme. Stamp 0 is a temporary permission with specific restrictions, Stamp 5 is permission without condition as to time (subject to other conditions), and Stamp 6 relates to Irish dual citizens. The general descriptions are not interchangeable: the individual permission letter may add conditions, and some routes have special registration processes. A person must follow the exact stamp, permission letter, expiry date and current ISD guidance, and apply to renew or change permission before it expires where required.",
       "whatThisDoesNotEstablish": [
         "It does not identify which stamp or immigration permission a person qualifies for.",
         "It does not establish an individual's right to work, be self-employed, study, access public services or receive benefits.",
         "It does not replace the exact conditions in an individual's permission letter or current ISD guidance.",
-        "It does not mean all permissions or all people with a similar stamp have identical conditions; exceptions and additional conditions may apply."
+        "It does not mean all permissions or all people with a similar stamp have identical conditions; exceptions, additional conditions and special registration processes may apply.",
+        "Stamp 6 is a dual-citizenship stamp and is not an immigration permission that a non-Irish national can apply for as an ordinary residence route."
       ],
       "jurisdiction": "ireland",
       "source": {
@@ -3120,7 +3127,7 @@
         "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
         "sourceType": "official_guidance",
         "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
-        "pinpoint": "Introduction; stamp categories; general conditions for Stamp 1, 1G, 2, 2A, 3 and 4; additional conditions"
+        "pinpoint": "Introduction; registration and passport stamping; Stamp categories; general conditions and individual conditions for Stamp 0, 1, 1A, 1G, 1H, 2, 2A, 3, 4, 4D, 5 and 6"
       },
       "legalReferences": [
         "Immigration Act 2004"
@@ -3131,7 +3138,7 @@
       "reviewedBy": "CICAN editorial source check (AI-assisted)",
       "notes": [
         "Checked against the live ISD immigration permission/stamps guidance on 2026-12-15.",
-        "This is a short orientation summary, not a complete list of stamp categories or conditions; the individual permission letter takes priority where it adds conditions."
+        "This is a short orientation summary, not a substitute for the complete ISD stamp conditions; individual permission letters and route-specific guidance take priority."
       ]
     }
   ]
