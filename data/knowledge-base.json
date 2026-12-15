@@ -2853,30 +2853,38 @@
         "GEP",
         "CSEP",
         "nine month rule",
-        "Employment Permits Online"
+        "Employment Permits Online",
+        "written job offer",
+        "three months",
+        "labour market needs test",
+        "redundancy",
+        "Redundancy Notification form"
       ],
       "title": "Changing employer on a General or Critical Skills Employment Permit",
       "plainLanguageSummary": "Some General Employment Permit and Critical Skills Employment Permit holders can use a change-of-employer process after nine months in their first permit employment. The permitted occupational scope and other conditions differ by permit type. Do not start the new job until the updated permit is issued.",
-      "content": "The Department of Enterprise, Tourism and Employment says a change-of-employer process applies to General Employment Permit (GEP) and Critical Skills Employment Permit (CSEP) holders after nine months have passed since commencing their first employment permit in Ireland. A GEP holder can apply to move to an employer within the type of employment covered by the original permit, identified by its four-digit SOC code. A CSEP holder can move within the broader three-digit SOC occupational category. The permit must be in force and have at least two months remaining when the application is made. A maximum of three successful change-of-employer applications may be granted. The application is joint: the employee and new employer complete their respective parts, and the new signed contract and specified employer evidence are required. The employee must commence with the new employer within one month after the updated permit is issued. The new job must not be started before the updated permit is issued. If the proposed role falls outside the change-of-employer process, a new permit application may be required. The Department describes limited exceptional circumstances, including redundancy or a fundamental unforeseen change in the employment relationship, where an alternative eligible job may be considered within the first nine months. Check the live Department guidance and portal instructions for the exact route and current requirements.",
+      "content": "The Department of Enterprise, Tourism and Employment says a change-of-employer process applies to General Employment Permit (GEP) and Critical Skills Employment Permit (CSEP) holders after nine months have passed since commencing their first employment permit in Ireland. A written offer of employment in Ireland must have been made within the three months before the change request. A GEP holder can apply to move to an employer within the type of employment covered by the original permit, identified by its four-digit SOC code. A CSEP holder can move within the broader three-digit SOC occupational category. The permit must be in force and have at least two months remaining when the application is made. A maximum of three change-of-employer applications may be granted. The application is joint: the employee and new employer complete their respective parts and sign; a new contract signed by both parties and specified employer evidence are required. The employee must commence with the new employer within one month after the updated permit is issued. The new job must not be started before the updated permit is issued. No Labour Market Needs Test is required for this change-of-employer route. If the proposed role falls outside the process, a new employment permit application may be required. The Department describes limited exceptional circumstances, including redundancy or an unforeseen fundamental change in the employment relationship, where an alternative eligible job may be considered within the first nine months. Redundancy has a separate notification process and should not be treated as an ordinary change-of-employer request: GEP and CSEP holders should notify the Department on the prescribed form within four weeks after employment ends because of redundancy; the Department's FAQ says they have up to six months from cessation to find another job. Follow the current Department instructions promptly. The Department's FAQ also states that the Employment Permits Portal returned to normal operation on 25 November 2026; check the live portal and guidance before applying.",
       "whatThisDoesNotEstablish": [
-        "It does not establish that every employment permit type has the same change-of-employer right; this record is limited to GEP and CSEP guidance.",
+        "It does not establish that every employment permit type has the same change-of-employer right; this process is described for GEP and CSEP holders.",
         "It does not approve a proposed employer, role, SOC code or permit application.",
         "It does not mean a permit holder may resign and start elsewhere before the updated permit is issued.",
-        "It does not determine the person's separate immigration permission or residence conditions."
+        "It does not decide the person's separate immigration permission, residence conditions or right to remain after employment ends.",
+        "It does not make redundancy notification, the ordinary change-of-employer route and a new employment permit application interchangeable; each has separate conditions and deadlines."
       ],
       "source": {
         "title": "Changing employer",
         "publisher": "Department of Enterprise, Tourism and Employment",
         "sourceType": "official_guidance",
         "url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/changing-employer/",
-        "pinpoint": "Change of employer - CSEP and GEP; eligibility after nine months; SOC scope; permit validity; application conditions; exceptional circumstances"
+        "pinpoint": "Change of employer - CSEP and GEP; nine-month eligibility; written offer within preceding three months; SOC scope; permit validity; maximum applications; no Labour Market Needs Test; joint application; start date; exceptional circumstances. See also Employment Permits Regulations 2024, regulation 19."
       },
       "legalReferences": [
         "Employment Permits Act 2024"
       ],
       "notes": [
-        "Checked against the Department's live changing-employer guidance on 2026-12-15.",
-        "The Department's page was current when checked; applicants should re-check portal instructions before acting."
+        "Checked against the Department's live Changing Employer page and Employment Permits Regulations 2024, regulation 19, on 2026-12-15.",
+        "The Department's Employment Permits FAQ states GEP and CSEP holders made redundant must submit the prescribed Redundancy Notification form within four weeks after employment ceases and have up to six months to find another job; this is a distinct route.",
+        "The Department's portal FAQ states the portal returned to full operation on 25 November 2026. Portal availability does not extend an employment permit or immigration permission.",
+        "These are official guidance summaries, not a decision on an individual's eligibility or permission to remain."
       ]
     },
     {
@@ -3145,6 +3153,53 @@
         "The Stamp 3-to-Stamp 1G administrative arrangement is narrowly limited. Do not infer employment rights from Stamp 3 alone; check the person's current IRP, permission and applicable ISD notice.",
         "Stamp 1G is not one uniform permission: graduate and spouse/partner routes have different conditions.",
         "This is a short orientation summary, not a substitute for the complete ISD stamp conditions; individual permission letters and route-specific guidance take priority."
+      ]
+    },
+    {
+      "id": "immigration-employment-permit-redundancy-notification-gep-csep",
+      "domain": "immigration-residence",
+      "topics": [
+        "redundancy",
+        "made redundant",
+        "employment permit redundancy",
+        "Redundancy Notification form",
+        "four weeks",
+        "six months",
+        "GEP",
+        "CSEP",
+        "immigration status after redundancy"
+      ],
+      "title": "Redundancy while holding a General or Critical Skills Employment Permit",
+      "plainLanguageSummary": "GEP and CSEP holders who are made redundant have a separate notification process. The Department's FAQ says to notify it within four weeks after employment ends because of redundancy; the holder has up to six months to find another job.",
+      "content": "The Department of Enterprise, Tourism and Employment's Employment Permits FAQ says holders of a Critical Skills Employment Permit (CSEP) or General Employment Permit (GEP) must notify the Employment Permits Section within four weeks of the date employment ceases because of redundancy, using the prescribed Redundancy Notification form available through the Employment Permits Portal. The FAQ says the permit holder has up to six months from the date employment ceases to find another job. If the prescribed form is submitted within four weeks, a subsequent employment permit application is exempt from certain rules that would otherwise apply, including the Labour Market Needs Test (job advertisement). The FAQ says an application may still be considered for the same permit type even if the occupation has since become ineligible for that permit type. If the person has not found another job within six months, the FAQ directs them to contact immigration authorities to establish their immigration status beyond that period. This redundancy process is distinct from the ordinary GEP/CSEP change-of-employer route after nine months. Contact the Department and Immigration Service Delivery promptly; do not assume the employment permit itself extends residence permission.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee a new employment permit or a new job.",
+        "It does not grant an automatic six-month extension of immigration permission or permission to remain after employment ends.",
+        "It does not replace the four-week notification deadline or establish how a particular redundancy qualifies.",
+        "It does not cover every employment permit type; the cited FAQ sets out separate rules for other permit categories.",
+        "It is not an individual decision about the person's immigration status."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Employment Permits Frequently Asked Questions",
+        "publisher": "Department of Enterprise, Tourism and Employment",
+        "sourceType": "official_guidance",
+        "url": "https://assets.gov.ie/static/documents/employment-permits-faqs-2024.pdf",
+        "pinpoint": "Section 5.18, 'I have been made redundant by my employer – what should I do?'; holders of Critical Skills and General Employment Permits"
+      },
+      "legalReferences": [
+        "Employment Permits Act 2024",
+        "Employment Permits Regulations 2024"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the Department's published Employment Permits FAQ on 2026-12-15.",
+        "The FAQ states four weeks for notification and up to six months to find another job for GEP/CSEP holders.",
+        "The FAQ's six-month job-search period must not be represented as an automatic extension of Irish immigration permission.",
+        "The Department's current portal FAQ should be checked for current submission arrangements and any transitional notices."
       ]
     }
   ]
