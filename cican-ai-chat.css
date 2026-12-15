@@ -29,3 +29,9 @@
 .ai-panel-footer p{margin:0;color:#7a8496;font-size:10px;line-height:1.4}
 .ai-panel-footer button{border:0;background:transparent;color:#48634f;font:700 10px 'DM Sans',sans-serif;cursor:pointer}
 @media(max-width:700px){.chat-mode-switch{padding:11px 13px}.ai-conversation{padding:16px;min-height:235px}.ai-message-row{max-width:100%}.ai-evidence-card{margin-left:0}.ai-suggestions{padding:0 13px 12px}.ai-panel-footer{align-items:flex-start;flex-direction:column;padding:0 14px 12px}.ai-chat-input-row{padding:11px 13px}}
+
+.ai-evidence-pinpoint{margin:0 0 7px;color:#536176;font-size:11px;line-height:1.45}
+.ai-evidence-limits{margin-top:10px;padding-top:9px;border-top:1px solid #dceee2;color:#435168}
+.ai-evidence-limits summary{cursor:pointer;color:#285d40;font-size:11px;font-weight:800;line-height:1.45}
+.ai-evidence-limits ul{margin:8px 0 0;padding-left:18px}
+.ai-evidence-limits li{margin:0 0 6px;font-size:11px;line-height:1.45}
