@@ -671,7 +671,7 @@ test("employment renewal routes distinguish GEP permit renewal from CSEP Stamp 4
   const record = catalogue.records.find(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency");
   assert.match(record.content, /GEP.*within the four months/);
   assert.match(record.content, /CSEP.*apply directly to ISD for Stamp 4/);
-  assert.match(record.content, /IRP card up to 12 weeks/);
+  assert.match(record.content, /IRP card up to 12 weeks before the current IRP expiry date/);
   assert.match(record.content, /does not renew or extend the employment permit itself/);
   assert.ok(record.whatThisDoesNotEstablish.length >= 4);
   const results = engine.search("When should I renew my General Employment Permit and IRP card?", catalogue.records, { today: "2026-12-15" });
