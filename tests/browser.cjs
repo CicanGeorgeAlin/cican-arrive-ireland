@@ -524,7 +524,7 @@ async function main() {
     assert.match(ctaWorkResult, /Common Travel Area rights/);
     assert.doesNotMatch(ctaWorkResult, /Confirm your permission and registration route/);
     assert.doesNotMatch(ctaWorkResult, /Check whether your nationality needs an Irish visa/);
-    assert.doesNotMatch(ctaWorkResult, /employment permit/i);
+    assert.match(ctaWorkResult, /do not need an Irish visa or employment permit/i);
     const firstTask = page.locator('.task input[data-plan-check]').first();
     await firstTask.check();
     const mobileType = await page.evaluate(() => ({
