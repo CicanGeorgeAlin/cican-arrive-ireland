@@ -77,9 +77,28 @@
       source.target = "_blank";
       source.rel = "noopener noreferrer";
       source.textContent = "Open " + result.source.title + " ↗";
+      const pinpoint = document.createElement("p");
+      pinpoint.className = "ai-evidence-pinpoint";
+      pinpoint.textContent = result.source.pinpoint ? "Relevant source sections: " + result.source.pinpoint : "";
       const metadata = document.createElement("small");
       metadata.textContent = result.source.publisher + " · " + result.source.sourceType.replace(/_/g, " ") + " · Checked " + result.checkedAt + " · Review due " + result.reviewDue + " · Editorial check: " + result.reviewedBy + " (not legal-professional approval)";
-      card.append(heading, summary, source, metadata);
+      card.append(heading, summary, source);
+      if (pinpoint.textContent) card.append(pinpoint);
+      card.append(metadata);
+      if (Array.isArray(result.whatThisDoesNotEstablish) && result.whatThisDoesNotEstablish.length) {
+        const limits = document.createElement("details");
+        limits.className = "ai-evidence-limits";
+        const label = document.createElement("summary");
+        label.textContent = "Important limits — what this source does not establish";
+        const list = document.createElement("ul");
+        result.whatThisDoesNotEstablish.forEach(item => {
+          const entry = document.createElement("li");
+          entry.textContent = item;
+          list.append(entry);
+        });
+        limits.append(label, list);
+        card.append(limits);
+      }
       conversation.append(card);
     });
   }
