@@ -3201,6 +3201,92 @@
         "The FAQ's six-month job-search period must not be represented as an automatic extension of Irish immigration permission.",
         "The Department's current portal FAQ should be checked for current submission arrangements and any transitional notices."
       ]
+    },
+    {
+      "id": "immigration-irp-renewal-and-employment-permit-dependency",
+      "domain": "immigration-residence",
+      "topics": [
+        "IRP renewal",
+        "renew immigration permission",
+        "renewal 12 weeks",
+        "employment permit renewal",
+        "Stamp 1 renewal",
+        "IRP expiry",
+        "12 week notice to employers",
+        "renew before expiry"
+      ],
+      "title": "Renewing an Irish Residence Permit when permission is based on employment",
+      "plainLanguageSummary": "Most eligible IRP renewals can be submitted online up to 12 weeks before expiry. If your Stamp 1 permission depends on an employment permit, ISD says you must obtain a valid, in-date employment permit before applying to renew the IRP.",
+      "content": "Immigration Service Delivery (ISD) says an eligible person living in the Republic of Ireland can apply online to renew their immigration permission and IRP card up to 12 weeks before the current IRP expiry date. The applicant must be physically present in Ireland when applying, should apply before expiry, and must upload the required documents with the application; ISD says an incomplete or incorrect application may be refused. ISD's registration FAQ specifically says that a person whose permission is aligned to an Employment Permit must first obtain a valid employment permit issued by the Department of Enterprise before applying to renew the immigration permission; an IRP renewal submitted without a valid in-date employment permit will be refused. ISD's Notice to Employers says that where an employee has an in-date employment permit or other work-authorising permission and submitted a complete IRP renewal application before the IRP expiry date, the person may remain in the State on the existing conditions for up to 12 weeks after IRP expiry while awaiting the renewal decision and card. The notice requires proof of timely application and all required documents, including a valid employment permit where applicable. This limited notice does not renew or extend the employment permit itself, and it must not be treated as permission to work where the underlying employment permit or work authorisation is no longer valid. ISD does not send expiry reminders; the holder is responsible for tracking dates. Check the current ISD renewal page and employer notice before relying on any transitional or processing arrangement.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee approval of an IRP renewal or an extension of an underlying employment permit.",
+        "The 12-week post-expiry provision is conditional; it is not a general grace period for everyone whose IRP expires.",
+        "It does not authorise work if the employment permit or other work permission is not valid.",
+        "It does not apply to people who submit their renewal after their permission expires or fail to provide the required documents.",
+        "It does not determine the requirements for every immigration stamp or permission category."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Frequently asked questions for Registration",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/frequently-asked-questions-for-registration/",
+        "pinpoint": "When to Renew Your Registration (IRP Card); how early to apply; renewal of permission based on an Employment Permit"
+      },
+      "legalReferences": [
+        "Immigration Act 2004 and applicable immigration permission conditions"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against ISD's live registration FAQ, online renewal guidance and Notice to Employers on 2026-12-15.",
+        "The 12-week post-expiry arrangement is stated in ISD's Notice to Employers and is conditional on a timely renewal application, required documents and a valid employment permit where applicable.",
+        "An IRP card records immigration registration; it is not itself an employment permit."
+      ]
+    },
+    {
+      "id": "immigration-stamp4-upgrade-employment-permit-service-period",
+      "domain": "immigration-residence",
+      "topics": [
+        "Stamp 4 upgrade",
+        "Critical Skills Employment Permit 21 months",
+        "General Employment Permit 57 months",
+        "employment permit time in Ireland",
+        "Stamp 1 to Stamp 4",
+        "Hosting Agreement"
+      ],
+      "title": "Stamp 4 upgrade eligibility for qualifying employment permit holders",
+      "plainLanguageSummary": "ISD describes a Stamp 4 upgrade after 21 months for qualifying Critical Skills permit holders and 57 months for qualifying General Employment Permit holders, measured from commencement of employment in Ireland and subject to evidence and conditions.",
+      "content": "Immigration Service Delivery says employees residing in Ireland on Stamp 1 or Stamp 1H on the basis of an employment permit, and certain researchers on a Hosting Agreement, may qualify for a Stamp 4 upgrade after specified periods measured from commencement of employment in the State. ISD lists 21 months for a Critical Skills Employment Permit and for researchers on a Hosting Agreement, and 57 months for a General Employment Permit. The 21-month route also includes holders of a Multi-Site General Employment Permit as a Non-Consultant Hospital Doctor. ISD says the start date is evidenced through Revenue Employment Detail Summaries and that the required documents at registration remain applicable. The Stamp 4 permission is renewed at different intervals depending on the qualifying route: ISD states every two years for the 21-month categories and every year for General Employment Permit and Intra-Company Transfer categories. Applicants should use the current ISD Stamp 4 upgrade page and required-document list to confirm their exact category, time calculation and evidence before applying.",
+      "whatThisDoesNotEstablish": [
+        "It does not mean every employment permit holder qualifies for Stamp 4 after two or five years.",
+        "It does not calculate the qualifying date without the person's employment start date, permit history and Revenue Employment Detail Summaries.",
+        "It does not mean the employment permit itself automatically converts to Stamp 4.",
+        "It does not guarantee approval or replace ISD's current document and permission requirements.",
+        "It does not cover every immigration route or every Stamp 1 permission."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Information on Stamp 4 upgrades for Employment Permit and Hosting Agreement holders",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/information-on-stamp-4-upgrades/",
+        "pinpoint": "Eligibility criteria; 21-month and 57-month categories; evidence of employment commencement; renewal duration"
+      },
+      "legalReferences": [
+        "Immigration Act 2004 and applicable immigration permission conditions"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against ISD's live Stamp 4 upgrade guidance and linked required-document information on 2026-12-15.",
+        "ISD distinguishes the 21-month CSEP/Hosting Agreement/Multi-Site GEP hospital-doctor route from the 57-month GEP/ICT route.",
+        "The start date is based on employment in Ireland under the qualifying route and must be evidenced; do not infer it from arrival date alone."
+      ]
     }
   ]
 }
