@@ -663,3 +663,41 @@ test("Stamp 4 upgrade retrieval distinguishes 21-month and 57-month employment r
   assert.ok(record.whatThisDoesNotEstablish.length >= 4);
   assert.ok(record.source.pinpoint.length > 0);
 });
+
+
+test("employment renewal routes distinguish GEP permit renewal from CSEP Stamp 4", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const record = catalogue.records.find(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency");
+  assert.match(record.content, /GEP.*within the four months/);
+  assert.match(record.content, /CSEP.*apply directly to ISD for Stamp 4/);
+  assert.match(record.content, /IRP card up to 12 weeks/);
+  assert.match(record.content, /does not renew or extend the employment permit itself/);
+  assert.ok(record.whatThisDoesNotEstablish.length >= 4);
+  const results = engine.search("When should I renew my General Employment Permit and IRP card?", catalogue.records, { today: "2026-12-15" });
+  assert.ok(results.some(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency"));
+});
+
+test("redundancy guidance explains DRP permission when immigration permission expires during six months", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const record = catalogue.records.find(item => item.id === "immigration-employment-permit-redundancy-notification-gep-csep");
+  assert.match(record.content, /if their immigration permission expires during the six-month period/);
+  assert.match(record.content, /Domestic Residence and Permissions/);
+  assert.match(record.content, /remained in the State since losing the job/);
+  assert.match(record.content, /changed to a different immigration stamp/);
+  assert.ok(record.whatThisDoesNotEstablish.some(limit => /not automatically an extension/.test(limit)));
+});
+
+test("GEP and CSEP cessation cancellation is separate from redundancy and residence permission", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const record = catalogue.records.find(item => item.id === "immigration-employment-permit-cessation-cancellation-gep-csep");
+  assert.match(record.content, /for any reason/);
+  assert.match(record.content, /within four weeks/);
+  assert.match(record.content, /marked cancelled and is no longer valid/);
+  assert.match(record.content, /not limited to redundancy/);
+  assert.ok(record.whatThisDoesNotEstablish.some(limit => /every kind of Irish immigration permission/.test(limit)));
+  const results = engine.search("I resigned from my job while holding a General Employment Permit. Is my permit still valid?", catalogue.records, { today: "2026-12-15" });
+  assert.ok(results.some(item => item.id === "immigration-employment-permit-cessation-cancellation-gep-csep"));
+});
