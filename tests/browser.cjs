@@ -350,6 +350,19 @@ async function main() {
     assert.match(result, /Prepare your EU \/ EEA \/ Swiss arrival document/);
     assert.match(result, /Know your EU \/ EEA \/ Swiss residence rights/);
 
+    // EU / EEA / Swiss short stay must not inherit non-EU visa or registration tasks.
+    await restart("eu");
+    await answer("Something else");
+    await answer("Arriving soon");
+    await answer("Temporary accommodation");
+    await answer("Not working / studying");
+    await answer("Up to 3 months");
+    result = await page.locator(".result-card").innerText();
+    assert.match(result, /EU \/ EEA \/ Swiss entry information/i);
+    assert.doesNotMatch(result, /Check whether your nationality needs an Irish visa/);
+    assert.doesNotMatch(result, /Check your first registration/);
+    assert.doesNotMatch(result, /Check that you have permission to work before starting a job/);
+
     // Non-EU short stay and temporary accommodation
     await restart("non-eu");
     await answer("Something else");
