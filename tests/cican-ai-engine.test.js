@@ -635,3 +635,31 @@ test("GEP and CSEP change-of-employer rules include written offer, safeguards an
   assert.ok(redundancyRecord.whatThisDoesNotEstablish.length >= 4);
   assert.ok(redundancyRecord.source.pinpoint.length > 0);
 });
+
+
+test("employment-based IRP renewal distinguishes permit validity, filing window and conditional notice", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("My Stamp 1 IRP is expiring and my employment permit is being renewed. What do I need first?", catalogue.records, { today: "2026-12-15" });
+  assert.ok(results.some(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency"));
+  const record = catalogue.records.find(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency");
+  assert.match(record.content, /up to 12 weeks before/);
+  assert.match(record.content, /must first obtain a valid employment permit/);
+  assert.match(record.content, /submitted a complete IRP renewal application before the IRP expiry date/);
+  assert.match(record.content, /does not renew or extend the employment permit itself/);
+  assert.ok(record.whatThisDoesNotEstablish.length >= 4);
+  assert.ok(record.source.pinpoint.length > 0);
+});
+
+test("Stamp 4 upgrade retrieval distinguishes 21-month and 57-month employment routes", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const results = engine.search("When can I upgrade from Stamp 1 to Stamp 4 on a Critical Skills Employment Permit?", catalogue.records, { today: "2026-12-15" });
+  assert.ok(results.some(item => item.id === "immigration-stamp4-upgrade-employment-permit-service-period"));
+  const record = catalogue.records.find(item => item.id === "immigration-stamp4-upgrade-employment-permit-service-period");
+  assert.match(record.content, /21 months/);
+  assert.match(record.content, /57 months/);
+  assert.match(record.content, /Employment Detail Summaries/);
+  assert.ok(record.whatThisDoesNotEstablish.length >= 4);
+  assert.ok(record.source.pinpoint.length > 0);
+});
