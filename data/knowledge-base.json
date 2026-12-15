@@ -2965,6 +2965,174 @@
         "The Citizens Information page used for this check was edited 6 May 2025; applicants must confirm current rent limits and operational instructions with DSP or Intreo.",
         "A separate temporary-protection rule is described for people covered by the Temporary Protection Directive; this record does not generalise that exception to other applicants."
       ]
+    },
+    {
+      "id": "immigration-non-eea-visa-required-nationality-check",
+      "domain": "immigration-residence",
+      "topics": [
+        "Irish visa",
+        "visa required nationality",
+        "non-visa required nationality",
+        "short stay C visa",
+        "long stay D visa",
+        "visa application",
+        "entry clearance"
+      ],
+      "title": "Check whether your nationality or travel document requires an Irish visa",
+      "plainLanguageSummary": "Irish visa requirements depend on nationality and, in some cases, the travel document or residence card held. Check the current official visa-required and non-visa-required list before travelling; a visa, where required, is not itself a guarantee of entry.",
+      "content": "Immigration Service Delivery publishes the official list of visa-required and non-visa-required nationalities and explains that some document holders may be covered by specific exemptions. A person who is visa-required must obtain the appropriate Irish visa before travelling. The purpose and length of the proposed stay determine the visa category: a Short Stay 'C' visa is for visits of up to 90 days, while a longer stay generally requires the appropriate long-stay route. The current list and any exemptions must be checked against the traveller's exact nationality and travel document. A visa permits travel to the border to seek entry; the immigration officer makes the decision on permission to enter and the conditions and duration of any stay.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine an individual's visa requirement without checking their exact nationality, travel document, residence status and any applicable exemption.",
+        "It does not guarantee that a visa application will be approved or that entry will be granted at the border.",
+        "It does not establish a right to work, study or reside long-term in Ireland.",
+        "It does not replace checking current visa instructions and the correct application category before travel."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Visa & Non-Visa Required Nationalities",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/visa-non-visa-required-nationalities/",
+        "pinpoint": "Current visa-required and non-visa-required nationality lists and stated exemptions"
+      },
+      "legalReferences": [
+        "Irish immigration legislation and current visa policy"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live ISD nationality guidance on 2026-12-15.",
+        "This record deliberately does not reproduce a static nationality list because the official list and exemptions can change."
+      ]
+    },
+    {
+      "id": "immigration-non-eea-border-entry-landing-stamp",
+      "domain": "immigration-residence",
+      "topics": [
+        "Irish border",
+        "landing stamp",
+        "permission to enter",
+        "non-EEA arrival",
+        "short stay",
+        "long stay D visa",
+        "entry conditions"
+      ],
+      "title": "What to check at the Irish border: entry permission and landing stamp",
+      "plainLanguageSummary": "For non-EU/EEA, non-Swiss and non-UK nationals, the immigration officer's decision and passport endorsement at the border set the permitted stay and its conditions. A visa does not replace the border decision.",
+      "content": "Immigration Service Delivery explains that when a non-EU, non-EEA, non-Swiss and non-UK national is permitted to enter Ireland, an immigration officer places a stamp in the passport setting out the duration and conditions of the stay. The permitted duration is at the officer's discretion, up to a maximum of three months for the entry process described on the page. A person arriving with a Short Stay 'C' visa must leave before the landing stamp expires. A person arriving with a Long Stay 'D' visa who intends to stay beyond three months must follow the registration requirements before the landing permission expires. The person should read the stamp carefully, retain the passport and follow any instruction to register. ISD gives separate reporting instructions for people arriving through the Northern Ireland land border; they should use the current official page rather than assume the airport process applies.",
+      "whatThisDoesNotEstablish": [
+        "It does not guarantee entry or determine what permission an immigration officer will grant in an individual case.",
+        "It does not apply the same border procedure to EU/EEA/Swiss or UK citizens, who have distinct legal arrangements.",
+        "It does not authorise work or study unless the relevant permission and conditions allow it.",
+        "It does not cover every special entry, protection, family or residence route."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Entry for non-EU, non-EEA, non-Swiss and non-UK nationals",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/",
+        "pinpoint": "What happens if you are allowed to enter; landing stamp; Short Stay C and Long Stay D visa; arrival via Northern Ireland"
+      },
+      "legalReferences": [
+        "Immigration Act 2004"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live ISD border-entry guidance on 2026-12-15.",
+        "The source page is expressly limited to the nationalities named in its title; do not apply it to EU/EEA/Swiss or UK citizens."
+      ]
+    },
+    {
+      "id": "immigration-first-time-registration-90-days",
+      "domain": "immigration-residence",
+      "topics": [
+        "first-time immigration registration",
+        "90 days",
+        "Irish Residence Permit",
+        "IRP",
+        "Burgh Quay",
+        "Customer Service Portal",
+        "non-EEA residence"
+      ],
+      "title": "First-time registration of an Irish immigration permission",
+      "plainLanguageSummary": "People in the groups covered by ISD's guidance who are granted permission to reside in Ireland for more than 90 days must register it. The first-time process begins after arrival and the instruction to register; the permission and its deadline must be checked individually.",
+      "content": "Immigration Service Delivery describes registration as the process of recording a person's permission to remain in Ireland. Its first-time registration guidance says that people from outside the EU, EEA, UK and Switzerland who intend to reside in Ireland for more than 90 days must register their permission. The registration deadline is within 90 days of arrival. ISD says a person should create an account on its Customer Service Portal and book an appointment after arriving and receiving permission to enter; the FAQ says an appointment should not be booked before arrival and the instruction to register. If an appointment cannot be obtained within the 90-day period, ISD says the permission will not be cancelled solely for that reason while the person is waiting, but the person should be able to show that they sought an appointment within the period and tried to register as soon as possible. Successful registration results in an Irish Residence Permit (IRP) card being sent by post. The exact process, documents, fee exemptions and location depend on the permission and circumstances; check the current ISD instructions.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a particular person needs registration; nationality, permission type, duration and special arrangements matter.",
+        "It does not grant immigration permission or extend an expiring permission by itself.",
+        "It does not mean every person arriving in Ireland must register; EU/EEA/Swiss and UK routes are different, and some other exemptions or special routes may apply.",
+        "It does not establish the documents or fee payable for an individual application; check the current ISD requirements."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Information on registering your immigration permission for the first time",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-your-immigration-permission-for-the-first-time/",
+        "pinpoint": "Who must register; definition of registration; 90-day deadline; first-time registration process"
+      },
+      "legalReferences": [
+        "Immigration Act 2004"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against ISD first-time registration guidance and registration FAQs on 2026-12-15.",
+        "The record preserves the stated scope of the ISD page and does not apply registration automatically to every arrival."
+      ]
+    },
+    {
+      "id": "immigration-understand-stamp-permission-conditions",
+      "domain": "immigration-residence",
+      "topics": [
+        "immigration stamps",
+        "Stamp 1",
+        "Stamp 1G",
+        "Stamp 2",
+        "Stamp 2A",
+        "Stamp 3",
+        "Stamp 4",
+        "permission conditions",
+        "work rights",
+        "study rights",
+        "IRP card"
+      ],
+      "title": "Understand your Irish immigration stamp and permission conditions",
+      "plainLanguageSummary": "For people who hold an Irish immigration permission, the stamp category and any individual permission letter explain how long they may stay and what activities are allowed. Never assume that one stamp's work or residence conditions apply to another.",
+      "content": "Immigration Service Delivery explains that each immigration permission is associated with a stamp category, shown in the passport and/or on the Irish Residence Permit (IRP). The category indicates the activities a person may and may not undertake and the period they may remain. Broadly, Stamp 1 is permission to work or operate a business subject to its conditions and may require an employment permit or an ISD letter; Stamp 1G has specific graduate or spouse-related routes and conditions; Stamp 2 is associated with eligible full-time study and limited casual work under stated conditions; Stamp 2A generally does not allow work; Stamp 3 does not allow work or business; and Stamp 4 generally permits employment without an employment permit and allows a person to establish and operate a business, subject to conditions. These are only high-level descriptions. ISD warns that additional conditions may be attached in an individual permission letter. A person must follow the exact stamp, permission letter, expiry date and current ISD guidance, and apply to renew or change permission before it expires where required.",
+      "whatThisDoesNotEstablish": [
+        "It does not identify which stamp or immigration permission a person qualifies for.",
+        "It does not establish an individual's right to work, be self-employed, study, access public services or receive benefits.",
+        "It does not replace the exact conditions in an individual's permission letter or current ISD guidance.",
+        "It does not mean all permissions or all people with a similar stamp have identical conditions; exceptions and additional conditions may apply."
+      ],
+      "jurisdiction": "ireland",
+      "source": {
+        "title": "Immigration permission/stamps",
+        "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
+        "sourceType": "official_guidance",
+        "url": "https://www.irishimmigration.ie/registering-your-immigration-permission/information-on-registering/immigration-permission-stamps/",
+        "pinpoint": "Introduction; stamp categories; general conditions for Stamp 1, 1G, 2, 2A, 3 and 4; additional conditions"
+      },
+      "legalReferences": [
+        "Immigration Act 2004"
+      ],
+      "status": "reviewed",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "notes": [
+        "Checked against the live ISD immigration permission/stamps guidance on 2026-12-15.",
+        "This is a short orientation summary, not a complete list of stamp categories or conditions; the individual permission letter takes priority where it adds conditions."
+      ]
     }
   ]
 }
