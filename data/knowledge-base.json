@@ -2980,12 +2980,13 @@
       ],
       "title": "Check whether your nationality or travel document requires an Irish visa",
       "plainLanguageSummary": "Irish visa requirements depend on nationality and, in some cases, the travel document or residence card held. Check the current official visa-required and non-visa-required list before travelling; a visa, where required, is not itself a guarantee of entry.",
-      "content": "Immigration Service Delivery publishes the official list of visa-required and non-visa-required nationalities and explains that some document holders may be covered by specific exemptions. A person who is visa-required must obtain the appropriate Irish visa before travelling. The purpose and length of the proposed stay determine the visa category: a Short Stay 'C' visa is for visits of up to 90 days, while a longer stay generally requires the appropriate long-stay route. The current list and any exemptions must be checked against the traveller's exact nationality and travel document. A visa permits travel to the border to seek entry; the immigration officer makes the decision on permission to enter and the conditions and duration of any stay.",
+      "content": "Immigration Service Delivery publishes the official list of visa-required and non-visa-required nationalities. For most travellers who are not refugees, the requirement is based on the nationality of the passport used for travel; for refugees, it can depend on the country that issued the travel document. The official guidance lists specific exemptions, including holders of a valid Irish Residence Permit, an Irish-issued travel document, and a qualifying 'Residence card of a family member of a Union citizen' issued under Article 10 of Directive 2004/38/EC. The guidance also describes a limited exemption for certain under-16s usually resident in Ireland who are covered by a temporary visa suspension. Do not assume that any EU/EEA residence card qualifies: the Article 10 card must meet the Directive definition. The live ISD page currently states that holders of 1951 Convention travel documents must have an Irish entry visa before travelling under a temporary suspension of the European Agreement on the Abolition of Visas for Refugees. It also says an Irish-issued 1954 Convention travel document does not require a visa, while other 1954 Convention travel document holders generally do unless another exemption applies. For all other cases, check the current official list and the exact document before travel. A visa-required traveller must obtain the appropriate Irish visa before travelling. A Short Stay 'C' visa is for visits of up to 90 days; a longer stay generally requires the appropriate long-stay route. A visa permits travel to the border to seek entry; it does not guarantee admission, and the immigration officer decides the permission and conditions of any stay.",
       "whatThisDoesNotEstablish": [
-        "It does not determine an individual's visa requirement without checking their exact nationality, travel document, residence status and any applicable exemption.",
+        "It does not determine an individual's visa requirement without checking their exact nationality, passport or travel document, residence status and any applicable exemption.",
+        "It does not mean that every EU/EEA residence card is an Article 10 residence card or qualifies for the exemption.",
         "It does not guarantee that a visa application will be approved or that entry will be granted at the border.",
         "It does not establish a right to work, study or reside long-term in Ireland.",
-        "It does not replace checking current visa instructions and the correct application category before travel."
+        "It does not calculate the end date of the temporary suspension affecting 1951 Convention travel documents; check the live ISD page before travel."
       ],
       "jurisdiction": "ireland",
       "source": {
@@ -2993,7 +2994,7 @@
         "publisher": "Immigration Service Delivery, Department of Justice, Home Affairs and Migration",
         "sourceType": "official_guidance",
         "url": "https://www.irishimmigration.ie/visa-non-visa-required-nationalities/",
-        "pinpoint": "Current visa-required and non-visa-required nationality lists and stated exemptions"
+        "pinpoint": "Current visa-required and non-visa-required nationality lists; exemptions for valid Irish Residence Permit, Irish-issued travel document, qualifying Article 10 residence card and specified minors; current notices for 1951 and 1954 Convention travel documents."
       },
       "legalReferences": [
         "Irish immigration legislation and current visa policy"
@@ -3004,7 +3005,8 @@
       "reviewedBy": "CICAN editorial source check (AI-assisted)",
       "notes": [
         "Checked against the live ISD nationality guidance on 2026-12-15.",
-        "This record deliberately does not reproduce a static nationality list because the official list and exemptions can change."
+        "The live page describes the 1951 Convention travel-document suspension as lasting 12 months but its displayed wording does not make the start year sufficiently clear to calculate an end date. Do not infer an expiry date; direct users to re-check the live notice.",
+        "Do not reproduce a static nationality list because the official list and exemptions can change."
       ]
     },
     {
