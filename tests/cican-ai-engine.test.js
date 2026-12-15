@@ -546,3 +546,17 @@ test("catalogue distinguishes adult medical-card DTSS from GP Visit Card dental 
  const r=catalogue.records.find(x=>x.id==="health-dental-treatment-services-scheme-medical-card-adults");
  assert.match(r.content,/aged 16 or over/); assert.match(r.content,/does not itself entitle the holder to free dental treatment/); assert.match(r.content,/Principal Dental Surgeon/);
 });
+
+
+test("new December 2026 records are retrievable from realistic arrival questions", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const options = { today: "2026-12-15" };
+  const permit = engine.search("Can I change employer on my Critical Skills Employment Permit?", catalogue.records, options);
+  assert.ok(permit.some(item => item.id === "immigration-employment-permit-change-employer-gep-csep"));
+  const additional = engine.search("How can I get help with essential bills through an Additional Needs Payment?", catalogue.records, options);
+  assert.ok(additional.some(item => item.id === "social-protection-additional-needs-payment"));
+  const rent = engine.search("Can I apply for Rent Supplement after moving into private rented accommodation?", catalogue.records, options);
+  assert.ok(rent.some(item => item.id === "housing-rent-supplement-eligibility-and-application"));
+});
