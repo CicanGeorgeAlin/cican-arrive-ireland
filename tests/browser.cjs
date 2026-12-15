@@ -372,6 +372,8 @@ async function main() {
     await answer("90 days or less");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Check whether your nationality needs an Irish visa/);
+    assert.match(result, /Read your landing stamp after admission/);
+    assert.match(result, /expiry date/);
     assert.match(result, /Check that you have permission to work before starting a job/);
     assert.match(result, /Protect your temporary accommodation booking/);
     assert.doesNotMatch(result, /TENANCY INFORMATION/);
@@ -505,6 +507,7 @@ async function main() {
     await answer("Not yet / still checking");
     result = await page.locator(".result-card").innerText();
     assert.match(result, /Confirm your permission and registration route/);
+    assert.match(result, /Read your landing stamp after admission/);
 
     // Reset controls must follow the selected UI language
     await page.selectOption("#ui-language", "ro");
