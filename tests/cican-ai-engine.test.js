@@ -573,6 +573,12 @@ test("new non-EEA arrival records are retrievable from realistic immigration que
 
   const visa = engine.search("Do I need an Irish visa with my nationality and travel document?", catalogue.records, options);
   assert.ok(visa.some(item => item.id === "immigration-non-eea-visa-required-nationality-check"));
+  const visaRecord = catalogue.records.find(item => item.id === "immigration-non-eea-visa-required-nationality-check");
+  assert.match(visaRecord.content, /Article 10/);
+  assert.match(visaRecord.content, /1951 Convention travel documents/);
+  assert.match(visaRecord.content, /1954 Convention travel document/);
+  assert.ok(visaRecord.whatThisDoesNotEstablish.length >= 5);
+  assert.match(visaRecord.source.pinpoint, /Article 10/);
 
   const border = engine.search("What does the landing stamp at the Irish border mean and how long can I stay?", catalogue.records, options);
   assert.ok(border.some(item => item.id === "immigration-non-eea-border-entry-landing-stamp"));
