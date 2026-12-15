@@ -520,6 +520,11 @@ async function main() {
     await answer("Arriving soon");
     await answer("I have a place");
     await answer("I have a job");
+    const ctaWorkResult = await page.locator(".result-card").innerText();
+    assert.match(ctaWorkResult, /Common Travel Area rights/);
+    assert.doesNotMatch(ctaWorkResult, /Confirm your permission and registration route/);
+    assert.doesNotMatch(ctaWorkResult, /Check whether your nationality needs an Irish visa/);
+    assert.doesNotMatch(ctaWorkResult, /employment permit/i);
     const firstTask = page.locator('.task input[data-plan-check]').first();
     await firstTask.check();
     const mobileType = await page.evaluate(() => ({
