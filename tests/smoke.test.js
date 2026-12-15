@@ -32,6 +32,7 @@ test("the three arrival pathways are present", () => {
   assert.match(app, /Common Travel Area rights/);
   assert.match(app, /Check the separate route for non-Irish or non-UK family members/);
   assert.match(app, /Check that you have permission to work before starting a job/);
+  assert.match(app, /An employment permit is not itself an entry visa or permission to reside in Ireland/);
   assert.match(app, /Banks set their own account-opening checks/);
   assert.match(app, /valid photo ID and recent proof of address/);
   assert.ok(app.includes("ccpc.ie/manage-your-money/day-to-day-finances/current-accounts-and-bank-cards/opening-a-bank-account/"));
