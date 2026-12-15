@@ -563,3 +563,34 @@ test("new December 2026 records are retrievable from realistic arrival questions
   const rent = engine.search("Can I apply for Rent Supplement after moving into private rented accommodation?", catalogue.records, options);
   assert.ok(rent.some(item => item.id === "housing-rent-supplement-eligibility-and-application"));
 });
+
+
+test("new non-EEA arrival records are retrievable from realistic immigration questions", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const options = { today: "2026-12-15" };
+
+  const visa = engine.search("Do I need an Irish visa with my nationality and travel document?", catalogue.records, options);
+  assert.ok(visa.some(item => item.id === "immigration-non-eea-visa-required-nationality-check"));
+
+  const border = engine.search("What does the landing stamp at the Irish border mean and how long can I stay?", catalogue.records, options);
+  assert.ok(border.some(item => item.id === "immigration-non-eea-border-entry-landing-stamp"));
+
+  const registration = engine.search("I have permission to stay in Ireland for more than 90 days. How do I register for my IRP?", catalogue.records, options);
+  assert.ok(registration.some(item => item.id === "immigration-first-time-registration-90-days"));
+
+  const stamp = engine.search("What does Stamp 1, Stamp 2 or Stamp 4 allow me to do?", catalogue.records, options);
+  assert.ok(stamp.some(item => item.id === "immigration-understand-stamp-permission-conditions"));
+
+  for (const id of [
+    "immigration-non-eea-visa-required-nationality-check",
+    "immigration-non-eea-border-entry-landing-stamp",
+    "immigration-first-time-registration-90-days",
+    "immigration-understand-stamp-permission-conditions"
+  ]) {
+    const record = catalogue.records.find(item => item.id === id);
+    assert.ok(record.whatThisDoesNotEstablish.length >= 3, id + " should expose scope limits");
+    assert.ok(record.source.pinpoint.length > 0, id + " should expose a source pinpoint");
+  }
+});
