@@ -701,3 +701,19 @@ test("GEP and CSEP cessation cancellation is separate from redundancy and reside
   const results = engine.search("I resigned from my job while holding a General Employment Permit. Is my permit still valid?", catalogue.records, { today: "2026-12-15" });
   assert.ok(results.some(item => item.id === "immigration-employment-permit-cessation-cancellation-gep-csep"));
 });
+
+
+test("GEP change-of-circumstances and transfer-of-undertaking rules are separately retrievable", () => {
+  const fs = require("node:fs"), path = require("node:path");
+  const catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/knowledge-base.json"), "utf8"));
+  const record = catalogue.records.find(item => item.id === "immigration-gep-change-terms-short-time-transfer-undertaking");
+  assert.match(record.content, /short-time working/);
+  assert.match(record.content, /terms and conditions/);
+  assert.match(record.content, /Transfer of Undertaking Form/);
+  assert.match(record.content, /job description and work location/);
+  assert.match(record.content, /notifying DETE.*may affect a renewal application/);
+  assert.ok(record.whatThisDoesNotEstablish.length >= 4);
+  assert.ok(record.source.pinpoint.length > 0);
+  const results = engine.search("My employer has put me on short-time working while I have a General Employment Permit. Do I need to tell DETE?", catalogue.records, { today: "2026-12-15" });
+  assert.ok(results.some(item => item.id === "immigration-gep-change-terms-short-time-transfer-undertaking"));
+});
