@@ -644,7 +644,7 @@ test("employment-based IRP renewal distinguishes permit validity, filing window 
   assert.ok(results.some(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency"));
   const record = catalogue.records.find(item => item.id === "immigration-irp-renewal-and-employment-permit-dependency");
   assert.match(record.content, /up to 12 weeks before/);
-  assert.match(record.content, /must first obtain a valid employment permit/);
+  assert.match(record.content, /a valid in-date employment permit must be obtained before applying to renew the IRP/);
   assert.match(record.content, /submitted a complete IRP renewal application before the IRP expiry date/);
   assert.match(record.content, /does not renew or extend the employment permit itself/);
   assert.ok(record.whatThisDoesNotEstablish.length >= 4);
