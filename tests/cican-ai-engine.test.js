@@ -588,6 +588,15 @@ test("new non-EEA arrival records are retrievable from realistic immigration que
 
   const stamp = engine.search("What does Stamp 1, Stamp 2 or Stamp 4 allow me to do?", catalogue.records, options);
   assert.ok(stamp.some(item => item.id === "immigration-understand-stamp-permission-conditions"));
+  const spouseStamp = engine.search("Can a spouse of a General Employment Permit holder work if they have Stamp 3?", catalogue.records, options);
+  assert.ok(spouseStamp.some(item => item.id === "immigration-understand-stamp-permission-conditions"));
+  const stampRecord = catalogue.records.find(item => item.id === "immigration-understand-stamp-permission-conditions");
+  assert.match(stampRecord.content, /Stamp 3 ordinarily does not permit work or business/);
+  assert.match(stampRecord.content, /specific ISD administrative arrangement/);
+  assert.match(stampRecord.content, /Stamp 1G has distinct routes/);
+  assert.match(stampRecord.content, /cannot be self-employed or operate a business/);
+  assert.ok(stampRecord.whatThisDoesNotEstablish.some(limit => /does not generally allow work/.test(limit)));
+
 
   for (const id of [
     "immigration-non-eea-visa-required-nationality-check",
