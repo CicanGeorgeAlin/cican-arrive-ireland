@@ -715,7 +715,7 @@
         "notice dispute deadline"
       ],
       "title": "Challenging a notice of termination and reporting an illegal eviction",
-      "plainLanguageSummary": "The RTB distinguishes a tenancy dispute from a report about a landlord's conduct. A tenant who believes a notice is invalid or has experienced an illegal eviction should use the RTB dispute-resolution route and pay close attention to strict referral deadlines.",
+      "plainLanguageSummary": "The RTB says a tenant disputing a notice of termination generally has 90 days from receipt to refer the dispute, reduced to 28 days where the notice relates to a breach of tenant obligations. The RTB distinguishes a tenancy dispute from a report about a landlord's conduct.",
       "content": "The Residential Tenancies Board says its Dispute Resolution Service is the route for a tenant or other directly involved party who received a notice of termination they believe is invalid, left because of a notice they believe was invalid, experienced an illegal eviction, or needs a binding order about a tenancy dispute. A notice-of-termination dispute has strict time limits. The RTB's current notice guidance says a tenant generally has 90 days from receipt to refer a dispute about validity, but only 28 days where the notice relates to a breach of tenant obligations. The RTB says a disputed notice will not take effect until the dispute is resolved. The dispute service may offer mediation; if the matter is not resolved, adjudication can decide the dispute based on the evidence and law. The RTB says the report-a-landlord process is different: it is for specified breaches within the RTB's investigation and enforcement powers, including reports by people who may not be directly involved. A person should choose the correct process and should not delay while trying to decide between them.",
       "whatThisDoesNotEstablish": [
         "It does not decide whether a notice is invalid or whether an eviction was unlawful in an individual case.",
@@ -744,7 +744,8 @@
       "notes": [
         "Checked against the current RTB dispute and notice guidance on 2026-12-14.",
         "The RTB notice guide contains the specific 90-day and 28-day referral periods; the applicable deadline depends on the reason stated in the notice.",
-        "This is procedural signposting, not a finding about the user's tenancy."
+        "This is procedural signposting, not a finding about the user's tenancy.",
+        "The exact referral period is included in the summary because it is a time-critical point; check the current RTB guide and the notice facts immediately."
       ]
     },
     {
@@ -2583,6 +2584,88 @@
         "The handbook revision chart records an update dated 11 June 2024; recheck the HSE source before future publication.",
         "The HSE describes DTSS as applying to GMS-eligible adults aged 16 or over and says emergency dental care is prioritised.",
         "Treatment-level entitlement must be checked by the contracted dentist; this record intentionally avoids promising a particular treatment or local appointment."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "employment-emergency-tax-how-to-stop",
+      "domain": "employment-work",
+      "topics": [
+        "Emergency Tax",
+        "PAYE",
+        "PPSN",
+        "first job",
+        "Revenue Payroll Notification",
+        "RPN",
+        "tax refund",
+        "myAccount"
+      ],
+      "title": "Emergency Tax: why it happens and how it stops",
+      "plainLanguageSummary": "Emergency Tax may apply when Revenue cannot provide an RPN to an employer, including where the employee has not supplied a PPSN or the job is not registered. It normally stops when the employer has the PPSN and can obtain an RPN after the required Revenue registration.",
+      "content": "Revenue explains that Emergency Tax is an alternative basis of Income Tax and Universal Social Charge deductions used when an employer cannot obtain a Revenue Payroll Notification (RPN). The employee should give the employer their PPSN and ensure the employment is registered with Revenue. For a person's first job in Ireland, the employee must register the job through myAccount using the Jobs and Pensions service; Revenue says subsequent jobs are normally registered by the employer. Once the PPSN is available and the job is registered, the employer can request an RPN showing the applicable tax credits and rate bands. When the employer receives the RPN, normal deductions can be applied and, where appropriate, over-deducted Income Tax or USC may be refunded through payroll. Revenue advises doing this before the first payday where possible. The exact deductions under an emergency basis depend on the circumstances and tax-year rules; this record intentionally does not hard-code rates.",
+      "whatThisDoesNotEstablish": [
+        "It does not calculate an individual's tax, refund or tax-credit entitlement.",
+        "It does not determine whether an employer has correctly operated payroll in a particular case.",
+        "It does not replace Revenue's current tax-year-specific Emergency Tax rules."
+      ],
+      "source": {
+        "title": "Emergency Tax; How to stop paying Emergency Tax",
+        "publisher": "Revenue — Irish Tax and Customs",
+        "sourceType": "official_guidance",
+        "url": "https://www.revenue.ie/en/jobs-and-pensions/emergency-tax/getting-off-emergency-tax.aspx",
+        "pinpoint": "Conditions that trigger Emergency Tax; PPSN and first-job registration; RPN issue; possible payroll refund"
+      },
+      "legalReferences": [
+        "Taxes Consolidation Act 1997",
+        "PAYE Regulations"
+      ],
+      "status": "reviewed",
+      "notes": [
+        "Checked against current Revenue guidance on 2026-12-15.",
+        "Rates are deliberately omitted because emergency deductions are tax-year-specific."
+      ]
+    },
+    {
+      "jurisdiction": "ireland",
+      "checkedAt": "2026-12-15",
+      "reviewDue": "2027-01-15",
+      "reviewedBy": "CICAN editorial source check (AI-assisted)",
+      "id": "tax-split-year-treatment-year-of-arrival",
+      "domain": "tax-pps-revenue",
+      "topics": [
+        "moving to Ireland",
+        "tax residence",
+        "split-year treatment",
+        "year of arrival",
+        "foreign employment income",
+        "Revenue",
+        "PAYE"
+      ],
+      "title": "Split-year treatment for employment income in the year of arrival",
+      "plainLanguageSummary": "A person arriving in Ireland may qualify for split-year treatment on employment income if they are tax-resident in Ireland in the arrival year, were not resident in the previous year and will be resident in the following year. It applies to employment income only.",
+      "content": "Revenue says split-year treatment may be requested for the year a person moves to Ireland where all three conditions are met: the person is resident in Ireland in the year of arrival; was not resident in Ireland in the previous year; and will be resident in Ireland in the following year. The treatment applies to employment income only. Revenue states that employment income from the date of arrival is taxed in the normal way and that foreign employment income earned before arrival in the same year is ignored for Irish tax purposes. Revenue says a person who moved to Ireland after 31 December 2024 may claim split-year treatment for the year of arrival by filing an Income Tax Return; Revenue also describes written application through MyEnquiries in myAccount or to the Revenue office. Tax residence and the conditions must be assessed for the relevant tax year and the individual's facts.",
+      "whatThisDoesNotEstablish": [
+        "It does not determine whether a person is Irish tax-resident or qualifies for split-year treatment.",
+        "It does not apply to non-employment income, which Revenue treats separately.",
+        "It does not determine residence or tax obligations in another country or under a double-taxation agreement."
+      ],
+      "source": {
+        "title": "Split-year treatment in your year of arrival",
+        "publisher": "Revenue — Irish Tax and Customs",
+        "sourceType": "official_guidance",
+        "url": "https://www.revenue.ie/en/life-events-and-personal-circumstances/moving-to-or-from-ireland/moving-or-returning-to-ireland/split-year-treatment-in-your-year-of-arrival.aspx",
+        "pinpoint": "Three arrival-year conditions; employment-income-only scope; treatment of pre-arrival foreign employment income; application route"
+      },
+      "legalReferences": [
+        "Taxes Consolidation Act 1997"
+      ],
+      "status": "reviewed",
+      "notes": [
+        "Checked against Revenue's current arrival-year guidance on 2026-12-15.",
+        "Do not conflate tax residence with immigration permission, habitual residence for social welfare, or ordinary residence for another legal purpose."
       ]
     }
   ]
